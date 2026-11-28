@@ -4,6 +4,8 @@ import re
 GTM_ID = "GTM-PHGGWJQX"
 ROOT = Path(__file__).resolve().parent.parent
 
+CONSENT_CODE = '<script src="/cookie-consent.js"></script>\n'
+
 HEAD_CODE = """
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];
@@ -27,29 +29,42 @@ checked = 0
 updated = 0
 failed = []
 
-for path in ROOT.rglob("*.html"):
+# Verify consent script exists
+if not (ROOT / "cookie-consent.js").is_file():
+    raise SystemExit("ERROR: cookie-consent.js not found in repository root")
+
+for path in sorted(ROOT.rglob("*.html")):
     relative = path.relative_to(ROOT)
 
+    # Exclude private and internal pages
     if any(part.startswith(".") or part.lower() in {
-        "miaoon-support-agent", "node_modules",
-        "scripts", "templates", "admin"
+        "miaoon-support-agent",
+        "node_modules",
+        "scripts",
+        "templates",
+        "admin"
     } for part in relative.parts):
         continue
 
-    if path.name.lower() in {"admin.html", "blog-studio.html"}:
+    if path.name.lower() in {
+        "admin.html",
+        "blog-studio.html"
+    }:
         continue
 
     html = path.read_text(encoding="utf-8")
     original = html
     checked += 1
 
+    # Check existing GTM installation
     scripts = re.findall(
         r"<script\b[^>]*>.*?</script>",
         html, re.I | re.S
     )
 
     has_head = any(
-        GTM_ID in s and "gtm.js" in s for s in scripts
+        GTM_ID in s and "gtm.js" in s
+        for s in scripts
     )
 
     has_body = bool(re.search(
@@ -57,39 +72,77 @@ for path in ROOT.rglob("*.html"):
         html, re.I
     ))
 
+    # Install GTM head code if missing
     if not has_head:
         html, count = re.subn(
             r"(<head\b[^>]*>)",
             lambda m: m.group(1) + HEAD_CODE,
-            html, count=1, flags=re.I
+            html,
+            count=1,
+            flags=re.I
         )
+
         if not count:
             failed.append(str(relative))
             continue
 
+    # Install GTM body code if missing
     if not has_body:
         html, count = re.subn(
             r"(<body\b[^>]*>)",
             lambda m: m.group(1) + BODY_CODE,
-            html, count=1, flags=re.I
+            html,
+            count=1,
+            flags=re.I
         )
+
         if not count:
             failed.append(str(relative))
             continue
 
+    # Remove existing consent script to prevent duplicates
+    html = re.sub(
+        r'<script\b[^>]*src=["\']/cookie-consent\.js["\'][^>]*>\s*</script>\r?\n?',
+        '',
+        html,
+        flags=re.I
+    )
+
+    # Install consent script before GTM
+    html, count = re.subn(
+        r'(<head\b[^>]*>)\s*',
+        lambda m: m.group(1) + '\n' + CONSENT_CODE,
+        html,
+        count=1,
+        flags=re.I
+    )
+
+    if not count:
+        failed.append(str(relative))
+        continue
+
+    # Save only if changes are required
     if html != original:
         path.write_text(html, encoding="utf-8")
         updated += 1
         print(f"Updated: {relative}")
     else:
-        print(f"Already installed: {relative}")
+        print(f"Already configured: {relative}")
 
+print("----------------------------------------")
 print(f"Pages checked: {checked}")
 print(f"Pages updated: {updated}")
 print(f"Pages failed: {len(failed)}")
+print("----------------------------------------")
 
 if failed:
+    print("Failed pages:")
     print("\n".join(failed))
     raise SystemExit(1)
 
+if checked == 0:
+    raise SystemExit("No eligible HTML pages found")
+
 print("GTM coverage: 100% of checked pages")
+print("Cookie consent coverage: 100% of checked pages")
+print("Cookie consent script installed before GTM")
