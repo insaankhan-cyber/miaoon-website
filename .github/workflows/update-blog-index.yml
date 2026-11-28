@@ -1,18 +1,18 @@
-
-name: Update Blog Index and Sitemap
+name: Update Blog Index, Sitemap and GTM
 
 on:
   push:
     branches:
       - main
     paths:
-      - "*.html"
-      - "blog/posts/**"
+      - "**/*.html"
       - "seo-agent/state.json"
       - "scripts/build-blog-index.py"
       - "scripts/build-sitemap.py"
+      - "scripts/ensure-gtm.py"
       - "blog/catalog-include.txt"
       - "blog/catalog-exclude.txt"
+      - ".github/workflows/update-blog-index.yml"
 
   workflow_dispatch:
 
@@ -45,6 +45,7 @@ jobs:
         run: |
           test -f scripts/build-blog-index.py
           test -f scripts/build-sitemap.py
+          test -f scripts/ensure-gtm.py
 
       - name: Update blog directory
         run: python scripts/build-blog-index.py
@@ -52,21 +53,24 @@ jobs:
       - name: Update XML sitemap
         run: python scripts/build-sitemap.py
 
+      - name: Install and verify GTM
+        run: python scripts/ensure-gtm.py
+
       - name: Validate generated sitemap
         run: |
           python -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); print('Sitemap XML valid')"
 
-      - name: Commit blog index and sitemap together
+      - name: Commit website updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add blog/index.html sitemap.xml
+          git add -- '*.html' sitemap.xml
 
           if git diff --cached --quiet; then
-            echo "Blog index and sitemap already up to date."
+            echo "Website already up to date."
           else
-            git commit -m "Auto-update Miaoon blog index and sitemap"
+            git commit -m "Auto-update Miaoon blog index, sitemap and GTM"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
