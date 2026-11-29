@@ -1,0 +1,66 @@
+
+name: Install Pillar Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Extract pillar pages safely
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil
+
+          archive = Path("miaoon-pillar-pages.zip")
+
+          if not archive.is_file():
+              raise FileNotFoundError(archive)
+
+          with ZipFile(archive) as z:
+              files = [
+                  f for f in z.infolist()
+                  if not f.is_dir()
+              ]
+
+              if not files:
+                  raise RuntimeError("Archive is empty")
+
+              for f in files:
+                  p = Path(f.filename)
+                  if p.is_absolute() or ".." in p.parts:
+                      raise RuntimeError("Unsafe archive path")
+                  if p.parts[0] != "blog":
+                      raise RuntimeError("Unexpected archive structure")
+                  if p.exists():
+                      raise RuntimeError(f"Existing file: {p}")
+
+              for f in files:
+                  p = Path(f.filename)
+                  p.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(f) as source, p.open("wb") as target:
+                      shutil.copyfileobj(source, target)
+
+          print(f"Successfully extracted {len(files)} files")
+          archive.unlink()
+          PY
+
+      - name: Commit pillar pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog/ miaoon-pillar-pages.zip
+          git commit -m "Install pillar and cluster pages"
+          git push origin main
