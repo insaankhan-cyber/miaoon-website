@@ -1,0 +1,689 @@
+{
+  "pillars": [
+    {
+      "slug": "gaas",
+      "label": "GaaS",
+      "headline": "Agentic as a Service",
+      "description": "Explore how AI agents can execute defined business tasks, coordinate workflows and work with human oversight. Start with a repeatable process, define permissions and measure outcomes before expanding automation.",
+      "summary": "AI agent strategy, orchestration, governance and operational adoption.",
+      "clusters": [
+        {
+          "slug": "adoption",
+          "label": "Adoption",
+          "legacyArticles": []
+        },
+        {
+          "slug": "agentic-ai",
+          "label": "Agentic AI",
+          "legacyArticles": [
+            {
+              "title": "What Is Agentic AI as a Service and How Does It Work?",
+              "url": "/what-is-agentic-ai-as-a-service-and-how-does-it-work.html",
+              "description": "Discover how Agentic AI as a Service transforms enterprise marketing, branding and digital strategy with MIAOON’s GaaS platform, and learn practical steps to implement it."
+            }
+          ]
+        },
+        {
+          "slug": "ai-agents",
+          "label": "AI Agents",
+          "legacyArticles": [
+            {
+              "title": "It’s High Time Businesses Create and Train AI Agents or Face Inevitable Collapse",
+              "url": "/train-ai-agents-or-face-collapse.html",
+              "description": "Businesses that fail to train AI agents risk falling behind. Learn how GaaS works and how agencies can build and train agents safely."
+            },
+            {
+              "title": "AI Agents for Lead Qualification and Routing",
+              "url": "/ai-agents-for-lead-qualification-and-routing.html",
+              "description": "Discover how AI lead qualification agents transform lead routing, improve conversion rates, and streamline sales pipelines for enterprises, MNCs, and startups."
+            },
+            {
+              "title": "AI Agents for Digital Marketing: A Practical Use-Case Guide",
+              "url": "/ai-agents-for-digital-marketing-a-practical-use-case-guide.html",
+              "description": "Discover how AI agents transform digital marketing for enterprises, startups, and agencies with actionable use‑cases, best practices, and MIAOON's GaaS solutions."
+            }
+          ]
+        },
+        {
+          "slug": "automation",
+          "label": "Automation",
+          "legacyArticles": [
+            {
+              "title": "How to Automate a Marketing Campaign From Brief to Reporting",
+              "url": "/how-to-automate-a-marketing-campaign-from-brief-to-reporting.html",
+              "description": "Learn step‑by‑step how enterprise brands can automate every stage of a marketing campaign, from brief creation to real‑time reporting, using MIAOON’s Agentic AI services."
+            }
+          ]
+        },
+        {
+          "slug": "gaas",
+          "label": "GaaS",
+          "legacyArticles": [
+            {
+              "title": "SaaS is Dead (taking its last breath), GaaS is a la mode!",
+              "url": "/saas-is-dead-taking-its-last-breath-gaas-is-a-la-mode.html",
+              "description": "SaaS is dead as an operating model. See how GaaS helps creative agencies hand routine work to AI agents and keep humans on the big ideas."
+            },
+            {
+              "title": "GaaS Pricing Models for Enterprise Teams",
+              "url": "/gaas-pricing-models-for-enterprise-teams.html",
+              "description": "Explore the most effective GaaS pricing models for enterprise teams, with practical insights from MIAOON on subscription, usage‑based, and hybrid structures."
+            },
+            {
+              "title": "How to Choose an Agentic AI Service Provider",
+              "url": "/how-to-choose-an-agentic-ai-service-provider.html",
+              "description": "Discover the decisive criteria for selecting the right agentic AI service provider. Learn how MIAOON’s GaaS can power your brand, marketing, and digital transformation."
+            },
+            {
+              "title": "SaaS vs GaaS: How Software and Agentic Services Differ",
+              "url": "/saas-vs-gaas-how-software-and-agentic-services-differ.html",
+              "description": "Discover the key differences between SaaS and GaaS, how Agentic as a Service transforms digital marketing, and why enterprise leaders should choose MIAOON for agentic AI solutions."
+            }
+          ]
+        },
+        {
+          "slug": "governance",
+          "label": "Governance",
+          "legacyArticles": []
+        },
+        {
+          "slug": "orchestration",
+          "label": "Orchestration",
+          "legacyArticles": []
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketing",
+      "label": "Digital Marketing",
+      "headline": "Digital Marketing",
+      "description": "Build visibility and demand by connecting search, paid media, content and social channels. Choose channels by audience intent and evaluate them against qualified enquiries and revenue rather than reach alone.",
+      "summary": "Search optimisation, answer engines, generative search, paid media and digital PR.",
+      "clusters": [
+        {
+          "slug": "aeo",
+          "label": "AEO",
+          "legacyArticles": [
+            {
+              "title": "How to Structure Website Content for Featured Snippets and Direct Answers",
+              "url": "/featured-snippets-content-structure.html",
+              "description": "Learn how to structure website content with clear headings, direct answers, FAQs, internal links and structured data so it is easier for visitors, featured snippets and AI search p"
+            },
+            {
+              "title": "What Is Answer Engine Optimization and Why Does It Matter for Business Websites?",
+              "url": "/answer-engine-optimization-guide.html",
+              "description": "Learn what Answer Engine Optimization is, how it differs from SEO, and how businesses can create website content that answer engines and AI search platforms can understand."
+            },
+            {
+              "title": "AEO vs SEO: How Businesses Can Optimise for Search Results and Direct Answers",
+              "url": "/aeo-vs-seo-strategy.html",
+              "description": "Compare SEO and Answer Engine Optimization, see why businesses need both, and learn how to optimise for search results, direct answers and AI-powered search platforms."
+            },
+            {
+              "title": "AEO vs SEO vs GEO: What Marketers Need to Know",
+              "url": "/aeo-vs-seo-vs-geo-what-marketers-need-to-know.html",
+              "description": "Explore the differences between AEO, SEO and GEO, and learn how MIAOON can help enterprise marketers leverage each strategy for global success."
+            }
+          ]
+        },
+        {
+          "slug": "agency-selection",
+          "label": "Agency Selection",
+          "legacyArticles": []
+        },
+        {
+          "slug": "content-marketing",
+          "label": "Content Marketing",
+          "legacyArticles": [
+            {
+              "title": "Content Marketing in 2026: From Publishing More to Building Authority",
+              "url": "/blog/posts/content-marketing-authority-2026-miaoon.html",
+              "description": "Content marketing in 2026 is about building trust and authority rather than simply publishing more content. Businesses need to create useful, original cont"
+            }
+          ]
+        },
+        {
+          "slug": "digital-pr",
+          "label": "Digital PR",
+          "legacyArticles": []
+        },
+        {
+          "slug": "geo",
+          "label": "GEO",
+          "legacyArticles": [
+            {
+              "title": "How Can Businesses Optimise Content for Google's AI Overviews",
+              "url": "/how-can-businesses-optimise-content-for-google-s-ai-overviews.html",
+              "description": "Learn how to optimise business website content for Google AI Overviews with helpful content, structured data, and effective SEO strategies."
+            },
+            {
+              "title": "E-E-A-T in the AI Search Era: How Brands Can Build Digital Trust",
+              "url": "/blog/posts/eeat-ai-search-era-digital-trust-miaoon.html",
+              "description": "E-E-A-T helps businesses create content that demonstrates experience, expertise, authority, and trustworthiness. In the AI search era, useful information a"
+            },
+            {
+              "title": "Why Consistent Business Information Matters for AI Search Visibility",
+              "url": "/blog-consistent-business-info-ai-search.html",
+              "description": "Learn why consistent business names, addresses, phone numbers and service details help customers, search engines and AI-powered systems understand and find your business."
+            },
+            {
+              "title": "How to Choose a GEO Agency: Questions to Ask Before Hiring an AI Search Partner",
+              "url": "/blog-choose-geo-agency.html",
+              "description": "Learn what to ask before hiring a GEO agency, from platform knowledge and content strategy to AI visibility measurement, technical checks, guarantees and reporting."
+            },
+            {
+              "title": "How AI Search Is Changing Digital Marketing Strategies for Businesses in 2027",
+              "url": "/ai-search-changing-digital-marketing-strategies-2027.html",
+              "description": "How AI-powered search is changing digital marketing, what GEO and AEO mean alongside SEO, and how businesses can stay discoverable with useful, trustworthy content."
+            },
+            {
+              "title": "How to Make Brand Content Easier for AI Search to Understand",
+              "url": "/how-to-make-brand-content-easier-for-ai-search-to-understand.html",
+              "description": "Learn practical steps to optimise brand content for AI search, boost visibility and align with MIAON's Agentic AI services for enterprise and startup marketers."
+            },
+            {
+              "title": "What Is Generative Engine Optimization for Brands?",
+              "url": "/what-is-generative-engine-optimization-for-brands.html",
+              "description": "Discover how Generative Engine Optimization (GEO) transforms brand performance, the key components, and how MIAOON’s agentic AI services can accelerate your digital strategy."
+            }
+          ]
+        },
+        {
+          "slug": "performance-marketing",
+          "label": "Performance Marketing",
+          "legacyArticles": [
+            {
+              "title": "Performance Marketing in 2026: From Ad Spend to Business Growth",
+              "url": "/blog/posts/performance-marketing-2026.html",
+              "description": "Learn how performance marketing in 2026 turns advertising spend into qualified leads, sales, and measurable business growth."
+            },
+            {
+              "title": "From Brand Strategy to Performance Marketing: Building One Growth System",
+              "url": "/blog/posts/brand-strategy-performance-marketing-growth-system.html",
+              "description": "Learn how brand strategy and performance marketing work together through shared messaging, connected data, and consistent measurement to drive sustainable growth."
+            },
+            {
+              "title": "Performance Marketing in the Age of AI",
+              "url": "/blog/posts/blog-performance-marketing-ai.html",
+              "description": "How AI is changing performance marketing, from audience discovery and creative testing to budget allocation and attribution, and why accurate data and human judgment still decide r"
+            },
+            {
+              "title": "AI-Powered Advertising: How Brands Are Rethinking Paid Media in 2026",
+              "url": "/blog/posts/ai-powered-advertising-2026.html",
+              "description": "How AI is changing paid media in 2026 through smarter targeting, automated bidding, creative testing, and campaign analysis."
+            },
+            {
+              "title": "Google Ads vs LinkedIn Ads for B2B Lead Generation",
+              "url": "/google-ads-vs-linkedin-ads-for-b2b-lead-generation.html",
+              "description": "Discover a practical comparison of Google Ads and LinkedIn Ads for B2B lead generation, with actionable guidance for enterprises, startups and agency leaders."
+            },
+            {
+              "title": "How to Build a Full-Funnel Paid Media Plan",
+              "url": "/how-to-build-a-full-funnel-paid-media-plan.html",
+              "description": "Learn how to design a full-funnel paid media strategy that drives awareness, consideration, and conversion for enterprise brands, with practical steps from MIAOON."
+            },
+            {
+              "title": "Performance Marketing Strategy for B2B Service Businesses",
+              "url": "/performance-marketing-strategy-for-b2b-service-businesses.html",
+              "description": "Discover a practical B2B performance marketing strategy for service businesses, with actionable steps, AI‑driven tactics and MIAOON’s expert services."
+            }
+          ]
+        },
+        {
+          "slug": "seo",
+          "label": "SEO",
+          "legacyArticles": [
+            {
+              "title": "SEO for Startups: Building Organic Visibility Before Increasing Advertising Spend",
+              "url": "/startup-seo-organic-visibility.html",
+              "description": "How startups can build organic visibility with a clear site structure, keyword research, useful content and technical SEO before increasing advertising spend."
+            },
+            {
+              "title": "SEO vs Paid Ads: Which Channel Makes More Sense for Long-Term Customer Acquisition?",
+              "url": "/seo-vs-paid-ads.html",
+              "description": "SEO vs paid ads: how the two channels differ, when to choose each, and why combining them can support long-term customer acquisition."
+            },
+            {
+              "title": "How to Choose an SEO Agency Based on Deliverables, Reporting and Business Goals",
+              "url": "/choose-seo-agency.html",
+              "description": "How to choose an SEO agency by comparing deliverables, reporting, tools, experience, pricing and how its work connects to your business goals."
+            },
+            {
+              "title": "Zero-Click Search: What It Means for SEO and Brand Visibility",
+              "url": "/blog/posts/zero-click-search-seo-miaoon.html",
+              "description": "Learn what zero-click search means for SEO and brand visibility, and how to improve content, local presence, and search performance measurement."
+            },
+            {
+              "title": "Topical Authority vs Keyword Stuffing: What Actually Works for SEO in 2026?",
+              "url": "/blog/posts/topical-authority-vs-keyword-stuffing-seo-2026-miaoon.html",
+              "description": "Topical authority and keyword stuffing represent two very different approaches to SEO in 2026. Topical authority focuses on creating helpful, connected con"
+            },
+            {
+              "title": "SEO in 2026: Why Rankings Alone Are No Longer Enough",
+              "url": "/blog/posts/seo-in-2026-rankings-alone-miaoon.html",
+              "description": "Explore SEO in 2026: search intent, helpful content, user experience, brand trust, qualified traffic, conversions, and the metrics that matter beyond rankings."
+            },
+            {
+              "title": "Website Migration SEO: How to Protect Organic Traffic During a Redesign",
+              "url": "/blog-website-migration-seo.html",
+              "description": "How to protect organic traffic during a website redesign or migration with URL mapping, 301 redirects, technical checks and post-launch monitoring."
+            },
+            {
+              "title": "How Internal Linking Helps Search Engines Understand Your Website Structure",
+              "url": "/blog-internal-linking-website-structure.html",
+              "description": "How internal linking helps search engines discover pages, understand topic relationships and helps visitors navigate your website."
+            },
+            {
+              "title": "Why Your SEO Strategy Is Failing",
+              "url": "/blog-conversion-rate-web.html",
+              "description": "Common mistakes brands make with content and search, and the playbook we use to build sustainable organic growth engines."
+            },
+            {
+              "title": "Entity SEO for Service Brands: A Practical Guide",
+              "url": "/entity-seo-for-service-brands-a-practical-guide.html",
+              "description": "Learn how service brands can master entity SEO with actionable strategies, AI‑driven tools, and MIAOON's expertise to dominate search visibility and drive growth."
+            },
+            {
+              "title": "How to Prevent Keyword Cannibalization Across Blog Posts",
+              "url": "/how-to-prevent-keyword-cannibalization-across-blog-posts.html",
+              "description": "Learn proven methods to prevent keyword cannibalization across your blog, boost SEO performance, and align content strategy with MIAOON's AI‑driven services."
+            },
+            {
+              "title": "How to Build a Topic Cluster for an Agency Website",
+              "url": "/how-to-build-a-topic-cluster-for-an-agency-website.html",
+              "description": "Learn step‑by‑step how agencies can create an SEO topic cluster strategy that drives authority, traffic and leads for enterprise and startup clients."
+            },
+            {
+              "title": "SEO Strategy for B2B Service Companies: A Practical Framework",
+              "url": "/seo-strategy-for-b2b-service-companies-a-practical-framework.html",
+              "description": "Discover a step‑by‑step SEO strategy for B2B service firms, featuring MIAOON's agentic AI, branding, and digital marketing expertise to drive qualified leads."
+            }
+          ]
+        },
+        {
+          "slug": "social-media",
+          "label": "Social Media",
+          "legacyArticles": [
+            {
+              "title": "How Can Businesses Turn Social Media Engagement into Actual Sales in 2027?",
+              "url": "/social-media-engagement-into-sales-2027.html",
+              "description": "How businesses can turn social media engagement into sales with clear calls to action, landing pages, messaging, genuine proof, paid campaigns and conversion tracking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lead-generation",
+      "label": "Lead Generation",
+      "headline": "Lead Generation",
+      "description": "Connect inbound demand and outbound prospecting to a measurable sales pipeline. Define the ideal customer, capture consent where required and use qualification criteria to distinguish enquiries from opportunities.",
+      "summary": "Inbound, outbound, CRM, voice agents and sales automation.",
+      "clusters": [
+        {
+          "slug": "ai-calling",
+          "label": "AI Calling",
+          "legacyArticles": []
+        },
+        {
+          "slug": "crm",
+          "label": "CRM",
+          "legacyArticles": []
+        },
+        {
+          "slug": "inbound",
+          "label": "Inbound",
+          "legacyArticles": [
+            {
+              "title": "Landing Page Optimization: How to Turn More Website Visitors into Qualified Leads",
+              "url": "/landing-page-optimization-leads.html",
+              "description": "How to optimise landing pages with matching content, clear calls to action, simple forms, fast mobile experience and analytics so more visitors become qualified leads."
+            },
+            {
+              "title": "How Can Home Service Companies Improve Lead Quality and Reduce Wasted Ad Spend?",
+              "url": "/home-service-lead-quality-ad-spend.html",
+              "description": "How home service companies can improve lead quality and reduce wasted ad spend with better targeting, focused landing pages, lead qualification and booked-job tracking."
+            }
+          ]
+        },
+        {
+          "slug": "outbound",
+          "label": "Outbound",
+          "legacyArticles": []
+        },
+        {
+          "slug": "sales-automation",
+          "label": "Sales Automation",
+          "legacyArticles": []
+        }
+      ]
+    },
+    {
+      "slug": "branding-creative",
+      "label": "Branding & Creative",
+      "headline": "Branding & Creative",
+      "description": "Develop a clear market position and translate it into consistent visual identity, messaging and creative execution. Test creative against the audience response and business objective, not aesthetics alone.",
+      "summary": "Brand strategy, visual identity, storytelling, creative and video.",
+      "clusters": [
+        {
+          "slug": "brand-strategy",
+          "label": "Brand Strategy",
+          "legacyArticles": [
+            {
+              "title": "Rebranding vs Brand Refresh: How to Decide",
+              "url": "/rebranding-vs-brand-refresh-how-to-decide.html",
+              "description": "Discover how to choose between rebranding and a brand refresh. Learn practical steps, examples, and MIAOON's AI‑driven services to guide your decision."
+            },
+            {
+              "title": "Digital Brand Strategy in 2026: How to Build a Brand That Stands Out",
+              "url": "/blog/posts/digital-brand-strategy-2026-miaoon.html",
+              "description": "Digital brand strategy helps businesses create a recognisable and consistent identity across online platforms. In 2026, brands need more than attractive vi"
+            },
+            {
+              "title": "Brand Positioning in 2026: How to Stand Out in a Crowded Digital Market",
+              "url": "/blog/posts/brand-positioning-2026.html",
+              "description": "Learn how to define your brand’s value, communicate what makes you different, and stand out in a crowded digital market."
+            },
+            {
+              "title": "Brand Architecture for Companies With Multiple Service Lines",
+              "url": "/brand-architecture-for-companies-with-multiple-service-lines.html",
+              "description": "Learn how enterprise brands can design a clear brand architecture strategy for multiple service lines, with practical steps and MIAOON’s AI‑enabled services."
+            },
+            {
+              "title": "How to Develop a Differentiated Brand Value Proposition",
+              "url": "/how-to-develop-a-differentiated-brand-value-proposition.html",
+              "description": "Learn step‑by‑step how to craft a differentiated brand value proposition that drives growth for global enterprises, startups and agencies with MIAOON’s expert framework."
+            },
+            {
+              "title": "Brand Positioning Strategy for Enterprise Service Companies",
+              "url": "/brand-positioning-strategy-for-enterprise-service-companies.html",
+              "description": "Discover an authoritative brand positioning strategy for enterprise service firms, with practical steps, AI‑enabled insights, and MIAOON's expert services."
+            }
+          ]
+        },
+        {
+          "slug": "creative",
+          "label": "Creative",
+          "legacyArticles": [
+            {
+              "title": "How to Evaluate Advertising Concepts Before Production",
+              "url": "/how-to-evaluate-advertising-concepts-before-production.html",
+              "description": "Learn a practical, step‑by‑step framework for advertising concept evaluation that helps enterprise brands and agencies choose winning ideas before production."
+            },
+            {
+              "title": "Creative Strategy vs Creative Execution in Advertising",
+              "url": "/creative-strategy-vs-creative-execution-in-advertising.html",
+              "description": "Discover the key differences between creative strategy and execution, and learn how MIAOON’s AI‑driven services align both for maximum impact."
+            },
+            {
+              "title": "How to Write a Creative Brief That Produces Better Campaigns",
+              "url": "/how-to-write-a-creative-brief-that-produces-better-campaigns.html",
+              "description": "Learn step‑by‑step how to craft a powerful creative brief that drives results for enterprise, startup and agency campaigns. Practical tips from MIAOON."
+            }
+          ]
+        },
+        {
+          "slug": "storytelling",
+          "label": "Storytelling",
+          "legacyArticles": [
+            {
+              "title": "Campaign Storytelling Across Video, Social and Search",
+              "url": "/campaign-storytelling-across-video-social-and-search.html",
+              "description": "Learn how MIAOON creates integrated campaign storytelling that unifies video, social and search for enterprise brands, delivering measurable results."
+            },
+            {
+              "title": "Brand Storytelling in 2026: How Stories Influence Modern Buyers",
+              "url": "/blog/posts/brand-storytelling-in-2026.html",
+              "description": "How authentic brand storytelling helps businesses communicate their purpose, build customer trust, and influence modern buyers in 2026."
+            }
+          ]
+        },
+        {
+          "slug": "video",
+          "label": "Video",
+          "legacyArticles": [
+            {
+              "title": "Short-Form Video Marketing in 2026: Why Brands Can’t Ignore It",
+              "url": "/blog/posts/short-form-video-marketing-2026-miaoon.html",
+              "description": "Why authentic narratives outperform polished positioning statements, and how to craft a brand story that resonates."
+            }
+          ]
+        },
+        {
+          "slug": "visual-identity",
+          "label": "Visual Identity",
+          "legacyArticles": []
+        }
+      ]
+    },
+    {
+      "slug": "digital-transformation",
+      "label": "Digital Transformation",
+      "headline": "Digital Transformation",
+      "description": "Modernise websites, applications and business systems around actual operational needs. Establish requirements and security boundaries before integrating AI or replacing existing tools.",
+      "summary": "Websites, applications, SaaS, AI integration and digital strategy.",
+      "clusters": [
+        {
+          "slug": "ai-integrations",
+          "label": "AI Integrations",
+          "legacyArticles": []
+        },
+        {
+          "slug": "applications",
+          "label": "Applications",
+          "legacyArticles": []
+        },
+        {
+          "slug": "digital-strategy",
+          "label": "Digital Strategy",
+          "legacyArticles": []
+        },
+        {
+          "slug": "saas",
+          "label": "SaaS",
+          "legacyArticles": []
+        },
+        {
+          "slug": "websites",
+          "label": "Websites",
+          "legacyArticles": [
+            {
+              "title": "Why Your Agency Website Loses Clients",
+              "url": "/why-your-agency-website-loses-clients.html",
+              "description": "Why 73% of agency websites fail to convert clients. Discover critical gaps in your agency website strategy, how the best creative agencies fix their agency website for conversion,"
+            },
+            {
+              "title": "How to Build a Service Website That Converts",
+              "url": "/how-to-build-a-service-website-that-converts.html",
+              "description": "Learn practical steps to optimise service website conversion for enterprises and startups, with MIAOON’s AI‑driven branding and digital marketing expertise."
+            },
+            {
+              "title": "Website Redesign Checklist for a B2B Service Brand",
+              "url": "/website-redesign-checklist-for-a-b2b-service-brand.html",
+              "description": "A practical B2B website redesign checklist for enterprise brands, covering strategy, UX, SEO, AI integration and measurement, powered by MIAOON."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-customer-experience",
+      "label": "AI Customer Experience",
+      "headline": "AI Customer Experience",
+      "description": "Use conversational AI to resolve routine enquiries while preserving human escalation for complex or sensitive requests. Evaluate accuracy, resolution rates and customer feedback together.",
+      "summary": "Chatbots, voice agents and customer support automation.",
+      "clusters": [
+        {
+          "slug": "chatbots",
+          "label": "Chatbots",
+          "legacyArticles": []
+        },
+        {
+          "slug": "support-automation",
+          "label": "Support Automation",
+          "legacyArticles": []
+        },
+        {
+          "slug": "voice-agents",
+          "label": "Voice Agents",
+          "legacyArticles": []
+        }
+      ]
+    },
+    {
+      "slug": "industry-solutions",
+      "label": "Industry Solutions",
+      "headline": "Industry Solutions",
+      "description": "Adapt marketing and automation to sector-specific buying journeys, operational constraints and customer expectations. The right implementation depends on the industry, data quality and applicable requirements.",
+      "summary": "Education, healthcare, real estate, retail, SaaS and professional services.",
+      "clusters": [
+        {
+          "slug": "education",
+          "label": "Education",
+          "legacyArticles": [
+            {
+              "title": "Education Marketing Funnels: From Course Discovery to Student Enrolment",
+              "url": "/education-marketing-enrolment-funnel.html",
+              "description": "Learn how educational institutions can guide students from course discovery to enrolment with SEO, course pages, conversion-focused landing pages, lead nurturing and a simple admis"
+            },
+            {
+              "title": "College Admission Marketing: How to Turn Student Enquiries into Enrolments",
+              "url": "/college-admission-marketing-student-enquiries-enrolments.html",
+              "description": "How colleges can turn student enquiries into enrolments with course-specific campaigns, simple enquiry forms, quick responses, personalised follow-ups and enrolment tracking."
+            },
+            {
+              "title": "Why EdTech Companies Need Different Marketing Strategies for Students and Parents",
+              "url": "/blog-edtech-students-vs-parents-marketing.html",
+              "description": "Students and parents want different things from an online learning platform. Here is how EdTech companies can create separate messages for both audiences."
+            },
+            {
+              "title": "Lead Generation Strategy for Education Institutions",
+              "url": "/lead-generation-strategy-for-education-institutions.html",
+              "description": "Discover an actionable lead generation strategy for education institutions that leverages MIAOON's AI‑powered branding and digital marketing services to attract qualified prospects"
+            }
+          ]
+        },
+        {
+          "slug": "healthcare",
+          "label": "Healthcare",
+          "legacyArticles": [
+            {
+              "title": "Brand Building for Healthcare Service Providers",
+              "url": "/brand-building-for-healthcare-service-providers.html",
+              "description": "Discover how MIAOON helps healthcare service providers create powerful brands with AI‑driven creative, digital marketing and Agentic as a Service solutions."
+            },
+            {
+              "title": "Digital Marketing for Diagnostic Labs: How to Reach Patients and Healthcare Partners",
+              "url": "/blog-digital-marketing-diagnostic-labs.html",
+              "description": "How diagnostic labs can reach both patients and healthcare partners with local SEO, clear test information, helpful content and responsible advertising."
+            }
+          ]
+        },
+        {
+          "slug": "professional-services",
+          "label": "Professional Services",
+          "legacyArticles": []
+        },
+        {
+          "slug": "real-estate",
+          "label": "Real Estate",
+          "legacyArticles": [
+            {
+              "title": "Property Launch Marketing: How to Build Buyer Interest Before a Project Launch",
+              "url": "/property-launch-marketing.html",
+              "description": "Learn how developers can build buyer interest before a project launch with buyer research, a landing page, search and social campaigns, useful content, lead management and performa"
+            },
+            {
+              "title": "How Can Real Estate Agents Build Trust Before the First Site Visit?",
+              "url": "/blog-real-estate-trust-before-site-visit.html",
+              "description": "How real estate agents can build buyer trust before the first site visit with accurate listings, transparent communication, genuine reviews and timely follow-ups."
+            },
+            {
+              "title": "Real Estate Digital Marketing: How to Generate Qualified Property Enquiries",
+              "url": "/blog-real-estate-qualified-enquiries.html",
+              "description": "Learn how real estate businesses can attract qualified property enquiries with useful property pages, buyer-intent search terms, local search, better forms and lead quality trackin"
+            },
+            {
+              "title": "AI Marketing Use Cases for Real Estate Developers",
+              "url": "/ai-marketing-use-cases-for-real-estate-developers.html",
+              "description": "Discover practical AI marketing use cases for real estate developers, from lead generation to personalized campaigns, powered by MIAOON's Agentic AI services."
+            }
+          ]
+        },
+        {
+          "slug": "retail",
+          "label": "Retail",
+          "legacyArticles": [
+            {
+              "title": "Performance Marketing for E-commerce: Balancing Ad Spend and Profitability",
+              "url": "/ecommerce-performance-marketing-strategy.html",
+              "description": "Learn how e-commerce brands can plan performance marketing around profit with audience research, product selection, the right ad channels, better product pages, reliable tracking a"
+            },
+            {
+              "title": "How Can D2C Brands Build Customer Loyalty Beyond Discount Campaigns?",
+              "url": "/d2c-brands-customer-loyalty-beyond-discounts.html",
+              "description": "How D2C brands can build lasting customer loyalty beyond discounts with post-purchase experience, personalised communication, loyalty programmes, community and support."
+            }
+          ]
+        },
+        {
+          "slug": "saas",
+          "label": "SaaS",
+          "legacyArticles": [
+            {
+              "title": "How Can SaaS Startups Build Brand Authority in Competitive Markets?",
+              "url": "/saas-brand-authority.html",
+              "description": "Learn how SaaS startups can build brand authority with clear positioning, problem-solving content, original insights, customer stories, a reliable website and meaningful metrics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "business-growth",
+      "label": "Business Growth",
+      "headline": "Business Growth",
+      "description": "Build a repeatable approach to growth by linking acquisition, retention, operational capacity and financial outcomes. Identify bottlenecks before increasing spend or automation.",
+      "summary": "Growth strategy, customer acquisition, marketing ROI and scalability.",
+      "clusters": [
+        {
+          "slug": "business-scalability",
+          "label": "Business Scalability",
+          "legacyArticles": []
+        },
+        {
+          "slug": "customer-acquisition",
+          "label": "Customer Acquisition",
+          "legacyArticles": []
+        },
+        {
+          "slug": "growth-strategy",
+          "label": "Growth Strategy",
+          "legacyArticles": [
+            {
+              "title": "The Metrics That Actually Drive Agency Revenue",
+              "url": "/metrics-that-drive-agency-revenue.html",
+              "description": "67% of agencies track wrong metrics. Discover which agency metrics predict growth, how to build an agency metrics dashboard that drives decisions, and agency metrics benchmarks tha"
+            },
+            {
+              "title": "How to Build a Recurring Revenue Model for a Creative Agency",
+              "url": "/how-to-build-a-recurring-revenue-model-for-a-creative-agency.html",
+              "description": "Learn practical steps to create a recurring revenue model for your creative agency, leveraging branding, digital marketing and Agentic AI services from MIAOON."
+            }
+          ]
+        },
+        {
+          "slug": "marketing-roi",
+          "label": "Marketing ROI",
+          "legacyArticles": [
+            {
+              "title": "How to Calculate Customer Acquisition Cost for an Agency",
+              "url": "/how-to-calculate-customer-acquisition-cost-for-an-agency.html",
+              "description": "Learn how to calculate Customer Acquisition Cost (CAC) for your agency with practical steps, formulas, and examples. Optimize spend and boost ROI."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
