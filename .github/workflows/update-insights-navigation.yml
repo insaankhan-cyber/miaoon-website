@@ -1,0 +1,45 @@
+name: Update Insights Navigation
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install editorial topic navigation
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          path = Path("index.html")
+          html = path.read_text(encoding="utf-8")
+          nav = '<nav id="pillar-navigation" aria-label="Insight topics"><div class="miaoon-topic-grid"><a href="/blog/gaas"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="12" cy="21" r="2"/><path d="m6 7 4 3m4 0 4-3m-6 8v4"/></svg><span>GaaS</span></a><a href="/blog/digital-marketing"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v5h4l9 4V3L7 7H3v4Zm4 5 2 6M19 8l3-2m-3 9 3 2"/></svg><span>Digital Marketing</span></a><a href="/blog/lead-generation"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span>Lead Generation</span></a><a href="/blog/branding-creative"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="m4 20 2-7L17 2l5 5-11 11-7 2ZM14 5l5 5M6 13l5 5"/></svg><span>Branding &amp; Creative</span></a><a href="/blog/digital-transformation"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><path d="M14 5h5v5M5 14v5h5"/></svg><span>Digital Transformation</span></a><a href="/blog/ai-customer-experience"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13v-2a9 9 0 0 1 18 0v5c0 4-4 5-8 5"/><rect x="2" y="11" width="5" height="7" rx="2"/><rect x="17" y="11" width="5" height="7" rx="2"/></svg><span>AI Customer Experience</span></a><a href="/blog/industry-solutions"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8h8v13M11 3h10v18H3M6 12h2m-2 4h2m6-9h4m-4 5h4m-4 5h4"/></svg><span>Industry Solutions</span></a><a href="/blog/business-growth"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M6 16l5-6 4 3 6-8m-6 0h6v6"/></svg><span>Business Growth</span></a></div><div class="miaoon-all-insights"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a></div></nav>'
+          css = '<style id="pillar-navigation-style">\n#pillar-navigation{margin:0 auto 28px;max-width:1100px;background:#fff;color:#222}\n#pillar-navigation .miaoon-topic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ececec;border-bottom:1px solid #ececec}\n#pillar-navigation .miaoon-topic-grid a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:90px;padding:12px 6px;color:inherit;text-decoration:none;text-align:center;font-size:13px;font-weight:500;line-height:1.4;transition:background .2s,color .2s}\n#pillar-navigation .miaoon-topic-grid a:nth-child(-n+4){border-bottom:1px solid #f0f0f0}\n#pillar-navigation svg{width:27px;height:27px;color:var(--accent,#ed6155);transition:transform .2s}\n#pillar-navigation .miaoon-topic-grid a:hover,#pillar-navigation .miaoon-topic-grid a:focus-visible{background:#fff5f2;color:var(--accent,#ed6155)}\n#pillar-navigation a:hover svg{transform:translateY(-3px)}\n#pillar-navigation .miaoon-all-insights{text-align:right;margin-top:16px}\n#pillar-navigation .miaoon-all-insights a{color:var(--accent,#ed6155);font-size:13px;font-weight:600;text-decoration:none}\n#pillar-navigation a:focus-visible{outline:2px solid var(--accent,#ed6155);outline-offset:-2px}\n@media(max-width:600px){#pillar-navigation .miaoon-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#pillar-navigation .miaoon-topic-grid a{min-height:76px;font-size:12px;border-bottom:1px solid #f0f0f0}#pillar-navigation .miaoon-topic-grid a:nth-last-child(-n+2){border-bottom:0}}\n@media(prefers-reduced-motion:reduce){#pillar-navigation a,#pillar-navigation svg{transition:none}#pillar-navigation a:hover svg{transform:none}}\n</style>'
+          html = re.sub(r'<nav\b[^>]*\bid=["\']pillar-navigation["\'][^>]*>.*?</nav>', '', html, flags=re.S)
+          html = re.sub(r'<style\b[^>]*\bid=["\']pillar-navigation-style["\'][^>]*>.*?</style>\s*', '', html, flags=re.S)
+          start = html.index('id="insights"')
+          pos = html.index('<div class="insights-grid">', start)
+          if '</section>' in html[start:pos]:
+              raise RuntimeError('Insights grid outside Insights section')
+          html = html[:pos] + nav + html[pos:]
+          if '</head>' not in html:
+              raise RuntimeError('Missing head')
+          html = html.replace('</head>', css + '\n</head>', 1)
+          path.write_text(html, encoding='utf-8')
+          print('Installed eight topic links and All Insights')
+          PY
+      - name: Commit homepage
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --cached --quiet; then
+            echo "No changes required"
+          else
+            git commit -m "Add editorial Insights topic navigation"
+            git push origin main
+          fi
