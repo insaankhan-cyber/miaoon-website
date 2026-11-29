@@ -390,6 +390,20 @@
       "contentType": "informational",
       "date": "2026-11-29T05:16:47.337Z",
       "publishDay": "2026-11-29"
+    },
+    {
+      "id": "MIA-V2-002",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "diagnosing-search-indexing-issues-with-url-inspection",
+      "title": "Diagnosing Search Indexing Issues with URL Inspection",
+      "keyword": "search indexing issues with url inspection",
+      "pillar": "digital-marketing",
+      "cluster": "seo",
+      "publicPath": "/blog/digital-marketing/seo/diagnosing-search-indexing-issues-with-url-inspection",
+      "file": "blog/digital-marketing/seo/diagnosing-search-indexing-issues-with-url-inspection/index.html",
+      "contentType": "informational",
+      "date": "2026-11-29T05:22:51.238Z",
+      "publishDay": "2026-11-29"
     }
   ]
 }
