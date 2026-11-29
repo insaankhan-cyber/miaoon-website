@@ -432,6 +432,20 @@
       "contentType": "informational",
       "date": "2026-11-29T05:23:42.311Z",
       "publishDay": "2026-11-29"
+    },
+    {
+      "id": "MIA-V2-006",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-ai-ready-business-websites",
+      "title": "Building AI-Ready Business Websites",
+      "keyword": "ai-ready business websites",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/building-ai-ready-business-websites",
+      "file": "blog/digital-transformation/websites/building-ai-ready-business-websites/index.html",
+      "contentType": "informational",
+      "date": "2026-11-29T05:24:04.013Z",
+      "publishDay": "2026-11-29"
     }
   ]
 }
