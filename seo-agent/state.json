@@ -404,6 +404,20 @@
       "contentType": "informational",
       "date": "2026-11-29T05:22:51.238Z",
       "publishDay": "2026-11-29"
+    },
+    {
+      "id": "MIA-V2-003",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-predictable-inbound-lead-generation-engine",
+      "title": "Building a Predictable Inbound Lead Generation Engine",
+      "keyword": "a predictable inbound lead generation engine",
+      "pillar": "lead-generation",
+      "cluster": "inbound",
+      "publicPath": "/blog/lead-generation/inbound/building-a-predictable-inbound-lead-generation-engine",
+      "file": "blog/lead-generation/inbound/building-a-predictable-inbound-lead-generation-engine/index.html",
+      "contentType": "informational",
+      "date": "2026-11-29T05:23:03.380Z",
+      "publishDay": "2026-11-29"
     }
   ]
 }
