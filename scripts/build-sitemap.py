@@ -47,7 +47,9 @@ def normalized_path(url):
         return None
     if path.endswith('/index.html'):
         path = path[:-len("index.html")]
-    if path != '/' and not (path.endswith('.html') or path.endswith('/')):
+    if path.startswith('/blog/') or path == '/blog':
+        if not path.endswith('.html'): path=path.rstrip('/')
+    elif path != '/' and not (path.endswith('.html') or path.endswith('/')):
         return None
     return path
 
@@ -61,9 +63,10 @@ def main():
     missing_files = []
     for href in parser.hrefs:
         path = normalized_path(href)
-        if not path or not path.endswith('.html'):
+        if not path:
             continue
         local_file = ROOT / path.lstrip('/')
+        if not path.endswith('.html'): local_file = local_file / 'index.html'
         if not local_file.is_file():
             missing_files.append(path)
             continue
@@ -83,7 +86,15 @@ def main():
             path = normalized_path(elem.text)
             if path:
                 existing_paths.add(path)
-    all_paths = existing_paths | article_paths | {'/blog/', '/'}
+    all_paths = existing_paths | article_paths | {'/blog', '/'}
+    for file in (ROOT/'blog').rglob('index.html'):
+        rel=file.relative_to(ROOT).as_posix()
+        path='/' + rel[:-len('/index.html')]
+        html=file.read_text(encoding='utf-8',errors='replace')
+        if re.search(r'<meta\b[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex',html,re.I):
+            all_paths.discard(path)
+        elif path == '/blog' or 'PILLAR_ARTICLES_START' in html or path in article_paths:
+            all_paths.add(path)
     output = ET.Element(f'{{{NS}}}urlset')
     for path in sorted(all_paths, key=lambda p: (p != '/', p)):
         url = ET.SubElement(output, f'{{{NS}}}url')
