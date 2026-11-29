@@ -376,6 +376,20 @@
       "keyword": "healthcare services branding",
       "date": "2026-11-28T10:44:39.329Z",
       "publishDay": "2026-11-28"
+    },
+    {
+      "id": "MIA-V2-001",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "designing-ai-agent-tool-permissions-for-enterprise-teams",
+      "title": "Designing AI Agent Tool Permissions for Enterprise Teams",
+      "keyword": "ai agent tool permissions for enterprise teams",
+      "pillar": "gaas",
+      "cluster": "ai-agents",
+      "publicPath": "/blog/gaas/ai-agents/designing-ai-agent-tool-permissions-for-enterprise-teams",
+      "file": "blog/gaas/ai-agents/designing-ai-agent-tool-permissions-for-enterprise-teams/index.html",
+      "contentType": "informational",
+      "date": "2026-11-29T05:16:47.337Z",
+      "publishDay": "2026-11-29"
     }
   ]
 }
