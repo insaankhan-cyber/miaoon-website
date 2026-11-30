@@ -488,6 +488,20 @@
       "contentType": "informational",
       "date": "2026-11-30T12:00:53.497Z",
       "publishDay": "2026-11-30"
+    },
+    {
+      "id": "MIA-V2-011",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-agent-reliability-testing-before-production",
+      "title": "AI Agent Reliability Testing Before Production",
+      "keyword": "ai agent reliability testing before production",
+      "pillar": "gaas",
+      "cluster": "ai-agents",
+      "publicPath": "/blog/gaas/ai-agents/ai-agent-reliability-testing-before-production",
+      "file": "blog/gaas/ai-agents/ai-agent-reliability-testing-before-production/index.html",
+      "contentType": "informational",
+      "date": "2026-11-30T12:01:33.615Z",
+      "publishDay": "2026-11-30"
     }
   ],
   "researchCursor": {
