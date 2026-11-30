@@ -502,6 +502,20 @@
       "contentType": "informational",
       "date": "2026-11-30T12:01:33.615Z",
       "publishDay": "2026-11-30"
+    },
+    {
+      "id": "MIA-V2-012",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "seo-for-javascript-rendered-service-websites",
+      "title": "SEO for JavaScript-Rendered Service Websites",
+      "keyword": "seo for javascript-rendered service websites",
+      "pillar": "digital-marketing",
+      "cluster": "seo",
+      "publicPath": "/blog/digital-marketing/seo/seo-for-javascript-rendered-service-websites",
+      "file": "blog/digital-marketing/seo/seo-for-javascript-rendered-service-websites/index.html",
+      "contentType": "informational",
+      "date": "2026-11-30T12:02:28.077Z",
+      "publishDay": "2026-11-30"
     }
   ],
   "researchCursor": {
