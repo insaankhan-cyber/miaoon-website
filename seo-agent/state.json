@@ -460,6 +460,20 @@
       "contentType": "informational",
       "date": "2026-11-30T12:00:31.754Z",
       "publishDay": "2026-11-30"
+    },
+    {
+      "id": "MIA-V2-008",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "automating-student-admission-follow-ups",
+      "title": "Automating Student Admission Follow-Ups",
+      "keyword": "student admission follow-ups",
+      "pillar": "industry-solutions",
+      "cluster": "education",
+      "publicPath": "/blog/industry-solutions/education/automating-student-admission-follow-ups",
+      "file": "blog/industry-solutions/education/automating-student-admission-follow-ups/index.html",
+      "contentType": "informational",
+      "date": "2026-11-30T12:00:42.922Z",
+      "publishDay": "2026-11-30"
     }
   ],
   "researchCursor": {
