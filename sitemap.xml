@@ -133,6 +133,9 @@
     <loc>https://www.miaoon.in/blog/business-growth/growth-strategy</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/business-growth/growth-strategy/building-a-predictable-business-growth-engine</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth/marketing-roi</loc>
   </url>
   <url>
@@ -191,6 +194,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/education</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/industry-solutions/education/automating-student-admission-follow-ups</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/healthcare</loc>
@@ -524,13 +530,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/industry-solutions/education/automating-student-admission-follow-ups</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/business-growth/growth-strategy/building-a-predictable-business-growth-engine</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
