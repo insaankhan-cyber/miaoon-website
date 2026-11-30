@@ -446,6 +446,20 @@
       "contentType": "informational",
       "date": "2026-11-29T05:24:04.013Z",
       "publishDay": "2026-11-29"
+    },
+    {
+      "id": "MIA-V2-007",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-chatbots-vs-traditional-chatbots",
+      "title": "AI Chatbots vs Traditional Chatbots",
+      "keyword": "ai chatbots vs traditional chatbots",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/ai-chatbots-vs-traditional-chatbots",
+      "file": "blog/ai-customer-experience/chatbots/ai-chatbots-vs-traditional-chatbots/index.html",
+      "contentType": "informational",
+      "date": "2026-11-30T12:00:31.754Z",
+      "publishDay": "2026-11-30"
     }
   ],
   "researchCursor": {
