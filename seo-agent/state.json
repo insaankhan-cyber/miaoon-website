@@ -530,6 +530,20 @@
       "contentType": "informational",
       "date": "2026-12-01T19:42:54.020Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-V2-014",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "mapping-brand-portfolio-overlap-after-acquisitions",
+      "title": "Mapping Brand Portfolio Overlap After Acquisitions",
+      "keyword": "mapping brand portfolio overlap after acquisitions",
+      "pillar": "branding-creative",
+      "cluster": "brand-strategy",
+      "publicPath": "/blog/branding-creative/brand-strategy/mapping-brand-portfolio-overlap-after-acquisitions",
+      "file": "blog/branding-creative/brand-strategy/mapping-brand-portfolio-overlap-after-acquisitions/index.html",
+      "contentType": "informational",
+      "date": "2026-12-01T19:43:00.901Z",
+      "publishDay": "2026-12-02"
     }
   ],
   "researchCursor": {
