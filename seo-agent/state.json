@@ -558,6 +558,20 @@
       "contentType": "informational",
       "date": "2026-12-01T19:43:08.100Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-V2-017",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-customer-support-chatbot-for-your-website",
+      "title": "Building a Customer Support Chatbot for Your Website",
+      "keyword": "a customer support chatbot for your website",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/building-a-customer-support-chatbot-for-your-website",
+      "file": "blog/ai-customer-experience/chatbots/building-a-customer-support-chatbot-for-your-website/index.html",
+      "contentType": "informational",
+      "date": "2026-12-01T19:43:21.986Z",
+      "publishDay": "2026-12-02"
     }
   ],
   "researchCursor": {
