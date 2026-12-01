@@ -178,6 +178,9 @@
     <loc>https://www.miaoon.in/blog/digital-transformation/websites/building-ai-ready-business-websites</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/websites/choosing-static-vs-dynamic-website-architecture</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/gaas</loc>
   </url>
   <url>
@@ -542,9 +545,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/websites/choosing-static-vs-dynamic-website-architecture</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
