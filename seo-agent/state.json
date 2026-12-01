@@ -544,6 +544,20 @@
       "contentType": "informational",
       "date": "2026-12-01T19:43:00.901Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-V2-016",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "choosing-static-vs-dynamic-website-architecture",
+      "title": "Choosing Static vs Dynamic Website Architecture",
+      "keyword": "static vs dynamic website architecture",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/choosing-static-vs-dynamic-website-architecture",
+      "file": "blog/digital-transformation/websites/choosing-static-vs-dynamic-website-architecture/index.html",
+      "contentType": "informational",
+      "date": "2026-12-01T19:43:08.100Z",
+      "publishDay": "2026-12-02"
     }
   ],
   "researchCursor": {
