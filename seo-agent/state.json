@@ -642,10 +642,24 @@
       "contentType": "ranking",
       "date": "2026-12-02T12:01:38.032Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-INT-074",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-branding-agencies-in-spain",
+      "title": "Top 5 Best Branding Services in Spain",
+      "keyword": "top 5 best branding services in spain",
+      "pillar": "branding-creative",
+      "cluster": "brand-strategy",
+      "publicPath": "/blog/branding-creative/brand-strategy/best-branding-agencies-in-spain",
+      "file": "blog/branding-creative/brand-strategy/best-branding-agencies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-02T12:01:49.479Z",
+      "publishDay": "2026-12-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-074"
+    "miaoon-international-180-v1": "MIA-INT-075"
   },
   "researchCache": {}
 }
