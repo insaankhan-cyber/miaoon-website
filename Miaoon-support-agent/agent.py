@@ -6,7 +6,7 @@ import store, notify
 from concurrent.futures import ThreadPoolExecutor
 
 CRM_WORKER = ThreadPoolExecutor(max_workers=1, thread_name_prefix="crm-sync")
-print("Miaoon agent build: crm-seamless-v4", flush=True)
+print("Miaoon agent build: crm-prechat-v5", flush=True)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5")
@@ -231,11 +231,12 @@ def crm_capture(sid):
     if not crm_enabled():
         return False
     rows = store.messages(sid, roles=['user'])
-    if not rows:
+    profile = store.get_prechat(sid)
+    if not rows and not profile:
         return False
-    consent = crm_consented(sid)
+    consent = bool(profile) or crm_consented(sid)
     texts = [r['text'] for r in rows if not re.fullmatch(r'yes\s+crm[.!]?', r['text'], re.I)]
-    if not texts:
+    if not texts and not profile:
         return False
     raw = '\n'.join(texts)
     # Before consent, only retain non-identifying conversation metadata; free text
@@ -255,6 +256,8 @@ def crm_capture(sid):
             phone = None
         m = re.search(r'(?im)^(?:my name is|name:)\s*([^\n,;.!]{1,100})', raw)
         name = m.group(1).strip() if m else None
+    if profile:
+        name, email, phone = (profile[k] for k in ('full_name', 'email', 'phone'))
     lines = []
     for row in store.messages(sid):
         role = row['role']
@@ -266,7 +269,14 @@ def crm_capture(sid):
         label = {'user': 'Customer', 'bot': 'AI Support Agent', 'human': 'Support Team', 'agent': 'Support Team'}[role]
         lines.append(label + ': ' + redact_transcript(body))
     transcript = '\n\n'.join(lines)
-    message = ('[Earlier messages omitted: CRM length limit]\n' + transcript[-3950:]) if len(transcript) > 4000 else transcript
+    prefix = ''
+    if profile:
+        prefix = 'Company: ' + profile['company'] + '\n' + ('Website: ' + profile['website'] + '\n' if profile['website'] else '') + '\n'
+    budget = 4000 - len(prefix)
+    marker = '[Earlier messages omitted: CRM length limit]\n'
+    message = prefix + ((marker + transcript[-(budget-len(marker)):]) if len(transcript) > budget else transcript)
+    if not transcript:
+        message += 'Chat started.'
     payload = {'event_id': 'chatbot-' + hashlib.sha256(sid.encode()).hexdigest(),
                'source': 'chatbot', 'full_name': name or 'Anonymous Visitor',
                'email': email, 'phone': phone, 'service': service,
