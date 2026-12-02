@@ -255,7 +255,21 @@ def crm_capture(sid):
             phone = None
         m = re.search(r'(?im)^(?:my name is|name:)\s*([^\n,;.!]{1,100})', raw)
         name = m.group(1).strip() if m else None
-        message = '\n'.join('Customer: '+t for t in texts)[-4000:]
+        lines = []
+        for row in store.messages(sid):
+            role = row['role']
+            if role not in ('user', 'bot', 'human', 'agent'):
+                continue
+            body = row['text'].replace(CRM_NOTICE, '').strip()
+            if not body or (role == 'user' and re.fullmatch(r'yes\s+crm[.!]?', body, re.I)):
+                continue
+            label = {'user': 'Customer', 'bot': 'AI Support Agent', 'human': 'Support Team', 'agent': 'Support Team'}[role]
+            lines.append(label + ': ' + body)
+        transcript = '\n\n'.join(lines)
+        if len(transcript) > 4000:
+            message = '[Earlier messages omitted: CRM length limit]\n' + transcript[-3950:]
+        else:
+            message = transcript
     else:
         # Keep one anonymous lead for every chat, even without consent.
         message = f'Anonymous chatbot conversation. Customer messages: {len(texts)}. Transcript available in CRM after visitor consent.'
