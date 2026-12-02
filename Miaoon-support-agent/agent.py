@@ -3,16 +3,19 @@ Claude reads the company profile (data/knowledge.md) and the brand voice (voice.
 and calls the hand_off_to_team tool when a person is needed."""
 import os, re, json, time, urllib.error, urllib.request, hashlib
 import store, notify
+from concurrent.futures import ThreadPoolExecutor
+
+CRM_WORKER = ThreadPoolExecutor(max_workers=1, thread_name_prefix="crm-sync")
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5")
 KNOWLEDGE = open(os.path.join(BASE, "data", "knowledge.md"), encoding="utf-8").read()
 VOICE = open(os.path.join(BASE, "voice.md"), encoding="utf-8").read()
-SYSTEM = VOICE + "\n\n# Miaoon knowledge base\n" + KNOWLEDGE
+SYSTEM = VOICE + "\n\n# Miaoon knowledge base\n" + KNOWLEDGE + "\n\nCRM logging is automatic. Ordinary service interest is not a reason to hand off. Keep answering questions and exploring requirements. Only hand off when a human is genuinely needed, such as an explicit request for a person, proposal, quote or meeting, a complaint or urgent issue."
 
 TOOLS = [{
     "name": "hand_off_to_team",
-    "description": "Pass this conversation to the Miaoon team (a human) with full context. Use for leads, complaints, urgent issues, or questions that need a person.",
+    "description": "Pass this conversation to the Miaoon team (a human) with full context. Use only when a person is genuinely needed, not merely because a visitor expresses interest in a service.",
     "input_schema": {"type": "object", "properties": {
         "kind": {"type": "string", "enum": ["lead", "complaint", "urgent", "support"]},
         "reason": {"type": "string", "description": "Short reason for the handoff"},
@@ -68,7 +71,8 @@ def llm_configured():
 
 def model_name():
     p = provider()
-    return os.getenv("LLM_MODEL") or (MODEL if p == "anthropic" else PRESETS[p][2])
+    configured = [m.strip() for m in os.getenv("LLM_MODELS", "").split(",") if m.strip()]
+    return os.getenv("LLM_MODEL") or (configured[0] if configured else (MODEL if p == "anthropic" else PRESETS[p][2]))
 
 
 def _post(url, headers, body, waits=(2, 4)):
@@ -84,29 +88,31 @@ def _post(url, headers, body, waits=(2, 4)):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            detail = e.read()[:200]
+            e.read()
             if e.code in (429, 500, 502, 503, 504) and i < len(waits):
                 print(f"LLM busy ({e.code}), retrying in {waits[i]}s")
                 time.sleep(waits[i])
                 continue
-            print("LLM HTTP error:", e.code, detail)
+            print("LLM HTTP error:", e.code, flush=True)
             return None
         except Exception as e:
-            print("LLM error:", e)
+            print("LLM error:", type(e).__name__, flush=True)
             return None
 
 
 def fallback_models():
     env = os.getenv("LLM_FALLBACK_MODELS")
     if env is not None:
-        return [m.strip() for m in env.split(",") if m.strip()]
-    return ["gemini-flash-lite-latest"] if provider() == "gemini" else []
+        return [m.strip() for m in env.split(",") if m.strip() and m.strip() != model_name()]
+    configured = [m.strip() for m in os.getenv("LLM_MODELS", "").split(",") if m.strip() and m.strip() != model_name()]
+    return configured or (["gemini-flash-lite-latest"] if provider() == "gemini" else [])
 
 
 def _api(system, messages, max_tokens=600, tools=None):
     """Returns Anthropic-style content blocks [{type:text|tool_use,...}] or None on failure."""
     key = _key()
     if not key:
+        print("LLM unavailable: no configured API key", flush=True)
         return None
     if provider() == "anthropic":
         body = {"model": model_name(), "max_tokens": max_tokens, "system": system, "messages": messages}
@@ -125,10 +131,11 @@ def _api(system, messages, max_tokens=600, tools=None):
         d = _post(base.rstrip("/") + "/chat/completions", {"Authorization": "Bearer " + key, "Content-Type": "application/json"}, body)
         if d is not None:
             break
-        print("Model", mdl, "failed; trying next" if mdl != fallback_models()[-1:] and fallback_models() else "failed")
+        print("LLM model failed:", mdl, flush=True)
     try:
         m = d["choices"][0]["message"]
     except Exception:
+        print("LLM returned no usable message", flush=True)
         return None
     blocks = []
     if m.get("content"):
@@ -268,6 +275,14 @@ def crm_capture(sid):
         return False
 
 
+def crm_sync_safe(sid):
+    try:
+        if not crm_capture(sid):
+            time.sleep(2)
+            crm_capture(sid)
+    except Exception as exc:
+        print("Chatbot CRM worker error:", type(exc).__name__, flush=True)
+
 def escalate(sid, kind, reason, summary=None, lead_in=""):
     kind = kind if kind in MSG else "support"
     c = store.conv(sid)
@@ -283,9 +298,10 @@ def respond(sid, text):
     text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text).strip()[:1000]
     c = store.conv(sid)
     store.add_msg(sid, "user", text)
-    synced = crm_capture(sid)
+    if crm_enabled():
+        CRM_WORKER.submit(crm_sync_safe, sid)
     if crm_enabled() and re.fullmatch(r"yes\s+crm[.!]?", text, re.I) and crm_consented(sid):
-        return _reply(sid, "Thank you. Your enquiry is saved in our CRM." if synced else "CRM submission could not be confirmed. Your chat is saved here; reply YES CRM to retry.")
+        return _reply(sid, "Thank you for your permission. How else can I help you?")
     contact = find_contact(text)
     if contact and not c["contact"]:
         store.set_conv(sid, contact=contact)
@@ -298,13 +314,10 @@ def respond(sid, text):
     kind = trigger(text)
     if kind:
         return escalate(sid, kind, f"Matched {kind} keywords")
-    if crm_enabled() and SALES.search(text):
-        print("Chatbot CRM: sales enquiry detected", flush=True)
-        return escalate(sid, "lead", "Explicit sales enquiry", summary="Visitor requested information about Miaoon services.")
     out = call_llm(sid)
     if out is None:
-        return escalate(sid, "support", "AI service unavailable (check API key or rate limit)",
-                        lead_in="I'm having trouble answering right now, so I've passed this to the team.")
+        print("Chatbot AI unavailable; keeping conversation in bot mode", flush=True)
+        return _reply(sid, "I'm temporarily unable to generate an answer. Please try again, or ask to speak to our team if you prefer.")
     if out["handoff"]:
         h = out["handoff"]
         return escalate(sid, h.get("kind", "support"), h.get("reason") or "Agent chose to hand off", h.get("summary"), out["reply"])
