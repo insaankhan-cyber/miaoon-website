@@ -118,6 +118,38 @@ class H(BaseHTTPRequestHandler):
         except Exception:
             return self._send(400, {"error": "bad request"})
         sid = str(b.get("sid") or b.get("session_id") or "")
+        if u.path == "/api/prechat":
+            if not SID.fullmatch(sid) or not isinstance(b, dict):
+                return self._send(400, {"error": "Invalid session"})
+            if limited(self._ip()):
+                return self._send(429, {"error": "Please try again in a minute."})
+            try:
+                limits = {"full_name": 100, "email": 254, "phone": 32, "company": 150, "website": 200}
+                data = {}
+                for key, limit in limits.items():
+                    value = b.get(key, "")
+                    if not isinstance(value, str) or len(value) > limit or any(ord(c) < 32 for c in value):
+                        raise ValueError()
+                    data[key] = value.strip()
+                data['email'] = data['email'].lower()
+                data['phone'] = re.sub(r'[ ()-]', '', data['phone'])
+                if not data['full_name'] or not data['company'] or b.get('privacy_acknowledged') is not True:
+                    raise ValueError()
+                if not re.fullmatch(r'[^\s@]+@[^\s@]+\.[^\s@]+', data['email']) or not re.fullmatch(r'\+?[0-9]{7,15}', data['phone']):
+                    raise ValueError()
+                if data['website']:
+                    site = urlparse(data['website'] if '://' in data['website'] else 'https://' + data['website'])
+                    if site.scheme not in ('http','https') or not site.hostname or '.' not in site.hostname or site.username or site.password or re.search(r'\s', data['website']):
+                        raise ValueError()
+                    data['website'] = site.geturl()
+            except (ValueError, TypeError):
+                return self._send(400, {"error": "Please check your contact details and privacy acknowledgement."})
+            store.save_prechat(sid, data)
+            saved = store.get_prechat(sid)
+            store.set_conv(sid, contact=saved['email'])
+            if agent.crm_enabled():
+                agent.CRM_WORKER.submit(agent.crm_sync_safe, sid)
+            return self._send(200, {"ok": True})
         if u.path == "/api/chat":
             msg = str(b.get("message", "")).strip()
             if not SID.match(sid) or not msg:
