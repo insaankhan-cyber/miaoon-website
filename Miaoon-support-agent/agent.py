@@ -281,7 +281,7 @@ def crm_capture(sid):
                'source': 'chatbot', 'full_name': name or 'Anonymous Visitor',
                'email': email, 'phone': phone, 'service': service,
                'message': message, 'privacy_acknowledged': consent}
-    req = urllib.request.Request('https://miaoon-voice-agent.onrender.com/api/leads/capture',
+    req = urllib.request.Request('https://gmigygdqumbpnjfvertl.supabase.co/functions/v1/lead-capture',
         data=json.dumps(payload, ensure_ascii=False).encode(), headers={
         'Authorization': 'Bearer ' + os.getenv('LEAD_CAPTURE_API_KEY', '').strip(),
         'Content-Type': 'application/json', 'User-Agent': 'MiaoonSupportAgent/1.0'}, method='POST')
