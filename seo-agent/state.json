@@ -600,10 +600,24 @@
       "contentType": "ranking",
       "date": "2026-12-02T12:01:14.715Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-INT-071",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-branding-agencies-in-germany",
+      "title": "Top 5 Best Branding Services in Germany",
+      "keyword": "top 5 best branding services in germany",
+      "pillar": "branding-creative",
+      "cluster": "brand-strategy",
+      "publicPath": "/blog/branding-creative/brand-strategy/best-branding-agencies-in-germany",
+      "file": "blog/branding-creative/brand-strategy/best-branding-agencies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-02T12:01:21.241Z",
+      "publishDay": "2026-12-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-071"
+    "miaoon-international-180-v1": "MIA-INT-072"
   },
   "researchCache": {}
 }
