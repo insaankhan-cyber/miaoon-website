@@ -42,11 +42,6 @@
   const css = document.createElement('style');
 
   css.textContent = `
-    #miaoon-prechat { padding:16px; overflow-y:auto; flex:1; }
-    #miaoon-prechat label { display:block; margin:8px 0; font-size:13px; }
-    #miaoon-prechat input:not([type=checkbox]) { display:block; width:100%; padding:8px; border:1px solid #ccc; border-radius:7px; font:inherit; }
-    #miaoon-prechat button { width:100%; padding:10px; background:#eb6b5e; color:#fff; border:0; border-radius:8px; cursor:pointer; font-weight:bold; }
-    #miaoon-prechat-error { color:#a22; font-size:12px; }
     #miaoon-launcher {
       position:fixed;
       bottom:22px;
@@ -242,18 +237,6 @@
       </div>
     </div>
 
-    <form id="miaoon-prechat">
-      <strong>Welcome to Miaoon</strong>
-      <div>Tell us a little about yourself to start chatting.</div>
-      <label>Name<input name="full_name" autocomplete="name" maxlength="100" required></label>
-      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-      <label>Phone number<input name="phone" type="tel" autocomplete="tel" maxlength="32" required></label>
-      <label>Company name<input name="company" autocomplete="organization" maxlength="150" required></label>
-      <label>Website (optional)<input name="website" autocomplete="url" maxlength="200" placeholder="example.com"></label>
-      <label><input name="privacy" type="checkbox" required> I agree to share my details and chat with Miaoon for service and enquiry follow-up. <a href="https://www.miaoon.in/privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy policy</a></label>
-      <button type="submit">Start Chat</button>
-      <div id="miaoon-prechat-error" role="alert"></div>
-    </form>
     <div id="miaoon-messages" aria-live="polite"></div>
 
     <form id="miaoon-form">
@@ -278,35 +261,6 @@
   const $ = s => chat.querySelector(s);
   const messages = $('#miaoon-messages');
 
-  let ready = false;
-  function showStage() {
-    $('#miaoon-prechat').style.display = ready ? 'none' : 'block';
-    messages.style.display = ready ? '' : 'none';
-    $('#miaoon-form').style.display = ready ? '' : 'none';
-  }
-  try { ready = sessionStorage.getItem('miaoon-prechat-ready') === sid; } catch {}
-  $('#miaoon-prechat').onsubmit = async e => {
-    e.preventDefault();
-    if(busy) return;
-    const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form));
-    delete data.privacy;
-    busy = true;
-    const btn = form.querySelector('button');
-    btn.disabled = true;
-    $('#miaoon-prechat-error').textContent = '';
-    try {
-      const r = await fetch(`${API}/api/prechat`, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...data, sid, privacy_acknowledged:true})});
-      if(!r.ok) throw Error('Please check your details or try again shortly.');
-      ready = true;
-      try { sessionStorage.setItem('miaoon-prechat-ready',sid); } catch {}
-      form.reset();
-      showStage();
-      $('#miaoon-input').focus();
-    } catch(err) { $('#miaoon-prechat-error').textContent = err.message || 'Unable to connect. Please try again.'; }
-    finally { busy = false; btn.disabled = false; }
-  };
-  showStage();
   let open = false;
   let last = 0;
   let busy = false;
@@ -340,7 +294,7 @@
       'Open Miaoon support chat'
     );
 
-    if(v) (ready ? $('#miaoon-input') : $('#miaoon-prechat input')).focus();
+    if(v) $('#miaoon-input').focus();
   }
 
   launch.onclick = () => toggle(!open);
@@ -353,9 +307,6 @@
 
     sid = newSessionId();
     saveSessionId(sid);
-    ready = false;
-    $('#miaoon-prechat').reset();
-    showStage();
 
     last = 0;
     viewGeneration++;
@@ -366,7 +317,7 @@
 
     add(welcome,'bot');
 
-    $('#miaoon-prechat input').focus();
+    $('#miaoon-input').focus();
   };
 
   function record(m){
@@ -435,7 +386,7 @@
   $('#miaoon-form').onsubmit = async e => {
     e.preventDefault();
 
-    if(busy || !ready) return;
+    if(busy) return;
 
     const input = $('#miaoon-input');
     const msg = input.value.trim();
@@ -522,10 +473,10 @@
 
   add(welcome,'bot');
 
-  if(ready) history().then(()=>{});
+  history().then(()=>{});
 
   setInterval(()=>{
-    if(open && ready && !busy) poll();
+    if(open && !busy) poll();
   },4500);
 
 })();
