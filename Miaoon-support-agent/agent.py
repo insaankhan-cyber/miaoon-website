@@ -184,6 +184,7 @@ MSG = {
 
 
 def _reply(sid, text):
+    text += crm_prompt(sid)
     store.add_msg(sid, "bot", text)
     return {"reply": text, "status": store.conv(sid)["status"], "last_id": store.last_id(sid)}
 
@@ -195,45 +196,76 @@ def crm_enabled():
     return os.getenv("CHATBOT_CAPTURE_ENABLED", "").strip().lower() == "true" and len(os.getenv("LEAD_CAPTURE_API_KEY", "").strip()) >= 32
 
 
-def crm_sales_contact(sid):
-    if not crm_enabled():
-        return ""
-    row = store._run("select contact from handoffs where sid=? and status='open' and kind='lead' order by id desc limit 1", (sid,), "one")
-    return (row["contact"] or "").strip() if row else ""
+CRM_NOTICE = "To share your contact details and chat with our CRM team, reply YES CRM. This is optional. Privacy policy: https://www.miaoon.in/privacy-policy.html."
+
+def crm_consented(sid):
+    offered = False
+    for row in store.messages(sid):
+        if row['role'] == 'bot' and CRM_NOTICE in row['text']:
+            offered = True
+        if offered and row['role'] == 'user' and re.fullmatch(r'yes\s+crm[.!]?', row['text'], re.I):
+            return True
+    return False
 
 
 def crm_prompt(sid):
-    if not crm_sales_contact(sid):
-        return ""
-    return " To save your contact details in our sales CRM for this enquiry, reply YES CRM. Privacy policy: https://www.miaoon.in/privacy-policy.html. This is optional."
+    if not crm_enabled() or crm_consented(sid):
+        return ''
+    if any(CRM_NOTICE in r['text'] for r in store.messages(sid, roles=['bot'])):
+        return ''
+    return ' ' + CRM_NOTICE
 
 
 def crm_capture(sid):
-    contact = crm_sales_contact(sid)
-    if not contact:
-        return None
-    email = contact.lower() if EMAIL.fullmatch(contact) else ""
-    phone = re.sub(r"[ ()-]", "", contact) if not email else ""
-    if not email and not re.fullmatch(r"\+?[0-9]{7,15}", phone):
-        return "I couldn't validate your contact details for CRM submission. Our support team still has your enquiry."
-    payload = {"event_id": "chatbot-" + hashlib.sha256(sid.encode()).hexdigest(),
-               "source": "chatbot", "full_name": "Chatbot enquiry",
-               "email": email or None, "phone": phone or None,
-               "message": "Visitor requested sales follow-up via Miaoon chatbot.",
-               "privacy_acknowledged": True}
-    req = urllib.request.Request("https://miaoon-voice-agent.onrender.com/api/leads/capture",
-        data=json.dumps(payload).encode(), headers={"Authorization": "Bearer " + os.getenv("LEAD_CAPTURE_API_KEY", "").strip(),
-        "Content-Type": "application/json", "User-Agent": "MiaoonSupportAgent/1.0"}, method="POST")
+    if not crm_enabled():
+        return False
+    rows = store.messages(sid, roles=['user'])
+    if not rows:
+        return False
+    consent = crm_consented(sid)
+    texts = [r['text'] for r in rows if not re.fullmatch(r'yes\s+crm[.!]?', r['text'], re.I)]
+    if not texts:
+        return False
+    raw = '\n'.join(texts)
+    # Before consent, only retain non-identifying conversation metadata; free text
+    # can contain names, addresses or other identifiers that regex cannot remove.
+    service = next((label for label, rx in (
+        ('Digital Marketing', r'\bdigital marketing\b'), ('Lead Generation', r'\blead generation\b'),
+        ('SEO & GEO', r'\b(?:seo|geo)\b'), ('Branding & Creative', r'\b(?:branding|creative)\b'),
+        ('Website', r'\bwebsite\b'), ('AI Automation', r'\b(?:automation|ai agent)\b'))
+        if re.search(rx, raw, re.I)), None)
+    email = phone = name = None
+    if consent:
+        m = EMAIL.search(raw)
+        email = m.group(0).lower() if m else None
+        m = PHONE.search(raw)
+        phone = re.sub(r'[ ()-]', '', m.group(0)) if m else None
+        if phone and not re.fullmatch(r'\+?[0-9]{7,15}', phone):
+            phone = None
+        m = re.search(r'(?im)^(?:my name is|name:)\s*([^\n,;.!]{1,100})', raw)
+        name = m.group(1).strip() if m else None
+        message = '\n'.join('Customer: '+t for t in texts)[-4000:]
+    else:
+        # Keep one anonymous lead for every chat, even without consent.
+        message = f'Anonymous chatbot conversation. Customer messages: {len(texts)}. Transcript available in CRM after visitor consent.'
+    payload = {'event_id': 'chatbot-' + hashlib.sha256(sid.encode()).hexdigest(),
+               'source': 'chatbot', 'full_name': name or 'Anonymous Visitor',
+               'email': email, 'phone': phone, 'service': service,
+               'message': message, 'privacy_acknowledged': consent}
+    req = urllib.request.Request('https://miaoon-voice-agent.onrender.com/api/leads/capture',
+        data=json.dumps(payload, ensure_ascii=False).encode(), headers={
+        'Authorization': 'Bearer ' + os.getenv('LEAD_CAPTURE_API_KEY', '').strip(),
+        'Content-Type': 'application/json', 'User-Agent': 'MiaoonSupportAgent/1.0'}, method='POST')
     try:
-        with urllib.request.urlopen(req, timeout=15) as response:
+        with urllib.request.urlopen(req, timeout=8) as response:
             result = json.load(response)
-        if result.get("status") not in ("created", "duplicate") or not result.get("lead_id"):
-            raise ValueError("Unconfirmed capture")
-        print("Chatbot CRM capture:", result["status"], flush=True)
-        return "Thank you. Your sales enquiry is saved in our CRM for the team to follow up."
+        if result.get('status') not in ('created', 'updated', 'duplicate') or not result.get('lead_id'):
+            raise ValueError('Unconfirmed capture')
+        print('Chatbot CRM capture:', result['status'], flush=True)
+        return True
     except Exception as exc:
-        print("Chatbot CRM capture unconfirmed:", type(exc).__name__, getattr(exc, "code", ""), flush=True)
-        return "CRM submission could not be confirmed. Your support enquiry is still saved. Reply YES CRM again to retry."
+        print('Chatbot CRM capture unconfirmed:', type(exc).__name__, getattr(exc, 'code', ''), flush=True)
+        return False
 
 
 def escalate(sid, kind, reason, summary=None, lead_in=""):
@@ -244,24 +276,23 @@ def escalate(sid, kind, reason, summary=None, lead_in=""):
     h = next(x for x in store.handoffs() if x["id"] == hid)
     notify.handoff(h, store.history(sid, 20))
     tail = f" They'll reach you on {c['contact']}." if c["contact"] else " What's the best email or WhatsApp number to reach you on?"
-    return _reply(sid, (lead_in or MSG[kind]) + tail + (crm_prompt(sid) if kind == "lead" else ""))
+    return _reply(sid, (lead_in or MSG[kind]) + tail)
 
 
 def respond(sid, text):
     text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text).strip()[:1000]
     c = store.conv(sid)
     store.add_msg(sid, "user", text)
-    if re.fullmatch(r"yes\s+crm[.!]?", text, re.I) and any(role == "bot" and "reply YES CRM" in msg for role, msg in store.history(sid, 20)):
-        result = crm_capture(sid)
-        if result is not None:
-            return _reply(sid, result)
+    synced = crm_capture(sid)
+    if crm_enabled() and re.fullmatch(r"yes\s+crm[.!]?", text, re.I) and crm_consented(sid):
+        return _reply(sid, "Thank you. Your enquiry is saved in our CRM." if synced else "CRM submission could not be confirmed. Your chat is saved here; reply YES CRM to retry.")
     contact = find_contact(text)
     if contact and not c["contact"]:
         store.set_conv(sid, contact=contact)
         store.set_handoff_contact(sid, contact)
         if c["status"] == "human":
             notify.contact_update(sid, contact)
-            return _reply(sid, f"Thanks. I've passed {contact} to the team and they'll reach out there." + crm_prompt(sid))
+            return _reply(sid, f"Thanks. I've passed {contact} to the team and they'll reach out there.")
     if c["status"] == "human":
         return _reply(sid, "Noted. I've added that to your case for the team.")
     kind = trigger(text)
