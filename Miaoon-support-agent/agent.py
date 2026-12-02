@@ -6,16 +6,17 @@ import store, notify
 from concurrent.futures import ThreadPoolExecutor
 
 CRM_WORKER = ThreadPoolExecutor(max_workers=1, thread_name_prefix="crm-sync")
+print("Miaoon agent build: crm-isolated-v3", flush=True)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5")
 KNOWLEDGE = open(os.path.join(BASE, "data", "knowledge.md"), encoding="utf-8").read()
 VOICE = open(os.path.join(BASE, "voice.md"), encoding="utf-8").read()
-SYSTEM = VOICE + "\n\n# Miaoon knowledge base\n" + KNOWLEDGE + "\n\nCRM logging is automatic. Ordinary service interest is not a reason to hand off. Keep answering questions and exploring requirements. Only hand off when a human is genuinely needed, such as an explicit request for a person, proposal, quote or meeting, a complaint or urgent issue."
+SYSTEM = VOICE + "\n\n# Miaoon knowledge base\n" + KNOWLEDGE
 
 TOOLS = [{
     "name": "hand_off_to_team",
-    "description": "Pass this conversation to the Miaoon team (a human) with full context. Use only when a person is genuinely needed, not merely because a visitor expresses interest in a service.",
+    "description": "Pass this conversation to the Miaoon team (a human) with full context. Use for leads, complaints, urgent issues, or questions that need a person.",
     "input_schema": {"type": "object", "properties": {
         "kind": {"type": "string", "enum": ["lead", "complaint", "urgent", "support"]},
         "reason": {"type": "string", "description": "Short reason for the handoff"},
@@ -71,8 +72,7 @@ def llm_configured():
 
 def model_name():
     p = provider()
-    configured = [m.strip() for m in os.getenv("LLM_MODELS", "").split(",") if m.strip()]
-    return os.getenv("LLM_MODEL") or (configured[0] if configured else (MODEL if p == "anthropic" else PRESETS[p][2]))
+    return os.getenv("LLM_MODEL") or (MODEL if p == "anthropic" else PRESETS[p][2])
 
 
 def _post(url, headers, body, waits=(2, 4)):
@@ -88,31 +88,29 @@ def _post(url, headers, body, waits=(2, 4)):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            e.read()
+            detail = e.read()[:200]
             if e.code in (429, 500, 502, 503, 504) and i < len(waits):
                 print(f"LLM busy ({e.code}), retrying in {waits[i]}s")
                 time.sleep(waits[i])
                 continue
-            print("LLM HTTP error:", e.code, flush=True)
+            print("LLM HTTP error:", e.code, detail)
             return None
         except Exception as e:
-            print("LLM error:", type(e).__name__, flush=True)
+            print("LLM error:", e)
             return None
 
 
 def fallback_models():
     env = os.getenv("LLM_FALLBACK_MODELS")
     if env is not None:
-        return [m.strip() for m in env.split(",") if m.strip() and m.strip() != model_name()]
-    configured = [m.strip() for m in os.getenv("LLM_MODELS", "").split(",") if m.strip() and m.strip() != model_name()]
-    return configured or (["gemini-flash-lite-latest"] if provider() == "gemini" else [])
+        return [m.strip() for m in env.split(",") if m.strip()]
+    return ["gemini-flash-lite-latest"] if provider() == "gemini" else []
 
 
 def _api(system, messages, max_tokens=600, tools=None):
     """Returns Anthropic-style content blocks [{type:text|tool_use,...}] or None on failure."""
     key = _key()
     if not key:
-        print("LLM unavailable: no configured API key", flush=True)
         return None
     if provider() == "anthropic":
         body = {"model": model_name(), "max_tokens": max_tokens, "system": system, "messages": messages}
@@ -131,11 +129,10 @@ def _api(system, messages, max_tokens=600, tools=None):
         d = _post(base.rstrip("/") + "/chat/completions", {"Authorization": "Bearer " + key, "Content-Type": "application/json"}, body)
         if d is not None:
             break
-        print("LLM model failed:", mdl, flush=True)
+        print("Model", mdl, "failed; trying next" if mdl != fallback_models()[-1:] and fallback_models() else "failed")
     try:
         m = d["choices"][0]["message"]
     except Exception:
-        print("LLM returned no usable message", flush=True)
         return None
     blocks = []
     if m.get("content"):
@@ -153,6 +150,10 @@ def _chat_messages(sid):
     msgs = []
     for role, text in store.history(sid, 20):
         r = "user" if role == "user" else "assistant"
+        if r == "assistant":
+            text = text.replace(CRM_NOTICE, "").strip()
+            if not text:
+                continue
         if msgs and msgs[-1]["role"] == r:
             msgs[-1]["content"] += "\n" + text
         else:
@@ -191,7 +192,10 @@ MSG = {
 
 
 def _reply(sid, text):
-    text += crm_prompt(sid)
+    try:
+        text += crm_prompt(sid)
+    except Exception as exc:
+        print("CRM notice error:", type(exc).__name__, flush=True)
     store.add_msg(sid, "bot", text)
     return {"reply": text, "status": store.conv(sid)["status"], "last_id": store.last_id(sid)}
 
@@ -294,12 +298,10 @@ def escalate(sid, kind, reason, summary=None, lead_in=""):
     return _reply(sid, (lead_in or MSG[kind]) + tail)
 
 
-def respond(sid, text):
+def _respond(sid, text):
     text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text).strip()[:1000]
     c = store.conv(sid)
     store.add_msg(sid, "user", text)
-    if crm_enabled():
-        CRM_WORKER.submit(crm_sync_safe, sid)
     if crm_enabled() and re.fullmatch(r"yes\s+crm[.!]?", text, re.I) and crm_consented(sid):
         return _reply(sid, "Thank you for your permission. How else can I help you?")
     contact = find_contact(text)
@@ -320,5 +322,16 @@ def respond(sid, text):
         return _reply(sid, "I'm temporarily unable to generate an answer. Please try again, or ask to speak to our team if you prefer.")
     if out["handoff"]:
         h = out["handoff"]
+        if h.get("kind") == "lead" and not re.search(r"\b(?:quote|proposal|meeting|demo|contact me|reach out|follow up|call me)\b", text, re.I):
+            return _reply(sid, out["reply"] or "Could you tell me more about your business and what you would like to achieve?")
         return escalate(sid, h.get("kind", "support"), h.get("reason") or "Agent chose to hand off", h.get("summary"), out["reply"])
     return _reply(sid, out["reply"] or "Could you tell me a bit more about what you need?")
+
+def respond(sid, text):
+    result = _respond(sid, text)
+    try:
+        if crm_enabled():
+            CRM_WORKER.submit(crm_sync_safe, sid)
+    except Exception as exc:
+        print("CRM queue error:", type(exc).__name__, flush=True)
+    return result
