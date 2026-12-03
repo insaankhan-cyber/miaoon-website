@@ -154,6 +154,9 @@
     <loc>https://www.miaoon.in/blog/business-growth/growth-strategy/building-a-predictable-business-growth-engine</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/business-growth/growth-strategy/scaling-business-operations-without-scaling-headcount</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth/marketing-roi</loc>
   </url>
   <url>
@@ -209,6 +212,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/ai-agents</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/ai-agents/ai-agent-memory-design-for-business-workflows</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/ai-agents/ai-agent-reliability-testing-before-production</loc>
@@ -569,13 +575,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/business-growth/growth-strategy/scaling-business-operations-without-scaling-headcount</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/ai-agents/ai-agent-memory-design-for-business-workflows</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
