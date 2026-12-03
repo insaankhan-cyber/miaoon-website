@@ -656,6 +656,20 @@
       "contentType": "ranking",
       "date": "2026-12-02T12:01:49.479Z",
       "publishDay": "2026-12-02"
+    },
+    {
+      "id": "MIA-V2-021",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "scaling-business-operations-without-scaling-headcount",
+      "title": "Scaling Business Operations Without Scaling Headcount",
+      "keyword": "scaling business operations without scaling headcount",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/scaling-business-operations-without-scaling-headcount",
+      "file": "blog/business-growth/growth-strategy/scaling-business-operations-without-scaling-headcount/index.html",
+      "contentType": "informational",
+      "date": "2026-12-03T00:50:50.829Z",
+      "publishDay": "2026-12-03"
     }
   ],
   "researchCursor": {
