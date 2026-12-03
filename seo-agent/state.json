@@ -670,6 +670,20 @@
       "contentType": "informational",
       "date": "2026-12-03T00:50:50.829Z",
       "publishDay": "2026-12-03"
+    },
+    {
+      "id": "MIA-V2-022",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-agent-memory-design-for-business-workflows",
+      "title": "AI Agent Memory Design for Business Workflows",
+      "keyword": "ai agent memory design for business workflows",
+      "pillar": "gaas",
+      "cluster": "ai-agents",
+      "publicPath": "/blog/gaas/ai-agents/ai-agent-memory-design-for-business-workflows",
+      "file": "blog/gaas/ai-agents/ai-agent-memory-design-for-business-workflows/index.html",
+      "contentType": "informational",
+      "date": "2026-12-03T00:50:57.333Z",
+      "publishDay": "2026-12-03"
     }
   ],
   "researchCursor": {
