@@ -782,10 +782,24 @@
       "contentType": "ranking",
       "date": "2026-12-03T10:52:59.012Z",
       "publishDay": "2026-12-03"
+    },
+    {
+      "id": "MIA-INT-079",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-website-development-companies-in-bahrain",
+      "title": "Top 5 Best Website Development Services in Bahrain",
+      "keyword": "top 5 best website development services in bahrain",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/best-website-development-companies-in-bahrain",
+      "file": "blog/digital-transformation/websites/best-website-development-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-03T10:53:09.229Z",
+      "publishDay": "2026-12-03"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-079"
+    "miaoon-international-180-v1": "MIA-INT-080"
   },
   "researchCache": {}
 }
