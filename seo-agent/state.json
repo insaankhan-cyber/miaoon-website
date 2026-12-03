@@ -684,6 +684,20 @@
       "contentType": "informational",
       "date": "2026-12-03T00:50:57.333Z",
       "publishDay": "2026-12-03"
+    },
+    {
+      "id": "MIA-V2-023",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "canonical-tags-for-duplicate-service-pages",
+      "title": "Canonical Tags for Duplicate Service Pages",
+      "keyword": "canonical tags for duplicate service pages",
+      "pillar": "digital-marketing",
+      "cluster": "seo",
+      "publicPath": "/blog/digital-marketing/seo/canonical-tags-for-duplicate-service-pages",
+      "file": "blog/digital-marketing/seo/canonical-tags-for-duplicate-service-pages/index.html",
+      "contentType": "informational",
+      "date": "2026-12-03T00:51:04.341Z",
+      "publishDay": "2026-12-03"
     }
   ],
   "researchCursor": {
