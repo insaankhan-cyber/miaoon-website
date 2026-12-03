@@ -726,10 +726,24 @@
       "contentType": "informational",
       "date": "2026-12-03T00:52:10.774Z",
       "publishDay": "2026-12-03"
+    },
+    {
+      "id": "MIA-INT-075",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-branding-agencies-in-italy",
+      "title": "Top 5 Best Branding Services in Italy",
+      "keyword": "top 5 best branding services in italy",
+      "pillar": "branding-creative",
+      "cluster": "brand-strategy",
+      "publicPath": "/blog/branding-creative/brand-strategy/best-branding-agencies-in-italy",
+      "file": "blog/branding-creative/brand-strategy/best-branding-agencies-in-italy/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-03T10:52:35.975Z",
+      "publishDay": "2026-12-03"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-075"
+    "miaoon-international-180-v1": "MIA-INT-076"
   },
   "researchCache": {}
 }
