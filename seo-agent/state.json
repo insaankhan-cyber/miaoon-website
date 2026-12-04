@@ -866,10 +866,24 @@
       "contentType": "informational",
       "date": "2026-12-04T03:27:53.900Z",
       "publishDay": "2026-12-04"
+    },
+    {
+      "id": "MIA-INT-080",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-website-development-companies-in-egypt",
+      "title": "Top 5 Best Website Development Services in Egypt",
+      "keyword": "top 5 best website development services in egypt",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/best-website-development-companies-in-egypt",
+      "file": "blog/digital-transformation/websites/best-website-development-companies-in-egypt/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-04T17:34:41.351Z",
+      "publishDay": "2026-12-04"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-080"
+    "miaoon-international-180-v1": "MIA-INT-081"
   },
   "researchCache": {}
 }
