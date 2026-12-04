@@ -852,6 +852,20 @@
       "contentType": "informational",
       "date": "2026-12-04T03:27:02.370Z",
       "publishDay": "2026-12-04"
+    },
+    {
+      "id": "MIA-V2-032",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "choosing-between-single-purpose-and-general-purpose-ai-agents",
+      "title": "Choosing Between Single-Purpose and General-Purpose AI Agents",
+      "keyword": "between single-purpose and general-purpose ai agents",
+      "pillar": "gaas",
+      "cluster": "ai-agents",
+      "publicPath": "/blog/gaas/ai-agents/choosing-between-single-purpose-and-general-purpose-ai-agents",
+      "file": "blog/gaas/ai-agents/choosing-between-single-purpose-and-general-purpose-ai-agents/index.html",
+      "contentType": "informational",
+      "date": "2026-12-04T03:27:53.900Z",
+      "publishDay": "2026-12-04"
     }
   ],
   "researchCursor": {
