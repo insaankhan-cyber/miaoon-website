@@ -838,6 +838,20 @@
       "contentType": "informational",
       "date": "2026-12-04T03:26:37.732Z",
       "publishDay": "2026-12-04"
+    },
+    {
+      "id": "MIA-V2-031",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-an-ai-first-business-growth-strategy",
+      "title": "Building an AI-First Business Growth Strategy",
+      "keyword": "an ai-first business growth strategy",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/building-an-ai-first-business-growth-strategy",
+      "file": "blog/business-growth/growth-strategy/building-an-ai-first-business-growth-strategy/index.html",
+      "contentType": "informational",
+      "date": "2026-12-04T03:27:02.370Z",
+      "publishDay": "2026-12-04"
     }
   ],
   "researchCursor": {
