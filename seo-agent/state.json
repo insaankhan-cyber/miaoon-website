@@ -796,6 +796,20 @@
       "contentType": "ranking",
       "date": "2026-12-03T10:53:09.229Z",
       "publishDay": "2026-12-03"
+    },
+    {
+      "id": "MIA-V2-027",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "custom-websites-vs-template-based-websites",
+      "title": "Custom Websites vs Template-Based Websites",
+      "keyword": "custom websites vs template-based websites",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/custom-websites-vs-template-based-websites",
+      "file": "blog/digital-transformation/websites/custom-websites-vs-template-based-websites/index.html",
+      "contentType": "informational",
+      "date": "2026-12-04T03:26:22.235Z",
+      "publishDay": "2026-12-04"
     }
   ],
   "researchCursor": {
