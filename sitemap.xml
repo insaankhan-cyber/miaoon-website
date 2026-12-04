@@ -112,6 +112,9 @@
     <loc>https://www.miaoon.in/blog/ai-customer-experience/chatbots/building-a-customer-support-chatbot-for-your-website</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/ai-customer-experience/chatbots/integrating-whatsapp-ai-chatbots-into-business-workflows</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/branding-creative</loc>
   </url>
   <url>
@@ -224,6 +227,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/websites/choosing-static-vs-dynamic-website-architecture</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/websites/custom-websites-vs-template-based-websites</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas</loc>
@@ -599,13 +605,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/websites/custom-websites-vs-template-based-websites</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/ai-customer-experience/chatbots/integrating-whatsapp-ai-chatbots-into-business-workflows</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
