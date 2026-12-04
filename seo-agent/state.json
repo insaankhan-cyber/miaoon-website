@@ -824,6 +824,20 @@
       "contentType": "informational",
       "date": "2026-12-04T03:26:28.409Z",
       "publishDay": "2026-12-04"
+    },
+    {
+      "id": "MIA-V2-029",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "automating-real-estate-lead-qualification",
+      "title": "Automating Real Estate Lead Qualification",
+      "keyword": "real estate lead qualification",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/automating-real-estate-lead-qualification",
+      "file": "blog/industry-solutions/real-estate/automating-real-estate-lead-qualification/index.html",
+      "contentType": "informational",
+      "date": "2026-12-04T03:26:37.732Z",
+      "publishDay": "2026-12-04"
     }
   ],
   "researchCursor": {
