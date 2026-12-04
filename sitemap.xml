@@ -250,6 +250,9 @@
     <loc>https://www.miaoon.in/blog/gaas/ai-agents/ai-agent-reliability-testing-before-production</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/gaas/ai-agents/choosing-between-single-purpose-and-general-purpose-ai-agents</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/gaas/ai-agents/designing-ai-agent-tool-permissions-for-enterprise-teams</loc>
   </url>
   <url>
@@ -611,9 +614,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/ai-agents/choosing-between-single-purpose-and-general-purpose-ai-agents</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
