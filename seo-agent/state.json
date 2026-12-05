@@ -1062,10 +1062,24 @@
       "contentType": "ranking",
       "date": "2026-12-05T17:38:21.425Z",
       "publishDay": "2026-12-05"
+    },
+    {
+      "id": "MIA-INT-089",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-website-development-companies-in-sweden",
+      "title": "Top 5 Best Website Development Services in Sweden",
+      "keyword": "top 5 best website development services in sweden",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/best-website-development-companies-in-sweden",
+      "file": "blog/digital-transformation/websites/best-website-development-companies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-05T17:38:26.650Z",
+      "publishDay": "2026-12-05"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-089"
+    "miaoon-international-180-v1": "MIA-INT-090"
   },
   "researchCache": {}
 }
