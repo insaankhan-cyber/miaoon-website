@@ -992,6 +992,20 @@
       "contentType": "informational",
       "date": "2026-12-05T11:00:05.871Z",
       "publishDay": "2026-12-05"
+    },
+    {
+      "id": "MIA-V2-038",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-voice-agents-for-customer-support",
+      "title": "AI Voice Agents for Customer Support",
+      "keyword": "ai voice agents for customer support",
+      "pillar": "ai-customer-experience",
+      "cluster": "voice-agents",
+      "publicPath": "/blog/ai-customer-experience/voice-agents/ai-voice-agents-for-customer-support",
+      "file": "blog/ai-customer-experience/voice-agents/ai-voice-agents-for-customer-support/index.html",
+      "contentType": "informational",
+      "date": "2026-12-05T11:00:57.884Z",
+      "publishDay": "2026-12-05"
     }
   ],
   "researchCursor": {
