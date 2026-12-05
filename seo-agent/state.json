@@ -950,6 +950,20 @@
       "contentType": "informational",
       "date": "2026-12-05T10:59:25.842Z",
       "publishDay": "2026-12-05"
+    },
+    {
+      "id": "MIA-V2-034",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-referral-lead-capture-workflows",
+      "title": "Building Referral Lead Capture Workflows",
+      "keyword": "referral lead capture workflows",
+      "pillar": "lead-generation",
+      "cluster": "inbound",
+      "publicPath": "/blog/lead-generation/inbound/building-referral-lead-capture-workflows",
+      "file": "blog/lead-generation/inbound/building-referral-lead-capture-workflows/index.html",
+      "contentType": "informational",
+      "date": "2026-12-05T10:59:32.190Z",
+      "publishDay": "2026-12-05"
     }
   ],
   "researchCursor": {
