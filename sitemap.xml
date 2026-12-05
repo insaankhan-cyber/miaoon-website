@@ -256,6 +256,9 @@
     <loc>https://www.miaoon.in/blog/digital-transformation/websites/custom-websites-vs-template-based-websites</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/websites/designing-website-consent-management</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/gaas</loc>
   </url>
   <url>
@@ -641,9 +644,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/websites/designing-website-consent-management</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
