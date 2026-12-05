@@ -1006,10 +1006,24 @@
       "contentType": "informational",
       "date": "2026-12-05T11:00:57.884Z",
       "publishDay": "2026-12-05"
+    },
+    {
+      "id": "MIA-INT-085",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-website-development-companies-in-france",
+      "title": "Top 5 Best Website Development Services in France",
+      "keyword": "top 5 best website development services in france",
+      "pillar": "digital-transformation",
+      "cluster": "websites",
+      "publicPath": "/blog/digital-transformation/websites/best-website-development-companies-in-france",
+      "file": "blog/digital-transformation/websites/best-website-development-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-05T17:38:01.396Z",
+      "publishDay": "2026-12-05"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-085"
+    "miaoon-international-180-v1": "MIA-INT-086"
   },
   "researchCache": {}
 }
