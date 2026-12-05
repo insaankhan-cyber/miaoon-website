@@ -205,6 +205,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/seo/seo-for-javascript-rendered-service-websites</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/seo/seo-migration-checklist-for-domain-changes</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/social-media</loc>
   </url>
   <url>
@@ -311,6 +314,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/inbound/building-a-predictable-inbound-lead-generation-engine</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/inbound/building-referral-lead-capture-workflows</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/inbound/designing-interactive-lead-magnets-for-b2b-buyers</loc>
@@ -632,13 +638,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/seo/seo-migration-checklist-for-domain-changes</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/inbound/building-referral-lead-capture-workflows</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
