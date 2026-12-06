@@ -1104,6 +1104,20 @@
       "contentType": "informational",
       "date": "2026-12-06T10:40:55.414Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-V2-043",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-agent-cost-per-completed-task",
+      "title": "AI Agent Cost per Completed Task",
+      "keyword": "ai agent cost per completed task",
+      "pillar": "gaas",
+      "cluster": "ai-agents",
+      "publicPath": "/blog/gaas/ai-agents/ai-agent-cost-per-completed-task",
+      "file": "blog/gaas/ai-agents/ai-agent-cost-per-completed-task/index.html",
+      "contentType": "informational",
+      "date": "2026-12-06T10:41:01.714Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
