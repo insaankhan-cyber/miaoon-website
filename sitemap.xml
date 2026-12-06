@@ -220,6 +220,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/seo/diagnosing-search-indexing-issues-with-url-inspection</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/seo/managing-xml-sitemaps-for-expanding-websites</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/seo/seo-for-javascript-rendered-service-websites</loc>
   </url>
   <url>
@@ -686,9 +689,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/seo/managing-xml-sitemaps-for-expanding-websites</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
