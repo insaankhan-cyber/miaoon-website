@@ -1202,10 +1202,24 @@
       "contentType": "ranking",
       "date": "2026-12-06T17:35:27.537Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-INT-094",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-united-states",
+      "title": "Top 5 Best Performance Marketing Services in the United States",
+      "keyword": "top 5 best performance marketing services in the united states",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-united-states",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-06T17:35:32.747Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-094"
+    "miaoon-international-180-v1": "MIA-INT-095"
   },
   "researchCache": {}
 }
