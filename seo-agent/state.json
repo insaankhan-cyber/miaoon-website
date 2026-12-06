@@ -1174,10 +1174,24 @@
       "contentType": "ranking",
       "date": "2026-12-06T17:35:17.256Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-INT-092",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-bahrain",
+      "title": "Top 5 Best Performance Marketing Services in Bahrain",
+      "keyword": "top 5 best performance marketing services in bahrain",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-bahrain",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-06T17:35:22.436Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-092"
+    "miaoon-international-180-v1": "MIA-INT-093"
   },
   "researchCache": {}
 }
