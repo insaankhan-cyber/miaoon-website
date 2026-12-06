@@ -1076,6 +1076,20 @@
       "contentType": "ranking",
       "date": "2026-12-05T17:38:26.650Z",
       "publishDay": "2026-12-05"
+    },
+    {
+      "id": "MIA-V2-041",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-property-site-visit-booking-funnel",
+      "title": "Building a Property Site Visit Booking Funnel",
+      "keyword": "a property site visit booking funnel",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/building-a-property-site-visit-booking-funnel",
+      "file": "blog/industry-solutions/real-estate/building-a-property-site-visit-booking-funnel/index.html",
+      "contentType": "informational",
+      "date": "2026-12-06T10:40:30.978Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
