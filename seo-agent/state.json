@@ -1132,6 +1132,20 @@
       "contentType": "informational",
       "date": "2026-12-06T10:41:22.455Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-V2-046",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-scalable-b2b-outbound-strategy",
+      "title": "Building a Scalable B2B Outbound Strategy",
+      "keyword": "a scalable b2b outbound strategy",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/building-a-scalable-b2b-outbound-strategy",
+      "file": "blog/lead-generation/outbound/building-a-scalable-b2b-outbound-strategy/index.html",
+      "contentType": "informational",
+      "date": "2026-12-06T10:41:43.435Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
