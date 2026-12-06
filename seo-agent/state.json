@@ -1160,10 +1160,24 @@
       "contentType": "ranking",
       "date": "2026-12-06T17:35:12.188Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-INT-091",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-kuwait",
+      "title": "Top 5 Best Performance Marketing Services in Kuwait",
+      "keyword": "top 5 best performance marketing services in kuwait",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-kuwait",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-06T17:35:17.256Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-091"
+    "miaoon-international-180-v1": "MIA-INT-092"
   },
   "researchCache": {}
 }
