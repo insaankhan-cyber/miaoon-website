@@ -1,0 +1,43 @@
+name: Install Search Services
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: miaoon-content-indexing
+  cancel-in-progress: false
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restyle search service pages
+        run: python3 restyle-search-services.py
+
+      - name: Ensure GTM coverage
+        run: python3 scripts/ensure-gtm.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seo-services/ answer-engine-optimization/ generative-engine-optimization/ ai-search-optimization/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Match search service pages with Miaoon inner-page design"
+            git push origin HEAD:main
+          fi
