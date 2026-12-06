@@ -1118,6 +1118,20 @@
       "contentType": "informational",
       "date": "2026-12-06T10:41:01.714Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-V2-044",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "managing-xml-sitemaps-for-expanding-websites",
+      "title": "Managing XML Sitemaps for Expanding Websites",
+      "keyword": "xml sitemaps for expanding websites",
+      "pillar": "digital-marketing",
+      "cluster": "seo",
+      "publicPath": "/blog/digital-marketing/seo/managing-xml-sitemaps-for-expanding-websites",
+      "file": "blog/digital-marketing/seo/managing-xml-sitemaps-for-expanding-websites/index.html",
+      "contentType": "informational",
+      "date": "2026-12-06T10:41:22.455Z",
+      "publishDay": "2026-12-06"
     }
   ],
   "researchCursor": {
