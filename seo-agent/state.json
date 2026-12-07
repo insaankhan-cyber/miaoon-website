@@ -1230,6 +1230,20 @@
       "contentType": "informational",
       "date": "2026-12-07T11:53:50.147Z",
       "publishDay": "2026-12-07"
+    },
+    {
+      "id": "MIA-V2-048",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "custom-business-applications-vs-off-the-shelf-software",
+      "title": "Custom Business Applications vs Off-the-Shelf Software",
+      "keyword": "custom business applications vs off-the-shelf software",
+      "pillar": "digital-transformation",
+      "cluster": "applications",
+      "publicPath": "/blog/digital-transformation/applications/custom-business-applications-vs-off-the-shelf-software",
+      "file": "blog/digital-transformation/applications/custom-business-applications-vs-off-the-shelf-software/index.html",
+      "contentType": "informational",
+      "date": "2026-12-07T11:53:56.637Z",
+      "publishDay": "2026-12-07"
     }
   ],
   "researchCursor": {
