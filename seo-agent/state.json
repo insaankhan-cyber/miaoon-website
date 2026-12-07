@@ -1258,6 +1258,20 @@
       "contentType": "informational",
       "date": "2026-12-07T11:54:36.028Z",
       "publishDay": "2026-12-07"
+    },
+    {
+      "id": "MIA-V2-051",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-powered-customer-acquisition-for-retail-brands",
+      "title": "AI-Powered Customer Acquisition for Retail Brands",
+      "keyword": "ai-powered customer acquisition for retail brands",
+      "pillar": "industry-solutions",
+      "cluster": "retail",
+      "publicPath": "/blog/industry-solutions/retail/ai-powered-customer-acquisition-for-retail-brands",
+      "file": "blog/industry-solutions/retail/ai-powered-customer-acquisition-for-retail-brands/index.html",
+      "contentType": "informational",
+      "date": "2026-12-07T11:55:15.459Z",
+      "publishDay": "2026-12-07"
     }
   ],
   "researchCursor": {
