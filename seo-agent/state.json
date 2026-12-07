@@ -1286,10 +1286,24 @@
       "contentType": "informational",
       "date": "2026-12-07T11:55:55.680Z",
       "publishDay": "2026-12-07"
+    },
+    {
+      "id": "MIA-INT-095",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-canada",
+      "title": "Top 5 Best Performance Marketing Services in Canada",
+      "keyword": "top 5 best performance marketing services in canada",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-canada",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-canada/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-07T22:20:18.647Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-095"
+    "miaoon-international-180-v1": "MIA-INT-096"
   },
   "researchCache": {}
 }
