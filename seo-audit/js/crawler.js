@@ -25,7 +25,7 @@ export function setApiBase(u) { API_BASE = String(u || '').replace(/\/$/, ''); }
 
 async function netFetch(url, opts = {}) {
   const method = opts.method === 'HEAD' ? 'HEAD' : 'GET';
-  const r = await netFetch(`${API_BASE}/fetch?method=${method}&url=${encodeURIComponent(url)}`, { signal: opts.signal, cache: 'no-store' });
+  const r = await fetch(`${API_BASE}/fetch?method=${method}&url=${encodeURIComponent(url)}`, { signal: opts.signal, cache: 'no-store' });
   let j;
   try { j = await r.json(); } catch { throw new Error('Audit service unavailable'); }
   if (r.status === 429) throw new Error('Too many requests. Please wait a minute and try again.');
