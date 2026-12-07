@@ -175,6 +175,12 @@
     <loc>https://www.miaoon.in/blog/branding-creative/video</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/branding-creative/visual-identity</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/branding-creative/visual-identity/creating-accessible-colour-palettes-for-brand-identity</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth</loc>
   </url>
   <url>
@@ -251,6 +257,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/applications</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/applications/custom-business-applications-vs-off-the-shelf-software</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/websites</loc>
@@ -722,13 +734,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/branding-creative/visual-identity/creating-accessible-colour-palettes-for-brand-identity</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/applications/custom-business-applications-vs-off-the-shelf-software</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
