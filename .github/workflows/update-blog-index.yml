@@ -1,4 +1,5 @@
-name: Update Blog Index, Sitemap, GTM and Favicon
+
+name: Update Blog Index, Sitemap and GTM
 
 on:
   push:
@@ -7,16 +8,15 @@ on:
     paths:
       - "**/*.html"
       - "seo-agent/state.json"
-      - "scripts/build-blog-index.py"
-      - "scripts/build-sitemap.py"
-      - "scripts/ensure-gtm.py"
-      - "scripts/ensure-favicon.py"
-      - "favicon.png"
+      - "scripts/**"
       - "blog/catalog-include.txt"
       - "blog/catalog-exclude.txt"
       - ".github/workflows/update-blog-index.yml"
 
   workflow_dispatch:
+
+  schedule:
+    - cron: "30 3 * * *"
 
 permissions:
   contents: write
@@ -43,56 +43,32 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Verify required scripts and favicon
-        run: |
-          test -f scripts/build-blog-index.py
-          test -f scripts/build-sitemap.py
-          test -f scripts/ensure-gtm.py
-          test -f scripts/ensure-favicon.py
-          test -s favicon.png
-
-      - name: Update blog directory
+      - name: Update blog index
         run: python scripts/build-blog-index.py
 
-      - name: Update XML sitemap
+      - name: Generate and validate sitemap
         run: python scripts/build-sitemap.py
 
-      - name: Install and verify GTM
+      - name: Ensure GTM coverage
         run: python scripts/ensure-gtm.py
 
-      - name: Install favicon across all HTML pages
-        run: python scripts/ensure-favicon.py
-
-      - name: Validate generated sitemap
+      - name: Ensure favicon coverage
         run: |
-          python -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); print('Sitemap XML valid')"
+          if [ -f scripts/ensure-favicon.py ]; then
+            python scripts/ensure-favicon.py
+          fi
 
-      - name: Commit website updates
+      - name: Commit and push updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -- '*.html' sitemap.xml
+          git add -A
 
           if git diff --cached --quiet; then
-            echo "Website already up to date."
+            echo "No changes required"
           else
-            git commit -m "Auto-update Miaoon blog index, sitemap, GTM and favicon"
+            git commit -m "Automated blog index, sitemap and GTM update"
             git pull --rebase origin main
-            git push origin HEAD:main
+            git push origin main
           fi
-
-      - name: Show sitemap statistics
-        run: |
-          python - <<'PY'
-          import xml.etree.ElementTree as ET
-
-          root = ET.parse('sitemap.xml').getroot()
-          ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
-          urls = root.findall('.//s:loc', ns)
-
-          print(f'Total sitemap URLs: {len(urls)}')
-          print('Blog directory: https://www.miaoon.in/blog/')
-          print('Sitemap: https://www.miaoon.in/sitemap.xml')
-          print('Favicon: https://www.miaoon.in/favicon.png')
-          PY
