@@ -14,3 +14,16 @@ services:
       - type: redirect
         source: /blog/posts/post-1.php
         destination: /blog/posts/post-1.html
+  - type: web
+    runtime: python
+    name: miaoon-seo-api
+    plan: free
+    rootDir: seo-audit-api
+    buildCommand: ""
+    startCommand: python server.py
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://miaoon.in,https://www.miaoon.in
+      - key: TRUST_PROXY
+        value: "1"
