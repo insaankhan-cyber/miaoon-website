@@ -1216,6 +1216,20 @@
       "contentType": "ranking",
       "date": "2026-12-06T17:35:32.747Z",
       "publishDay": "2026-12-06"
+    },
+    {
+      "id": "MIA-V2-047",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "creating-accessible-colour-palettes-for-brand-identity",
+      "title": "Creating Accessible Colour Palettes for Brand Identity",
+      "keyword": "accessible colour palettes for brand identity",
+      "pillar": "branding-creative",
+      "cluster": "visual-identity",
+      "publicPath": "/blog/branding-creative/visual-identity/creating-accessible-colour-palettes-for-brand-identity",
+      "file": "blog/branding-creative/visual-identity/creating-accessible-colour-palettes-for-brand-identity/index.html",
+      "contentType": "informational",
+      "date": "2026-12-07T11:53:50.147Z",
+      "publishDay": "2026-12-07"
     }
   ],
   "researchCursor": {
