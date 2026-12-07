@@ -1314,10 +1314,24 @@
       "contentType": "ranking",
       "date": "2026-12-07T22:20:24.100Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-INT-097",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-germany",
+      "title": "Top 5 Best Performance Marketing Services in Germany",
+      "keyword": "top 5 best performance marketing services in germany",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-germany",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-07T22:20:28.990Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-097"
+    "miaoon-international-180-v1": "MIA-INT-098"
   },
   "researchCache": {}
 }
