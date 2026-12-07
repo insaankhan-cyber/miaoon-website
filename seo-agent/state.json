@@ -1328,10 +1328,24 @@
       "contentType": "ranking",
       "date": "2026-12-07T22:20:28.990Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-INT-098",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-france",
+      "title": "Top 5 Best Performance Marketing Services in France",
+      "keyword": "top 5 best performance marketing services in france",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-france",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-07T22:20:34.067Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-098"
+    "miaoon-international-180-v1": "MIA-INT-099"
   },
   "researchCache": {}
 }
