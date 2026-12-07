@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free SEO Audit Tool | MIAOON</title>
+  <meta name="description" content="Crawl your website and get a free technical SEO audit: titles, meta descriptions, broken links, redirects, canonicals, images and more. Download the report as PDF, Excel or CSV.">
+  <link rel="canonical" href="https://www.miaoon.in/seo-audit/">
+  <meta property="og:title" content="Free SEO Audit Tool | MIAOON">
+  <meta property="og:description" content="Crawl your site and download a full technical SEO report as PDF, Excel or CSV.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="https://www.miaoon.in/favicon-32x32.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="audit.css">
+  <script>
+    // URL of the audit proxy service (seo-audit-api). Local dev: http://localhost:8001
+    window.MIAOON_SEO_API = location.hostname === 'localhost' || location.hostname === '127.0.0.1'
+      ? 'http://localhost:8001'
+      : 'https://miaoon-seo-api.onrender.com';
+  </script>
+</head>
+<body>
+  <header class="site">
+    <a class="logo" href="/">MIAOON</a>
+    <a class="back" href="/">&larr; Back to site</a>
+  </header>
 
+  <section class="hero">
+    <h1>Free SEO Audit</h1>
+    <p>Enter your website address. We crawl it like a search engine and show what to fix, then you download the full report as PDF, Excel or CSV.</p>
+  </section>
+
+  <div class="wrap">
+    <section class="controls">
+      <div class="url-row">
+        <input id="startUrl" type="url" placeholder="https://yourwebsite.com" spellcheck="false" aria-label="Website URL to audit">
+        <button class="btn primary" id="startBtn">Start audit</button>
+      </div>
+      <div class="run-row">
+        <button class="btn" id="pauseBtn" disabled>Pause</button>
+        <button class="btn" id="stopBtn" disabled>Stop</button>
+        <details class="menu" id="exportMenu">
+          <summary class="btn" id="exportBtn">Download report</summary>
+          <div class="menu-list">
+            <button data-export="pdf">PDF report</button>
+            <button data-export="xlsx">Excel report (.xlsx)</button>
+            <hr>
+            <button data-export="csv-pages">CSV: all pages</button>
+            <button data-export="csv-issues">CSV: issues</button>
+            <button data-export="csv-links">CSV: links</button>
+            <button data-export="csv-images">CSV: images</button>
+          </div>
+        </details>
+      </div>
+      <details class="settings">
+        <summary>Audit settings</summary>
+        <div class="grid">
+          <label>Max depth<input id="maxDepth" type="number" min="0" max="6"></label>
+          <label>Max URLs<input id="maxPages" type="number" min="1" max="300"></label>
+          <label>Threads<input id="concurrency" type="number" min="1" max="5"></label>
+          <label>Delay (ms)<input id="delayMs" type="number" min="0" max="5000"></label>
+          <label>Timeout (s)<input id="timeoutS" type="number" min="3" max="60"></label>
+          <label>Max external checks<input id="maxExternal" type="number" min="0" max="200"></label>
+        </div>
+        <div class="checks">
+          <label><input id="respectRobots" type="checkbox"> Respect robots.txt</label>
+          <label><input id="useSitemap" type="checkbox"> Read XML sitemaps</label>
+          <label><input id="subdomains" type="checkbox"> Include subdomains</label>
+          <label><input id="checkExternal" type="checkbox"> Check external links</label>
+          <label><input id="checkImages" type="checkbox"> Check image URLs</label>
+          <label><input id="ignoreParams" type="checkbox"> Ignore URL parameters</label>
+        </div>
+        <div class="grid two">
+          <label>Include (regex, one per line)<textarea id="include" rows="2" spellcheck="false" placeholder="/blog/"></textarea></label>
+          <label>Exclude (regex, one per line)<textarea id="exclude" rows="2" spellcheck="false" placeholder="\?replytocom=&#10;/tag/"></textarea></label>
+        </div>
+      </details>
+      <div class="progress" id="progress" hidden>
+        <div class="bar"><div class="fill" id="fill"></div></div>
+        <div class="pmeta" id="pmeta"></div>
+      </div>
+      <p class="errmsg" id="errorMsg" hidden></p>
+    </section>
+
+    <nav class="tabs" id="tabs" role="tablist">
+      <button role="tab" data-tab="overview" class="on">Overview</button>
+      <button role="tab" data-tab="issues">Issues <span class="count" id="cIssues"></span></button>
+      <button role="tab" data-tab="pages">Pages <span class="count" id="cPages"></span></button>
+      <button role="tab" data-tab="links">Links</button>
+      <button role="tab" data-tab="images">Images</button>
+    </nav>
+
+    <main id="view"></main>
+    <p class="fine">Pages are fetched through the Miaoon audit service and analysed in your browser. Nothing is stored on our servers. Only audit sites you own or have permission to crawl.</p>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="sheet-head"><h2 id="modalTitle"></h2><button class="btn ghost" id="modalClose">Close</button></div>
+      <div class="sheet-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
