@@ -1426,10 +1426,24 @@
       "contentType": "informational",
       "date": "2026-12-08T13:34:21.430Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-INT-100",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-spain",
+      "title": "Top 5 Best Performance Marketing Services in Spain",
+      "keyword": "top 5 best performance marketing services in spain",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-spain",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-08T21:01:51.480Z",
+      "publishDay": "2026-12-09"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-100"
+    "miaoon-international-180-v1": "MIA-INT-101"
   },
   "researchCache": {}
 }
