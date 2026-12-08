@@ -305,6 +305,61 @@ def crm_sync_safe(sid):
     except Exception as exc:
         print("Chatbot CRM worker error:", type(exc).__name__, flush=True)
 
+
+def engagement_sync(sid):
+    key = os.getenv("LEA_CHATBOT_SYNC_KEY", "").strip()
+    if not key:
+        return
+    profile = store.get_prechat(sid)
+    if not (profile or crm_consented(sid)):
+        return
+    rows = store.messages(sid)
+    lines = []
+    for row in rows:
+        role = row['role']
+        if role not in ('user', 'bot', 'human', 'agent'):
+            continue
+        body = row['text'].replace(CRM_NOTICE, '').strip()
+        if not body or (role == 'user' and re.fullmatch(r'yes\s+crm[.!]?', body, re.I)):
+            continue
+        label = {'user':'Customer','bot':'AI Support Agent','human':'Support Team','agent':'Support Team'}[role]
+        lines.append(label + ': ' + redact_transcript(body))
+    if not lines:
+        return
+    profile = profile or {}
+    transcript = '\n\n'.join(lines)
+    if len(transcript) > 24000:
+        transcript = '[Earlier messages omitted]\n' + transcript[-23900:]
+    payload = {'session_id': hashlib.sha256(sid.encode()).hexdigest(),
+        'revision': len(rows), 'privacy_acknowledged': True,
+        'name': (profile.get('full_name') or 'Anonymous Visitor')[:120],
+        'email': (profile.get('email') or '')[:254],
+        'phone': (profile.get('phone') or '')[:50],
+        'company': (profile.get('company') or '')[:200],
+        'website': (profile.get('website') or '')[:500],
+        'transcript': transcript}
+    req = urllib.request.Request('https://miaoon-lead-engagement-agent.onrender.com/api/chatbot/sync',
+        data=json.dumps(payload, ensure_ascii=False).encode(),
+        headers={'Authorization':'Bearer '+key, 'Content-Type':'application/json'}, method='POST')
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as response:
+                result = json.load(response)
+            if result.get('status') not in ('created','updated','duplicate') or not result.get('lead_id'):
+                raise ValueError('Unconfirmed engagement sync')
+            print('Lead engagement sync:', result['status'], flush=True)
+            return
+        except Exception as exc:
+            print('Lead engagement sync unconfirmed:', type(exc).__name__, getattr(exc,'code',''), flush=True)
+            if attempt == 0:
+                time.sleep(2)
+
+def engagement_sync_safe(sid):
+    try:
+        engagement_sync(sid)
+    except Exception as exc:
+        print('Lead engagement worker error:', type(exc).__name__, flush=True)
+
 def escalate(sid, kind, reason, summary=None, lead_in=""):
     kind = kind if kind in MSG else "support"
     c = store.conv(sid)
@@ -350,6 +405,8 @@ def respond(sid, text):
     try:
         if crm_enabled():
             CRM_WORKER.submit(crm_sync_safe, sid)
+        if os.getenv('LEA_CHATBOT_SYNC_KEY'):
+            CRM_WORKER.submit(engagement_sync_safe, sid)
     except Exception as exc:
         print("CRM queue error:", type(exc).__name__, flush=True)
     return result
