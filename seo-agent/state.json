@@ -1370,6 +1370,20 @@
       "contentType": "informational",
       "date": "2026-12-08T13:32:30.688Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-V2-054",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "optimising-image-search-for-service-brands",
+      "title": "Optimising Image Search for Service Brands",
+      "keyword": "image search for service brands",
+      "pillar": "digital-marketing",
+      "cluster": "seo",
+      "publicPath": "/blog/digital-marketing/seo/optimising-image-search-for-service-brands",
+      "file": "blog/digital-marketing/seo/optimising-image-search-for-service-brands/index.html",
+      "contentType": "informational",
+      "date": "2026-12-08T13:32:38.262Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
