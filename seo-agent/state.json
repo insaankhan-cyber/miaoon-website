@@ -1412,6 +1412,20 @@
       "contentType": "informational",
       "date": "2026-12-08T13:33:41.126Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-V2-058",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-an-mvp-for-a-digital-product",
+      "title": "Building an MVP for a Digital Product",
+      "keyword": "an mvp for a digital product",
+      "pillar": "digital-transformation",
+      "cluster": "applications",
+      "publicPath": "/blog/digital-transformation/applications/building-an-mvp-for-a-digital-product",
+      "file": "blog/digital-transformation/applications/building-an-mvp-for-a-digital-product/index.html",
+      "contentType": "informational",
+      "date": "2026-12-08T13:34:21.430Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
