@@ -1468,10 +1468,24 @@
       "contentType": "ranking",
       "date": "2026-12-08T21:02:02.059Z",
       "publishDay": "2026-12-09"
+    },
+    {
+      "id": "MIA-INT-103",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-united-arab-emirates",
+      "title": "Top 5 Best Performance Marketing Services in the United Arab Emirates",
+      "keyword": "top 5 best performance marketing services in the united arab emirates",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-united-arab-emirates",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-08T21:02:12.450Z",
+      "publishDay": "2026-12-09"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-103"
+    "miaoon-international-180-v1": "MIA-INT-104"
   },
   "researchCache": {}
 }
