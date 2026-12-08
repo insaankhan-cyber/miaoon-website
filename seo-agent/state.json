@@ -1454,10 +1454,24 @@
       "contentType": "ranking",
       "date": "2026-12-08T21:01:56.626Z",
       "publishDay": "2026-12-09"
+    },
+    {
+      "id": "MIA-INT-102",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-sweden",
+      "title": "Top 5 Best Performance Marketing Services in Sweden",
+      "keyword": "top 5 best performance marketing services in sweden",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-sweden",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-08T21:02:02.059Z",
+      "publishDay": "2026-12-09"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-102"
+    "miaoon-international-180-v1": "MIA-INT-103"
   },
   "researchCache": {}
 }
