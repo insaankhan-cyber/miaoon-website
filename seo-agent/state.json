@@ -1384,6 +1384,20 @@
       "contentType": "informational",
       "date": "2026-12-08T13:32:38.262Z",
       "publishDay": "2026-12-08"
+    },
+    {
+      "id": "MIA-V2-056",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-to-identify-your-ideal-customer-profile",
+      "title": "How to Identify Your Ideal Customer Profile",
+      "keyword": "identify your ideal customer profile",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/how-to-identify-your-ideal-customer-profile",
+      "file": "blog/lead-generation/outbound/how-to-identify-your-ideal-customer-profile/index.html",
+      "contentType": "informational",
+      "date": "2026-12-08T13:33:00.059Z",
+      "publishDay": "2026-12-08"
     }
   ],
   "researchCursor": {
