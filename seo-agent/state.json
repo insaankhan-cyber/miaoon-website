@@ -1510,6 +1510,20 @@
       "contentType": "informational",
       "date": "2026-12-09T15:14:25.185Z",
       "publishDay": "2026-12-09"
+    },
+    {
+      "id": "MIA-V2-062",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "e-commerce-marketing-automation-strategies",
+      "title": "E-commerce Marketing Automation Strategies",
+      "keyword": "e-commerce marketing automation strategies",
+      "pillar": "industry-solutions",
+      "cluster": "retail",
+      "publicPath": "/blog/industry-solutions/retail/e-commerce-marketing-automation-strategies",
+      "file": "blog/industry-solutions/retail/e-commerce-marketing-automation-strategies/index.html",
+      "contentType": "informational",
+      "date": "2026-12-09T15:14:35.975Z",
+      "publishDay": "2026-12-09"
     }
   ],
   "researchCursor": {
