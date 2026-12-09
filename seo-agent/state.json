@@ -1552,6 +1552,20 @@
       "contentType": "informational",
       "date": "2026-12-09T16:19:32.101Z",
       "publishDay": "2026-12-09"
+    },
+    {
+      "id": "MIA-V2-133",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-to-transition-from-manual-service-delivery-to-gaas",
+      "title": "How to Transition from Manual Service Delivery to GaaS",
+      "keyword": "transition from manual service delivery to gaas",
+      "pillar": "gaas",
+      "cluster": "gaas",
+      "publicPath": "/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas",
+      "file": "blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas/index.html",
+      "contentType": "informational",
+      "date": "2026-12-09T16:47:37.094Z",
+      "publishDay": "2026-12-09"
     }
   ],
   "researchCursor": {
