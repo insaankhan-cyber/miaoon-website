@@ -1566,10 +1566,24 @@
       "contentType": "informational",
       "date": "2026-12-09T16:47:37.094Z",
       "publishDay": "2026-12-09"
+    },
+    {
+      "id": "MIA-INT-105",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-performance-marketing-agencies-in-qatar",
+      "title": "Top 5 Best Performance Marketing Services in Qatar",
+      "keyword": "top 5 best performance marketing services in qatar",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-qatar",
+      "file": "blog/digital-marketing/performance-marketing/best-performance-marketing-agencies-in-qatar/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-09T23:48:36.865Z",
+      "publishDay": "2026-12-10"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-105"
+    "miaoon-international-180-v1": "MIA-INT-106"
   },
   "researchCache": {}
 }
