@@ -412,6 +412,9 @@
     <loc>https://www.miaoon.in/blog/gaas/gaas</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/industry-solutions</loc>
   </url>
   <url>
@@ -800,9 +803,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
