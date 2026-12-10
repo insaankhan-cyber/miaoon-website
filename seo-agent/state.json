@@ -1692,6 +1692,20 @@
       "contentType": "informational",
       "date": "2026-12-10T17:06:22.304Z",
       "publishDay": "2026-12-10"
+    },
+    {
+      "id": "MIA-V2-071",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-ai-reduces-customer-support-costs",
+      "title": "How AI Reduces Customer Support Costs",
+      "keyword": "how ai reduces customer support costs",
+      "pillar": "ai-customer-experience",
+      "cluster": "support-automation",
+      "publicPath": "/blog/ai-customer-experience/support-automation/how-ai-reduces-customer-support-costs",
+      "file": "blog/ai-customer-experience/support-automation/how-ai-reduces-customer-support-costs/index.html",
+      "contentType": "informational",
+      "date": "2026-12-10T17:07:56.654Z",
+      "publishDay": "2026-12-10"
     }
   ],
   "researchCursor": {
