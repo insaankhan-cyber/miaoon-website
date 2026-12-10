@@ -1636,6 +1636,20 @@
       "contentType": "ranking",
       "date": "2026-12-09T23:49:00.713Z",
       "publishDay": "2026-12-10"
+    },
+    {
+      "id": "MIA-V2-064",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-to-handle-exceptions-in-autonomous-workflows",
+      "title": "How to Handle Exceptions in Autonomous Workflows",
+      "keyword": "handle exceptions in autonomous workflows",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/how-to-handle-exceptions-in-autonomous-workflows",
+      "file": "blog/gaas/agentic-ai/how-to-handle-exceptions-in-autonomous-workflows/index.html",
+      "contentType": "informational",
+      "date": "2026-12-10T17:05:55.175Z",
+      "publishDay": "2026-12-10"
     }
   ],
   "researchCursor": {
