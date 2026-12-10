@@ -319,6 +319,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/seo/seo-migration-checklist-for-domain-changes</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/seo/using-log-files-to-understand-search-crawlers</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/social-media</loc>
   </url>
   <url>
@@ -401,6 +404,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/agentic-ai/designing-ai-agent-acceptance-criteria</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/agentic-ai/how-to-handle-exceptions-in-autonomous-workflows</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/ai-agents</loc>
@@ -818,13 +824,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/agentic-ai/how-to-handle-exceptions-in-autonomous-workflows</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/seo/using-log-files-to-understand-search-crawlers</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
