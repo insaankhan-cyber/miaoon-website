@@ -1664,6 +1664,20 @@
       "contentType": "informational",
       "date": "2026-12-10T17:06:03.653Z",
       "publishDay": "2026-12-10"
+    },
+    {
+      "id": "MIA-V2-067",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "creating-effective-cold-email-sequences",
+      "title": "Creating Effective Cold Email Sequences",
+      "keyword": "effective cold email sequences",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/creating-effective-cold-email-sequences",
+      "file": "blog/lead-generation/outbound/creating-effective-cold-email-sequences/index.html",
+      "contentType": "informational",
+      "date": "2026-12-10T17:06:11.057Z",
+      "publishDay": "2026-12-10"
     }
   ],
   "researchCursor": {
