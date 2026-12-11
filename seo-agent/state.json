@@ -1832,6 +1832,20 @@
       "contentType": "informational",
       "date": "2026-12-11T18:31:29.945Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-V2-076",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "designing-comparison-content-for-answer-engines",
+      "title": "Designing Comparison Content for Answer Engines",
+      "keyword": "comparison content for answer engines",
+      "pillar": "digital-marketing",
+      "cluster": "aeo",
+      "publicPath": "/blog/digital-marketing/aeo/designing-comparison-content-for-answer-engines",
+      "file": "blog/digital-marketing/aeo/designing-comparison-content-for-answer-engines/index.html",
+      "contentType": "informational",
+      "date": "2026-12-11T18:32:21.554Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
