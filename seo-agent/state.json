@@ -1762,10 +1762,24 @@
       "contentType": "ranking",
       "date": "2026-12-11T02:12:41.265Z",
       "publishDay": "2026-12-11"
+    },
+    {
+      "id": "MIA-INT-114",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-italy",
+      "title": "Top 5 Best AI Chatbot Development Services in Italy",
+      "keyword": "top 5 best ai chatbot development services in italy",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-italy",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-italy/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-11T02:12:47.932Z",
+      "publishDay": "2026-12-11"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-114"
+    "miaoon-international-180-v1": "MIA-INT-115"
   },
   "researchCache": {}
 }
