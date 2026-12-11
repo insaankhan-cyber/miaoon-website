@@ -1776,6 +1776,20 @@
       "contentType": "ranking",
       "date": "2026-12-11T02:12:47.932Z",
       "publishDay": "2026-12-11"
+    },
+    {
+      "id": "MIA-V2-069",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-mobile-applications-improve-business-operations",
+      "title": "How Mobile Applications Improve Business Operations",
+      "keyword": "how mobile applications improve business operations",
+      "pillar": "digital-transformation",
+      "cluster": "applications",
+      "publicPath": "/blog/digital-transformation/applications/how-mobile-applications-improve-business-operations",
+      "file": "blog/digital-transformation/applications/how-mobile-applications-improve-business-operations/index.html",
+      "contentType": "informational",
+      "date": "2026-12-11T18:30:51.511Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
