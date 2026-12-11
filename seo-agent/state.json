@@ -1706,10 +1706,24 @@
       "contentType": "informational",
       "date": "2026-12-10T17:07:56.654Z",
       "publishDay": "2026-12-10"
+    },
+    {
+      "id": "MIA-INT-110",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-germany",
+      "title": "Top 5 Best AI Chatbot Development Services in Germany",
+      "keyword": "top 5 best ai chatbot development services in germany",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-germany",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-11T02:12:23.718Z",
+      "publishDay": "2026-12-11"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-110"
+    "miaoon-international-180-v1": "MIA-INT-111"
   },
   "researchCache": {}
 }
