@@ -1790,6 +1790,20 @@
       "contentType": "informational",
       "date": "2026-12-11T18:30:51.511Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-V2-072",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "designing-patient-appointment-acquisition-funnels",
+      "title": "Designing Patient Appointment Acquisition Funnels",
+      "keyword": "patient appointment acquisition funnels",
+      "pillar": "industry-solutions",
+      "cluster": "healthcare",
+      "publicPath": "/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels",
+      "file": "blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels/index.html",
+      "contentType": "informational",
+      "date": "2026-12-11T18:30:59.197Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {

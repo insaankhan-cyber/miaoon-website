@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to build high‑performing patient appointment acquisition funnels with actionable steps, examples, and MIAOON's AI‑driven services.">
+    <title>Designing Patient Appointment Acquisition Funnels</title>
+  <meta property="og:description" content="Learn how to build high‑performing patient appointment acquisition funnels with actionable steps, examples, and MIAOON's AI‑driven services.">
+  <meta property="og:title" content="Designing Patient Appointment Acquisition Funnels">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Designing Patient Appointment Acquisition Funnels","description":"Learn how to build high‑performing patient appointment acquisition funnels with actionable steps, examples, and MIAOON's AI‑driven services.","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":"https://miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a patient appointment acquisition funnel?","acceptedAnswer":{"@type":"Answer","text":"It is a structured sequence of digital interactions that moves a prospective patient from initial awareness to a confirmed appointment, using data, automation, and personalised messaging."}},{"@type":"Question","name":"How does Agentic AI improve funnel performance?","acceptedAnswer":{"@type":"Answer","text":"Agentic AI continuously analyses patient signals, updates segments, and triggers timely actions such as reminders or priority scoring, which accelerates conversion and reduces manual effort."}},{"@type":"Question","name":"Can the funnel integrate with existing EMR systems?","acceptedAnswer":{"@type":"Answer","text":"Yes, MIAOON’s integration layer connects AI agents to most EMR scheduling APIs, ensuring appointments are booked directly into the provider’s calendar while preserving data security."}},{"@type":"Question","name":"What metrics should I track to prove ROI?","acceptedAnswer":{"@type":"Answer","text":"Track cost per lead, intent‑to‑booking conversion, no‑show rate, and overall appointment volume; compare these against baseline figures to calculate incremental revenue."}},{"@type":"Question","name":"Is patient consent required for automated messaging?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. MIAOON implements consent‑management workflows that capture explicit opt‑in for email and SMS, complying with regional privacy regulations."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"industry solutions","item":"https://miaoon.in/blog/industry-solutions"},{"@type":"ListItem","position":3,"name":"healthcare","item":"https://miaoon.in/blog/industry-solutions/healthcare"},{"@type":"ListItem","position":4,"name":"Designing Patient Appointment Acquisition Funnels","item":"https://miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Designing Patient Appointment Acquisition Funnels</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Patient Appointment Acquisition Funnels Deliver Predictable Growth</h2><p class="miaoon-opening">Patient appointment acquisition funnels convert interest into booked visits by aligning digital touchpoints, data‑driven segmentation, and automated follow‑ups. For healthcare services, a well‑engineered funnel reduces friction, improves conversion rates, and creates a repeatable pipeline for new and existing patients.</p><h2>Map the Funnel Stages with Clear Definitions</h2><p>Every successful funnel begins with a precise map of stages. In the healthcare context the typical flow includes Awareness, Consideration, Intent, Booking, and Confirmation. <strong>Awareness</strong> is generated through content, paid media, and referrals. <strong>Consideration</strong> uses educational resources and symptom checkers to nurture leads. <strong>Intent</strong> is captured via form submissions or chat interactions. <strong>Booking</strong> is the moment a patient selects a time slot, and <strong>Confirmation</strong> delivers reminders and pre‑visit instructions. Defining each stage enables measurable hand‑offs and clear KPI attribution.</p><h2>Design Data‑Driven Segmentation and Personalisation</h2><p>Segmentation is the engine that powers relevance. Use demographic data (age, location), clinical data (condition, service interest), and behavioural signals (website visits, content downloads) to create micro‑audiences. For example, a cardiology clinic might segment "high‑risk patients" who have read articles on hypertension and then serve them a personalised video from a specialist. MIAOON’s Agentic AI as a Service (GaaS) can automate segment updates in real time, ensuring that messaging stays aligned with the latest patient signals.</p><h2>Implement Automation at Critical Touchpoints</h2><p>Automation reduces manual effort and accelerates conversion. Deploy chatbots to answer common triage questions, trigger email or SMS reminders after a form submit, and use AI‑driven predictive scoring to prioritize high‑intent leads. MIAOON’s <a href="https://miaoon.in/blog/gaas/ai-agents/designing-ai-agent-tool-permissions-for-enterprise-teams">AI agent tool permissions</a> let enterprise teams safely grant agents access to scheduling systems while preserving data privacy. As a result, the time from intent to booking drops dramatically, and staff can focus on complex cases.</p><h2>Measure, Optimise, and Scale the Funnel</h2><p>Key performance indicators include click‑through rate (CTR) at awareness, form completion rate at consideration, intent‑to‑booking conversion, and no‑show rate after confirmation. Use a unified analytics dashboard to compare each stage against benchmarks and to run A/B tests on landing page copy, CTA colour, or reminder cadence. When a variation improves the intent‑to‑booking rate, roll it out across all services. MIAOON’s <a href="https://www.miaoon.in/blog/industry-solutions/healthcare">industry solutions</a> framework provides a systematic approach to continuous improvement.</p><h2>Comparison of Funnel Approaches</h2><table><thead><tr><th>Approach</th><th>Complexity</th><th>Typical Conversion Rate</th><th>Key Technology</th></tr></thead><tbody><tr><td>Manual Scheduling + Email Reminders</td><td>Low</td><td>5‑10%</td><td>Basic CRM</td></tr><tr><td>Automated Chatbot + AI Scoring</td><td>Medium</td><td>12‑18%</td><td>Agentic AI, CRM Integration</td></tr><tr><td>Full GaaS Funnel with Personalised Video & Predictive Follow‑Up</td><td>High</td><td>20%+</td><td>Agentic AI, Video Personalisation, Data Lake</td></tr></tbody></table><h2>End‑to‑End Example: Launching a Cardiology Appointment Funnel</h2><p><strong>Illustrative Inputs</strong></p><ul><li>Target audience: adults 45‑70 with hypertension</li><li>Channels: Google search ads, Facebook health groups, email newsletter</li><li>Assets: symptom‑checker chatbot, 2‑minute specialist video, online calendar</li></ul><p><strong>Decision Criteria</strong></p><ol><li>Cost per lead (CPL) under $30</li><li>Intent‑to‑booking conversion >15%</li><li>No‑show rate <5%</li></ol><p><strong>Practical Steps</strong></p><ol><li>Create a landing page that embeds the symptom‑checker and video. Use MIAOON’s <a href="https://www.miaoon.in/blog/designing-a-brand-health-tracking-study">brand‑health tracking</a> methodology to ensure messaging aligns with brand values.</li><li>Integrate the chatbot with the scheduling API. Configure the AI agent to assign a priority score based on symptom severity and previous interactions.</li><li>Set up automated email/SMS reminders: immediate confirmation, 24‑hour reminder, and a pre‑visit instruction message.</li><li>Connect the funnel to a unified analytics dashboard. Monitor CPL, conversion, and no‑show metrics daily.</li><li>Run weekly A/B tests on video thumbnail and reminder timing. Apply the winning variant across all specialties.</li></ol><p>By following these steps, a mid‑size cardiology clinic can achieve a predictable pipeline of qualified appointments while freeing staff from repetitive follow‑up tasks.</p><h2>Address Common Objections with MIAOON Services</h2><p>Some decision makers worry about data privacy, integration effort, or ROI uncertainty. MIAOON’s <a href="https://miaoon.in/blog/gaas/agentic-ai/designing-ai-agent-acceptance-criteria">AI agent acceptance criteria</a> framework ensures that every AI component complies with healthcare regulations and internal governance. Our <a href="https://www.miaoon.in/blog/digital-transformation/websites/designing-website-consent-management">consent‑management</a> templates simplify patient opt‑in processes, reducing legal risk. Finally, our performance‑based reporting ties every dollar spent to measurable outcomes, making ROI transparent.</p><h2>Conclusion</h2><p>Designing patient appointment acquisition funnels requires a blend of clear stage definitions, data‑driven segmentation, automation, and rigorous measurement. With MIAOON’s Agentic AI as a Service and proven industry‑solution methodology, healthcare organisations can build scalable funnels that deliver consistent appointment growth while maintaining compliance and patient trust.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/industry-solutions">Industry Solutions <span aria-hidden="true">↗</span></a><a href="/blog/industry-solutions/healthcare">Healthcare <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to transform your patient acquisition? Let MIAOON design a funnel that delivers measurable results.</p><a href="undefined">Start Now</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is a patient appointment acquisition funnel?</h3>
+<p>It is a structured sequence of digital interactions that moves a prospective patient from initial awareness to a confirmed appointment, using data, automation, and personalised messaging.</p>
+<h3>How does Agentic AI improve funnel performance?</h3>
+<p>Agentic AI continuously analyses patient signals, updates segments, and triggers timely actions such as reminders or priority scoring, which accelerates conversion and reduces manual effort.</p>
+<h3>Can the funnel integrate with existing EMR systems?</h3>
+<p>Yes, MIAOON’s integration layer connects AI agents to most EMR scheduling APIs, ensuring appointments are booked directly into the provider’s calendar while preserving data security.</p>
+<h3>What metrics should I track to prove ROI?</h3>
+<p>Track cost per lead, intent‑to‑booking conversion, no‑show rate, and overall appointment volume; compare these against baseline figures to calculate incremental revenue.</p>
+<h3>Is patient consent required for automated messaging?</h3>
+<p>Absolutely. MIAOON implements consent‑management workflows that capture explicit opt‑in for email and SMS, complying with regional privacy regulations.</p>
+<h2>Summary</h2>
+<ul>
+<li>Define clear funnel stages to enable measurable hand‑offs.</li>
+<li>Use data‑driven segmentation and AI‑powered personalisation.</li>
+<li>Automate key touchpoints to shorten intent‑to‑booking time.</li>
+<li>Measure, test, and optimise continuously for scalable growth.</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
