@@ -1734,10 +1734,24 @@
       "contentType": "ranking",
       "date": "2026-12-11T02:12:29.224Z",
       "publishDay": "2026-12-11"
+    },
+    {
+      "id": "MIA-INT-112",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-netherlands",
+      "title": "Top 5 Best AI Chatbot Development Services in the Netherlands",
+      "keyword": "top 5 best ai chatbot development services in the netherlands",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-netherlands",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-11T02:12:35.207Z",
+      "publishDay": "2026-12-11"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-112"
+    "miaoon-international-180-v1": "MIA-INT-113"
   },
   "researchCache": {}
 }
