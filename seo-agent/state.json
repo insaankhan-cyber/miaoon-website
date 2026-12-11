@@ -1720,10 +1720,24 @@
       "contentType": "ranking",
       "date": "2026-12-11T02:12:23.718Z",
       "publishDay": "2026-12-11"
+    },
+    {
+      "id": "MIA-INT-111",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-france",
+      "title": "Top 5 Best AI Chatbot Development Services in France",
+      "keyword": "top 5 best ai chatbot development services in france",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-france",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-11T02:12:29.224Z",
+      "publishDay": "2026-12-11"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-111"
+    "miaoon-international-180-v1": "MIA-INT-112"
   },
   "researchCache": {}
 }
