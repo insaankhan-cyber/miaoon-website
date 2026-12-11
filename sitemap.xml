@@ -364,6 +364,9 @@
     <loc>https://www.miaoon.in/blog/digital-transformation/applications/custom-business-applications-vs-off-the-shelf-software</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/applications/how-mobile-applications-improve-business-operations</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/websites</loc>
   </url>
   <url>
@@ -476,6 +479,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/healthcare</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/real-estate</loc>
@@ -854,13 +860,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/applications/how-mobile-applications-improve-business-operations</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
