@@ -865,4 +865,8 @@
     <loc>https://miaoon.in/blog/business-growth/customer-acquisition/creating-a-repeatable-customer-acquisition-model</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/gaas/agentic-ai/ai-agent-rollback-and-recovery-strategies</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

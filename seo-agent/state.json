@@ -1818,6 +1818,20 @@
       "contentType": "informational",
       "date": "2026-12-11T18:31:22.325Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-V2-074",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-agent-rollback-and-recovery-strategies",
+      "title": "AI Agent Rollback and Recovery Strategies",
+      "keyword": "ai agent rollback and recovery strategies",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/ai-agent-rollback-and-recovery-strategies",
+      "file": "blog/gaas/agentic-ai/ai-agent-rollback-and-recovery-strategies/index.html",
+      "contentType": "informational",
+      "date": "2026-12-11T18:31:29.945Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
