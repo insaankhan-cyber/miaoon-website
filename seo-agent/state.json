@@ -1846,10 +1846,24 @@
       "contentType": "informational",
       "date": "2026-12-11T18:32:21.554Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-INT-115",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-sweden",
+      "title": "Top 5 Best AI Chatbot Development Services in Sweden",
+      "keyword": "top 5 best ai chatbot development services in sweden",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-sweden",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-12T02:00:34.606Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-115"
+    "miaoon-international-180-v1": "MIA-INT-116"
   },
   "researchCache": {}
 }
