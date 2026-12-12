@@ -1860,10 +1860,24 @@
       "contentType": "ranking",
       "date": "2026-12-12T02:00:34.606Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-INT-116",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-united-arab-emirates",
+      "title": "Top 5 Best AI Chatbot Development Services in the United Arab Emirates",
+      "keyword": "top 5 best ai chatbot development services in the united arab emirates",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-united-arab-emirates",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-12T02:00:40.791Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-116"
+    "miaoon-international-180-v1": "MIA-INT-117"
   },
   "researchCache": {}
 }
