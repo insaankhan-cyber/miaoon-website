@@ -1874,10 +1874,24 @@
       "contentType": "ranking",
       "date": "2026-12-12T02:00:40.791Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-INT-117",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-saudi-arabia",
+      "title": "Top 5 Best AI Chatbot Development Services in Saudi Arabia",
+      "keyword": "top 5 best ai chatbot development services in saudi arabia",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-saudi-arabia",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-12T02:00:47.145Z",
+      "publishDay": "2026-12-12"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-117"
+    "miaoon-international-180-v1": "MIA-INT-118"
   },
   "researchCache": {}
 }
