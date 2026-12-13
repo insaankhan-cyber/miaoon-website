@@ -1986,6 +1986,20 @@
       "contentType": "ranking",
       "date": "2026-12-13T00:46:39.820Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-V2-077",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "b2b-contact-intelligence-and-prospect-discovery",
+      "title": "B2B Contact Intelligence and Prospect Discovery",
+      "keyword": "b2b contact intelligence and prospect discovery",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/b2b-contact-intelligence-and-prospect-discovery",
+      "file": "blog/lead-generation/outbound/b2b-contact-intelligence-and-prospect-discovery/index.html",
+      "contentType": "informational",
+      "date": "2026-12-13T16:24:01.798Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
