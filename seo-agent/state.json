@@ -1958,10 +1958,24 @@
       "contentType": "ranking",
       "date": "2026-12-13T00:46:29.441Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-INT-123",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-germany",
+      "title": "Top 5 Best AI Workflow Automation Services in Germany",
+      "keyword": "top 5 best ai workflow automation services in germany",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-germany",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-13T00:46:34.731Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-123"
+    "miaoon-international-180-v1": "MIA-INT-124"
   },
   "researchCache": {}
 }
