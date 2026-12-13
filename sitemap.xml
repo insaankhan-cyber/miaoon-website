@@ -235,6 +235,9 @@
     <loc>https://www.miaoon.in/blog/branding-creative/storytelling</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/branding-creative/video</loc>
   </url>
   <url>
@@ -392,6 +395,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/applications/how-mobile-applications-improve-business-operations</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/saas</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/websites</loc>
@@ -566,6 +575,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/outbound</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/outbound/b2b-contact-intelligence-and-prospect-discovery</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/outbound/building-a-scalable-b2b-outbound-strategy</loc>
@@ -902,17 +914,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/outbound/b2b-contact-intelligence-and-prospect-discovery</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
