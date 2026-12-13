@@ -911,4 +911,8 @@
     <loc>https://miaoon.in/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

@@ -2014,6 +2014,20 @@
       "contentType": "informational",
       "date": "2026-12-13T16:24:09.728Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-V2-081",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-scalable-multi-tenant-saas-platform",
+      "title": "Building a Scalable Multi-Tenant SaaS Platform",
+      "keyword": "a scalable multi-tenant saas platform",
+      "pillar": "digital-transformation",
+      "cluster": "saas",
+      "publicPath": "/blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform",
+      "file": "blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform/index.html",
+      "contentType": "informational",
+      "date": "2026-12-13T16:24:16.840Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
