@@ -1916,10 +1916,24 @@
       "contentType": "ranking",
       "date": "2026-12-12T02:01:06.742Z",
       "publishDay": "2026-12-12"
+    },
+    {
+      "id": "MIA-INT-120",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-chatbot-development-companies-in-bahrain",
+      "title": "Top 5 Best AI Chatbot Development Services in Bahrain",
+      "keyword": "top 5 best ai chatbot development services in bahrain",
+      "pillar": "ai-customer-experience",
+      "cluster": "chatbots",
+      "publicPath": "/blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-bahrain",
+      "file": "blog/ai-customer-experience/chatbots/best-ai-chatbot-development-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-13T00:46:18.910Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-120"
+    "miaoon-international-180-v1": "MIA-INT-121"
   },
   "researchCache": {}
 }
