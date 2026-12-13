@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to build compelling customer proof narratives for B2B brands with concrete examples, decision criteria, and measurable outcomes.">
+    <title>Creating Customer Proof Narratives for B2B Brands</title>
+  <meta property="og:description" content="Learn how to build compelling customer proof narratives for B2B brands with concrete examples, decision criteria, and measurable outcomes.">
+  <meta property="og:title" content="Creating Customer Proof Narratives for B2B Brands">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Creating Customer Proof Narratives for B2B Brands","description":"Learn how to build compelling customer proof narratives for B2B brands with concrete examples, decision criteria, and measurable outcomes.","datePublished":"2026-12-13","dateModified":"2026-12-13","mainEntityOfPage":"https://miaoon.in/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What makes a customer proof narrative different from a regular case study?","acceptedAnswer":{"@type":"Answer","text":"A proof narrative focuses on quantifiable outcomes, decision‑making relevance, and strategic insight, whereas a regular case study may be more descriptive and less data‑driven."}},{"@type":"Question","name":"How much client data is needed to build a credible narrative?","acceptedAnswer":{"@type":"Answer","text":"At minimum, you need before‑and‑after metrics that directly relate to the solution, plus a senior stakeholder quote that validates the impact."}},{"@type":"Question","name":"Can proof narratives be reused across different sales channels?","acceptedAnswer":{"@type":"Answer","text":"Yes, once formatted, the same narrative can appear in PDFs, slide decks, microsites, and social posts, ensuring consistency and efficiency."}},{"@type":"Question","name":"What legal considerations should I keep in mind?","acceptedAnswer":{"@type":"Answer","text":"Secure explicit client approval, include nondisclosure language where required, and verify that any disclosed figures are auditable."}},{"@type":"Question","name":"How does MIAOON help with scaling narrative production?","acceptedAnswer":{"@type":"Answer","text":"MIAOON combines AI‑powered creative production with expert storytelling services to automate data extraction, design, and distribution at scale."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"branding creative","item":"https://miaoon.in/blog/branding-creative"},{"@type":"ListItem","position":3,"name":"storytelling","item":"https://miaoon.in/blog/branding-creative/storytelling"},{"@type":"ListItem","position":4,"name":"Creating Customer Proof Narratives for B2B Brands","item":"https://miaoon.in/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Creating Customer Proof Narratives for B2B Brands</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Customer Proof Narratives Drive B2B Decision‑Making</h2><p class="miaoon-opening">Customer proof narratives are structured stories that showcase real‑world outcomes, validate claims, and reduce perceived risk for B2B buyers. By presenting verifiable evidence, such as case studies, ROI calculations, and client testimonials, brands create a credible bridge between product features and business impact. Therefore, a well‑crafted narrative becomes a strategic asset in the sales funnel, especially for enterprise decision makers who demand data‑backed proof before committing large budgets.</p><h2>Define the Core Elements of a Proof Narrative</h2><p>Every effective narrative contains four pillars: the challenge, the solution, the measurable result, and the strategic insight. The challenge must be specific to the target persona, for example a procurement manager struggling with supplier onboarding latency. The solution describes the exact service or technology delivered by the brand, such as MIAOON’s Agentic AI‑powered workflow automation. The measurable result quantifies impact, e.g., a 30% reduction in onboarding time, and the strategic insight explains why the result matters for future growth. In addition, embedding quotes from senior stakeholders adds authenticity without inventing data.</p><h2>Implementation Framework and Decision Criteria</h2><p>Below is an end‑to‑end framework that enterprises can follow to develop proof narratives. Each step includes decision criteria that help teams choose the right data, format, and distribution channel.</p><table><thead><tr><th>Step</th><th>Key Actions</th><th>Decision Criteria</th></tr></thead><tbody><tr><td>1. Identify High‑Impact Clients</td><td>Select accounts that match target ICP and have quantifiable outcomes.</td><td>Revenue size, contract length, and willingness to share data.</td></tr><tr><td>2. Capture Quantitative Metrics</td><td>Gather before‑and‑after KPIs, ROI, cost‑savings, and productivity gains.</td><td>Metrics must be auditable and directly linked to the solution.</td></tr><tr><td>3. Develop the Narrative Structure</td><td>Apply the four‑pillar model: challenge, solution, result, insight.</td><td>Clarity, relevance to buyer persona, and alignment with brand positioning.</td></tr><tr><td>4. Choose the Format</td><td>Case study PDF, video testimonial, interactive microsite, or slide deck.</td><td>Buyer consumption preferences and sales cycle stage.</td></tr><tr><td>5. Validate and Publish</td><td>Obtain client sign‑off, embed legal disclaimer, and publish on owned channels.</td><td>Compliance, confidentiality, and SEO optimization.</td></tr></tbody></table><p>By following this framework, brands can ensure that each narrative is both persuasive and compliant. MIAOON’s <a href="https://www.miaoon.in/blog/branding-creative">branding & creative strategy</a> service assists with narrative design, while our <a href="https://www.miaoon.in/blog/branding-creative/creative/ai-powered-creative-production-for-brands">AI‑powered creative production</a> accelerates content creation at scale.</p><h2>Practical Example: From Data to Story</h2><p>Consider a global manufacturing firm that adopted MIAOON’s Agentic AI workflow for supplier risk assessment. The inputs, decision criteria, and steps are illustrated below.</p><h3>Illustrative Inputs</h3><ul><li>Pre‑implementation risk assessment time: 12 weeks</li><li>Post‑implementation risk assessment time: 4 weeks</li><li>Annual procurement spend: $250 million</li><li>Stakeholder quote: “The AI reduced our cycle time by 66 % and freed resources for strategic sourcing.”</li></ul><h3>Decision Criteria</h3><ol><li>Scalability, solution must handle >5,000 suppliers.</li><li>Data security, compliance with ISO 27001.</li><li>ROI threshold, minimum 20 % cost reduction in the first year.</li></ol><h3>Practical Steps</h3><ol><li>Collect baseline metrics from the procurement team.</li><li>Deploy MIAOON’s Agentic AI module in a pilot region.</li><li>Measure post‑pilot KPIs and calculate ROI.</li><li>Draft the narrative using the four‑pillar model.</li><li>Secure client approval and publish as a PDF case study.</li></ol><p>As a result, the firm reported a 66 % faster risk assessment, translating into $5 million annual savings. This concrete outcome can be highlighted in sales decks, website case studies, and LinkedIn posts, thereby strengthening the brand’s credibility.</p><h2>Addressing Common Objections with MIAOON Services</h2><p>Many B2B buyers question the relevance of proof narratives, fearing they are generic or overly sales‑y. First, narratives that lack specific metrics fail to resonate; therefore, MIAOON emphasizes data integrity and client co‑creation. Second, some decision makers worry about confidentiality; our legal team crafts appropriate nondisclosure language while preserving impact. Third, organizations often lack internal resources to produce high‑quality stories; MIAOON’s <a href="https://www.miaoon.in/blog/blog/branding-creative/storytelling/creating-customer-proof-narratives-for-b2b-brands">storytelling services</a> provide end‑to‑end support, from interview facilitation to design‑focused delivery. Consequently, the barrier to adoption is removed, and brands can leverage proof narratives as a repeatable asset.</p><h2>Conclusion</h2><p>Customer proof narratives are not optional embellishments; they are essential proof points that accelerate B2B buying cycles, reduce risk, and showcase measurable value. By defining clear pillars, following a disciplined implementation framework, and partnering with MIAOON for AI‑enhanced creative production, enterprises can turn client success into a strategic growth engine.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/branding-creative">Branding &amp; Creative <span aria-hidden="true">↗</span></a><a href="/blog/branding-creative/storytelling">Storytelling <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to turn your client successes into compelling proof narratives? Talk to MIAOON today.</p><a href="undefined">Start Conversation</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What makes a customer proof narrative different from a regular case study?</h3>
+<p>A proof narrative focuses on quantifiable outcomes, decision‑making relevance, and strategic insight, whereas a regular case study may be more descriptive and less data‑driven.</p>
+<h3>How much client data is needed to build a credible narrative?</h3>
+<p>At minimum, you need before‑and‑after metrics that directly relate to the solution, plus a senior stakeholder quote that validates the impact.</p>
+<h3>Can proof narratives be reused across different sales channels?</h3>
+<p>Yes, once formatted, the same narrative can appear in PDFs, slide decks, microsites, and social posts, ensuring consistency and efficiency.</p>
+<h3>What legal considerations should I keep in mind?</h3>
+<p>Secure explicit client approval, include nondisclosure language where required, and verify that any disclosed figures are auditable.</p>
+<h3>How does MIAOON help with scaling narrative production?</h3>
+<p>MIAOON combines AI‑powered creative production with expert storytelling services to automate data extraction, design, and distribution at scale.</p>
+<h2>Summary</h2>
+<ul>
+<li>Proof narratives link product features to measurable business impact</li>
+<li>Four‑pillar structure ensures clarity and relevance</li>
+<li>A disciplined framework guarantees data integrity and compliance</li>
+<li>MIAOON’s AI‑enhanced services accelerate creation and scaling</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
