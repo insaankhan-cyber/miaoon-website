@@ -535,6 +535,9 @@
     <loc>https://www.miaoon.in/blog/industry-solutions/healthcare</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels</loc>
   </url>
   <url>
@@ -917,9 +920,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
