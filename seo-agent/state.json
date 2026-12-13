@@ -1930,10 +1930,24 @@
       "contentType": "ranking",
       "date": "2026-12-13T00:46:18.910Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-INT-121",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-canada",
+      "title": "Top 5 Best AI Workflow Automation Services in Canada",
+      "keyword": "top 5 best ai workflow automation services in canada",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-canada",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-canada/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-13T00:46:23.971Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-121"
+    "miaoon-international-180-v1": "MIA-INT-122"
   },
   "researchCache": {}
 }
