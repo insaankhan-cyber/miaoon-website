@@ -2028,6 +2028,20 @@
       "contentType": "informational",
       "date": "2026-12-13T16:24:16.840Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-V2-082",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-24-7-automated-customer-support-system",
+      "title": "Building a 24/7 Automated Customer Support System",
+      "keyword": "a 24/7 automated customer support system",
+      "pillar": "ai-customer-experience",
+      "cluster": "support-automation",
+      "publicPath": "/blog/ai-customer-experience/support-automation/building-a-24-7-automated-customer-support-system",
+      "file": "blog/ai-customer-experience/support-automation/building-a-24-7-automated-customer-support-system/index.html",
+      "contentType": "informational",
+      "date": "2026-12-13T16:24:40.195Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
