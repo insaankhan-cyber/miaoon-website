@@ -1944,10 +1944,24 @@
       "contentType": "ranking",
       "date": "2026-12-13T00:46:23.971Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-INT-122",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-united-kingdom",
+      "title": "Top 5 Best AI Workflow Automation Services in the United Kingdom",
+      "keyword": "top 5 best ai workflow automation services in the united kingdom",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-united-kingdom",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-united-kingdom/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-13T00:46:29.441Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-122"
+    "miaoon-international-180-v1": "MIA-INT-123"
   },
   "researchCache": {}
 }
