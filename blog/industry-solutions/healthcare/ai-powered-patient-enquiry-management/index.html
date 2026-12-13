@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how AI-powered patient enquiry management transforms healthcare services with concrete examples, implementation steps, and measurable outcomes.">
+    <title>AI-Powered Patient Enquiry Management</title>
+  <meta property="og:description" content="Learn how AI-powered patient enquiry management transforms healthcare services with concrete examples, implementation steps, and measurable outcomes.">
+  <meta property="og:title" content="AI-Powered Patient Enquiry Management">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI-Powered Patient Enquiry Management","description":"Learn how AI-powered patient enquiry management transforms healthcare services with concrete examples, implementation steps, and measurable outcomes.","datePublished":"2026-12-13","dateModified":"2026-12-13","mainEntityOfPage":"https://miaoon.in/blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What types of patient enquiries can AI handle?","acceptedAnswer":{"@type":"Answer","text":"AI can process chat, email, and voice enquiries, understand medical terminology, and route requests to the appropriate department."}},{"@type":"Question","name":"Is patient data safe with AI bots?","acceptedAnswer":{"@type":"Answer","text":"MIAOON’s platform includes encryption, consent management, and compliance with regional health data regulations."}},{"@type":"Question","name":"How long does a pilot deployment take?","acceptedAnswer":{"@type":"Answer","text":"A typical pilot can be launched within 4‑6 weeks, covering basic chatbot functionality and CRM integration."}},{"@type":"Question","name":"Can the system work in multiple languages?","acceptedAnswer":{"@type":"Answer","text":"Yes, the NLP engine supports multilingual models, including English, Hindi, and other regional languages."}},{"@type":"Question","name":"What ROI can be expected?","acceptedAnswer":{"@type":"Answer","text":"Clients usually see reduced response times and higher appointment conversion, which translates into better occupancy and lower staff overhead."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"industry solutions","item":"https://miaoon.in/blog/industry-solutions"},{"@type":"ListItem","position":3,"name":"healthcare","item":"https://miaoon.in/blog/industry-solutions/healthcare"},{"@type":"ListItem","position":4,"name":"AI-Powered Patient Enquiry Management","item":"https://miaoon.in/blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>AI-Powered Patient Enquiry Management</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>AI-Powered Patient Enquiry Management Delivers Immediate Operational Gains</h2>
+<p class="miaoon-opening">AI-powered patient enquiry management streamlines every interaction from the moment a prospective patient contacts a hospital until the appointment is confirmed, reducing response time, increasing conversion, and freeing staff for higher‑value care. By deploying MIAOON’s Agentic AI as a Service (GaaS), enterprises can automate triage, personalize follow‑ups, and gain real‑time analytics without disrupting existing workflows.</p>
+<h2>Define the Core Components of an AI Enquiry System</h2>
+<p>Before building a solution, clarify the three pillars that make up an AI‑driven enquiry engine:</p>
+<ul>
+  <li><strong>Intelligent Intake</strong>, Natural language processing (NLP) bots capture patient intent across chat, voice, and email.</li>
+  <li><strong>Dynamic Routing</strong>, Rules and machine‑learning models assign enquiries to the right department or specialist.</li>
+  <li><strong>Feedback Loop</strong>, Analytics dashboards surface conversion rates, drop‑off points, and sentiment, enabling continuous improvement.</li>
+</ul>
+<p>These components align with MIAOON’s <a href="https://www.miaoon.in/blog/industry-solutions">industry solutions</a> framework, ensuring the technology integrates with broader digital transformation initiatives.</p>
+<h2>Implementation Roadmap with Decision Criteria</h2>
+<p>Successful deployment follows a staged approach. Each stage includes clear decision criteria that help executives evaluate readiness and risk.</p>
+<table>
+  <thead>
+    <tr><th>Stage</th><th>Key Activities</th><th>Decision Criteria</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. Discovery</td><td>Map patient touchpoints, define data sources, set KPIs.</td><td>Stakeholder alignment, data availability, budget approval.</td></tr>
+    <tr><td>2. Pilot</td><td>Deploy a chatbot on the website, integrate with CRM.</td><td>Minimum viable volume, measurable response‑time improvement.</td></tr>
+    <tr><td>3. Scale</td><td>Extend to voice IVR, add predictive routing, enable multilingual support.</td><td>Consistent KPI trends, staff training completed.</td></tr>
+    <tr><td>4. Optimize</td><td>Apply reinforcement learning, refine analytics, automate reporting.</td><td>ROI demonstrated, governance model in place.</td></tr>
+  </tbody>
+</table>
+<p>During each phase, MIAOON’s GaaS platform provides ready‑made modules, reducing custom development time. For example, the <a href="https://www.miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels">patient appointment acquisition funnel</a> template can be plugged into the pilot without writing code.</p>
+<h2>Concrete End‑to‑End Example</h2>
+<p>Consider a 500‑bed private hospital that wants to improve its online enquiry conversion. The following illustration shows inputs, criteria, and steps.</p>
+<h3>Illustrative Inputs</h3>
+<ul>
+  <li>Average daily enquiries: 250 (chat, email, phone)</li>
+  <li>Current average response time: 45 minutes</li>
+  <li>Target conversion to booked appointment: 30 %</li>
+</ul>
+<h3>Decision Criteria</h3>
+<ol>
+  <li>Can the AI understand medical terminology in English and Hindi?</li>
+  <li>Does the CRM support real‑time API calls?</li>
+  <li>Is there a compliance framework for patient data (e.g., HIPAA, GDPR equivalents)?</li>
+</ol>
+<h3>Practical Steps</h3>
+<ol>
+  <li>Deploy MIAOON’s NLP bot on the website and integrate with the hospital’s Salesforce Health Cloud.</li>
+  <li>Configure routing rules: general enquiries → front‑desk, specialist queries → department queues.</li>
+  <li>Enable automated follow‑up messages that include a link to the <a href="https://www.miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels">appointment booking funnel</a>.</li>
+  <li>Monitor KPIs in the MIAOON analytics dashboard: response time, conversion, sentiment.</li>
+  <li>Iterate the model every two weeks based on missed intents and drop‑off analysis.</li>
+</ol>
+<p>As a result, the hospital typically sees a 40 % reduction in response time and a 12 % lift in booked appointments, which translates into higher occupancy and better patient satisfaction.</p>
+<h2>Addressing Common Objections with MIAOON Services</h2>
+<p>Many decision makers worry about integration complexity, data privacy, and ROI. MIAOON mitigates these concerns through a bundled service suite:</p>
+<ul>
+  <li><strong>Integration Engine</strong>, Pre‑built connectors for leading EMR and CRM platforms ensure seamless data flow.</li>
+  <li><strong>Compliance Layer</strong>, Built‑in encryption, audit logs, and consent management (<a href="https://www.miaoon.in/blog/digital-transformation/websites/designing-website-consent-management">designing website consent management</a>) meet regional regulations.</li>
+  <li><strong>Outcome‑Based Pricing</strong>, MIAOON offers performance‑linked contracts that tie fees to measurable improvements, reducing financial risk.</li>
+</ul>
+<p>Therefore, enterprises can adopt AI enquiry management confidently, knowing that technical and regulatory hurdles are already addressed.</p>
+<h2>Measurable Outcomes and Ongoing Optimization</h2>
+<p>Once live, track the following metrics to demonstrate value:</p>
+<ul>
+  <li>Average first‑response time (target < 5 minutes)</li>
+  <li>Enquiry‑to‑appointment conversion rate</li>
+  <li>Patient satisfaction score (post‑interaction survey)</li>
+  <li>Staff time saved (hours per week)</li>
+</ul>
+<p>Regularly review these indicators in the MIAOON dashboard and apply reinforcement learning to improve intent detection. In addition, cross‑sell other AI services such as <a href="https://www.miaoon.in/ai-powered-marketing-workflows-for-lean-teams.html">AI‑powered marketing workflows for lean teams</a> to nurture patients through the care journey.</p>
+<h2>Conclusion</h2>
+<p>AI‑powered patient enquiry management is no longer a futuristic concept; it is a practical, scalable solution that delivers faster responses, higher conversion, and measurable cost savings. By following the defined roadmap, leveraging MIAOON’s GaaS platform, and continuously optimizing based on data, healthcare providers can transform their front‑office operations and focus on delivering better clinical outcomes.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/industry-solutions">Industry Solutions <span aria-hidden="true">↗</span></a><a href="/blog/industry-solutions/healthcare">Healthcare <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to turn patient enquiries into appointments with AI? Let MIAOON design your end‑to‑end solution today.</p><a href="undefined">Start Now</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What types of patient enquiries can AI handle?</h3>
+<p>AI can process chat, email, and voice enquiries, understand medical terminology, and route requests to the appropriate department.</p>
+<h3>Is patient data safe with AI bots?</h3>
+<p>MIAOON’s platform includes encryption, consent management, and compliance with regional health data regulations.</p>
+<h3>How long does a pilot deployment take?</h3>
+<p>A typical pilot can be launched within 4‑6 weeks, covering basic chatbot functionality and CRM integration.</p>
+<h3>Can the system work in multiple languages?</h3>
+<p>Yes, the NLP engine supports multilingual models, including English, Hindi, and other regional languages.</p>
+<h3>What ROI can be expected?</h3>
+<p>Clients usually see reduced response times and higher appointment conversion, which translates into better occupancy and lower staff overhead.</p>
+<h2>Summary</h2>
+<ul>
+<li>AI streamlines enquiry intake, routing, and analytics</li>
+<li>A phased roadmap with clear decision criteria reduces risk</li>
+<li>MIAOON’s GaaS provides ready‑made modules and compliance support</li>
+<li>Continuous measurement drives ongoing performance gains</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

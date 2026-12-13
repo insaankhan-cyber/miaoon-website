@@ -2042,6 +2042,20 @@
       "contentType": "informational",
       "date": "2026-12-13T16:24:40.195Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-V2-083",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-powered-patient-enquiry-management",
+      "title": "AI-Powered Patient Enquiry Management",
+      "keyword": "ai-powered patient enquiry management",
+      "pillar": "industry-solutions",
+      "cluster": "healthcare",
+      "publicPath": "/blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management",
+      "file": "blog/industry-solutions/healthcare/ai-powered-patient-enquiry-management/index.html",
+      "contentType": "informational",
+      "date": "2026-12-13T16:25:33.940Z",
+      "publishDay": "2026-12-13"
     }
   ],
   "researchCursor": {
