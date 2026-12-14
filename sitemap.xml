@@ -298,6 +298,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/aeo</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/aeo/building-definition-pages-for-complex-b2b-concepts</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/aeo/designing-comparison-content-for-answer-engines</loc>
   </url>
   <url>
@@ -584,6 +587,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/crm</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/crm/why-lead-generation-needs-crm-integration</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/inbound</loc>
@@ -941,13 +950,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/aeo/building-definition-pages-for-complex-b2b-concepts</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/crm/why-lead-generation-needs-crm-integration</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
