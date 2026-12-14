@@ -265,6 +265,9 @@
     <loc>https://www.miaoon.in/blog/business-growth/customer-acquisition/creating-a-repeatable-customer-acquisition-model</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/business-growth/customer-acquisition/improving-customer-lifetime-value-through-automation</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth/growth-strategy</loc>
   </url>
   <url>
@@ -476,6 +479,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/agentic-ai/designing-ai-agent-acceptance-criteria</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/agentic-ai/evaluating-ai-agent-decision-quality</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/agentic-ai/how-to-handle-exceptions-in-autonomous-workflows</loc>
@@ -935,13 +941,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/business-growth/customer-acquisition/improving-customer-lifetime-value-through-automation</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/agentic-ai/evaluating-ai-agent-decision-quality</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
