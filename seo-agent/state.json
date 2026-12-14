@@ -2140,6 +2140,20 @@
       "contentType": "informational",
       "date": "2026-12-14T17:49:47.074Z",
       "publishDay": "2026-12-14"
+    },
+    {
+      "id": "MIA-V2-086",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "evaluating-ai-agent-decision-quality",
+      "title": "Evaluating AI Agent Decision Quality",
+      "keyword": "ai agent decision quality",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/evaluating-ai-agent-decision-quality",
+      "file": "blog/gaas/agentic-ai/evaluating-ai-agent-decision-quality/index.html",
+      "contentType": "informational",
+      "date": "2026-12-14T17:49:55.215Z",
+      "publishDay": "2026-12-14"
     }
   ],
   "researchCursor": {
