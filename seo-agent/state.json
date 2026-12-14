@@ -2070,10 +2070,24 @@
       "contentType": "ranking",
       "date": "2026-12-14T00:20:58.666Z",
       "publishDay": "2026-12-14"
+    },
+    {
+      "id": "MIA-INT-126",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-spain",
+      "title": "Top 5 Best AI Workflow Automation Services in Spain",
+      "keyword": "top 5 best ai workflow automation services in spain",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-spain",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-14T00:21:04.001Z",
+      "publishDay": "2026-12-14"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-126"
+    "miaoon-international-180-v1": "MIA-INT-127"
   },
   "researchCache": {}
 }
