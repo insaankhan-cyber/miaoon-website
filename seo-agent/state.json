@@ -2056,10 +2056,24 @@
       "contentType": "informational",
       "date": "2026-12-13T16:25:33.940Z",
       "publishDay": "2026-12-13"
+    },
+    {
+      "id": "MIA-INT-125",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-netherlands",
+      "title": "Top 5 Best AI Workflow Automation Services in the Netherlands",
+      "keyword": "top 5 best ai workflow automation services in the netherlands",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-netherlands",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-14T00:20:58.666Z",
+      "publishDay": "2026-12-14"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-125"
+    "miaoon-international-180-v1": "MIA-INT-126"
   },
   "researchCache": {}
 }
