@@ -2196,10 +2196,24 @@
       "contentType": "informational",
       "date": "2026-12-14T17:50:41.185Z",
       "publishDay": "2026-12-14"
+    },
+    {
+      "id": "MIA-INT-130",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-saudi-arabia",
+      "title": "Top 5 Best AI Workflow Automation Services in Saudi Arabia",
+      "keyword": "top 5 best ai workflow automation services in saudi arabia",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-saudi-arabia",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-15T05:57:13.415Z",
+      "publishDay": "2026-12-15"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-130"
+    "miaoon-international-180-v1": "MIA-INT-131"
   },
   "researchCache": {}
 }
