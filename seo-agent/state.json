@@ -2294,6 +2294,20 @@
       "contentType": "informational",
       "date": "2026-12-15T21:57:35.949Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-V2-093",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "b2b-saas-customer-acquisition-strategies",
+      "title": "B2B SaaS Customer Acquisition Strategies",
+      "keyword": "b2b saas customer acquisition strategies",
+      "pillar": "industry-solutions",
+      "cluster": "saas",
+      "publicPath": "/blog/industry-solutions/saas/b2b-saas-customer-acquisition-strategies",
+      "file": "blog/industry-solutions/saas/b2b-saas-customer-acquisition-strategies/index.html",
+      "contentType": "informational",
+      "date": "2026-12-15T21:57:43.702Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
