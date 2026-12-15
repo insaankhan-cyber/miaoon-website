@@ -2224,10 +2224,24 @@
       "contentType": "ranking",
       "date": "2026-12-15T05:57:19.271Z",
       "publishDay": "2026-12-15"
+    },
+    {
+      "id": "MIA-INT-132",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-kuwait",
+      "title": "Top 5 Best AI Workflow Automation Services in Kuwait",
+      "keyword": "top 5 best ai workflow automation services in kuwait",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-kuwait",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-15T05:57:25.120Z",
+      "publishDay": "2026-12-15"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-132"
+    "miaoon-international-180-v1": "MIA-INT-133"
   },
   "researchCache": {}
 }
