@@ -2280,6 +2280,20 @@
       "contentType": "informational",
       "date": "2026-12-15T21:57:26.992Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-V2-092",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "measuring-ai-customer-service-performance",
+      "title": "Measuring AI Customer Service Performance",
+      "keyword": "ai customer service performance",
+      "pillar": "ai-customer-experience",
+      "cluster": "support-automation",
+      "publicPath": "/blog/ai-customer-experience/support-automation/measuring-ai-customer-service-performance",
+      "file": "blog/ai-customer-experience/support-automation/measuring-ai-customer-service-performance/index.html",
+      "contentType": "informational",
+      "date": "2026-12-15T21:57:35.949Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to measure AI customer service performance with clear metrics, implementation steps, and real‑world examples. Boost support automation and ROI with MIAOON’s GaaS solutions.">
+    <title>Measuring AI Customer Service Performance</title>
+  <meta property="og:description" content="Learn how to measure AI customer service performance with clear metrics, implementation steps, and real‑world examples. Boost support automation and ROI with MIAOON’s GaaS solutions.">
+  <meta property="og:title" content="Measuring AI Customer Service Performance">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Measuring AI Customer Service Performance","description":"Learn how to measure AI customer service performance with clear metrics, implementation steps, and real‑world examples. Boost support automation and ROI with MIAOON’s GaaS solutions.","datePublished":"2026-12-16","dateModified":"2026-12-16","mainEntityOfPage":"https://miaoon.in/blog/ai-customer-experience/support-automation/measuring-ai-customer-service-performance","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between FCR and deflection rate?","acceptedAnswer":{"@type":"Answer","text":"FCR measures how many issues the AI resolves on the first contact, while deflection rate tracks the proportion of total inbound queries that are answered without human involvement."}},{"@type":"Question","name":"How quickly can MIAOON deploy an AI support solution?","acceptedAnswer":{"@type":"Answer","text":"MIAOON’s API‑first approach enables a functional prototype within weeks, with full rollout typically completed in a few months depending on integration complexity."}},{"@type":"Question","name":"Can the AI handle multiple languages out of the box?","acceptedAnswer":{"@type":"Answer","text":"Yes, MIAOON offers multilingual models that can be trained on specific language datasets, supporting seamless interaction in languages such as English, Spanish, and Hindi."}},{"@type":"Question","name":"What happens when the AI cannot answer a query?","acceptedAnswer":{"@type":"Answer","text":"The system uses confidence scoring; queries below the set threshold are automatically transferred to a human agent, ensuring a smooth hand‑off."}},{"@type":"Question","name":"How does MIAOON ensure data privacy?","acceptedAnswer":{"@type":"Answer","text":"MIAOON follows industry‑standard encryption, role‑based access controls, and provides audit logs to meet GDPR, CCPA, and other regional regulations."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"ai customer experience","item":"https://miaoon.in/blog/ai-customer-experience"},{"@type":"ListItem","position":3,"name":"support automation","item":"https://miaoon.in/blog/ai-customer-experience/support-automation"},{"@type":"ListItem","position":4,"name":"Measuring AI Customer Service Performance","item":"https://miaoon.in/blog/ai-customer-experience/support-automation/measuring-ai-customer-service-performance"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Measuring AI Customer Service Performance</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Define AI Customer Service Performance in Business Terms</h2><p class="miaoon-opening">AI customer service performance is the ability of agentic AI systems to resolve queries, reduce handling time, and improve satisfaction while aligning with business goals such as cost efficiency and revenue growth. In other words, it measures how well an AI solution translates into tangible outcomes for the enterprise. Therefore, performance is not just a technical score; it is a business KPI that reflects the impact of support automation services on the bottom line.</p><h2>Identify Core Metrics and Their Business Impact</h2><p>Effective measurement starts with a balanced scorecard of quantitative and qualitative indicators. The most common metrics include:</p><ul><li><strong>First Contact Resolution (FCR)</strong>, the percentage of issues solved by the AI on first interaction. Higher FCR means fewer escalations and lower support costs.</li><li><strong>Average Handling Time (AHT)</strong>, the total time the AI spends on a request, including any human hand‑off. Reducing AHT directly improves agent productivity.</li><li><strong>Customer Satisfaction (CSAT) and Net Promoter Score (NPS)</strong>, post‑interaction surveys that capture perceived service quality.</li><li><strong>Deflection Rate</strong>, the share of inbound tickets automatically answered by AI. A higher deflection rate indicates successful automation of routine queries.</li><li><strong>Cost per Interaction (CPI)</strong>, the expense incurred for each AI‑handled contact, useful for ROI calculations.</li></ul><p>These metrics must be linked to strategic goals. For example, a 10% increase in deflection can translate into a measurable reduction in support staffing, which is a key element of the <a href="https://www.miaoon.in/blog/ai-customer-experience/support-automation/how-ai-reduces-customer-support-costs">how AI reduces customer support costs</a> article.</p><h2>Implement a Measurement Framework with MIAOON’s GaaS</h2><p>MIAOON’s Agentic as a Service (GaaS) provides an end‑to‑end platform that embeds analytics directly into the AI workflow. The implementation steps are:</p><ol><li><strong>Baseline Assessment</strong>, capture current support KPIs before AI deployment.</li><li><strong>Goal Alignment</strong>, define target values for FCR, AHT, CSAT, etc., based on business priorities.</li><li><strong>Data Integration</strong>, connect AI logs, CRM, and ticketing systems to a unified dashboard.</li><li><strong>Real‑time Monitoring</strong>, use MIAOON’s analytics layer to surface alerts when metrics drift.</li><li><strong>Continuous Optimization</strong>, feed performance insights back into model training and workflow design.</li></ol><p>In addition, MIAOON offers specialized services such as <a href="https://www.miaoon.in/blog/ai-customer-experience/voice-agents/ai-voice-agents-for-customer-support">AI voice agents for customer support</a> and multilingual AI systems, which can be evaluated using the same framework.</p><h2>Comparison Table: Traditional Chatbot vs. Agentic AI</h2><table><thead><tr><th>Aspect</th><th>Traditional Rule‑Based Chatbot</th><th>Agentic AI (MIAOON GaaS)</th></tr></thead><tbody><tr><td>Understanding Complexity</td><td>Limited to predefined intents</td><td>Contextual reasoning across domains</td></tr><tr><td>Scalability</td><td>Manual rule updates required</td><td>Automated model retraining</td></tr><tr><td>Deflection Rate</td><td>Typically 20‑30%</td><td>Often exceeds 50% with proper tuning</td></tr><tr><td>Human Transfer Accuracy</td><td>Rule‑based thresholds</td><td>Dynamic confidence scoring</td></tr><tr><td>Integration Speed</td><td>Weeks to months</td><td>Rapid API‑first deployment</td></tr></tbody></table><p>Therefore, enterprises that need reliable, high‑impact automation should prioritize agentic solutions over rule‑based bots.</p><h2>End‑to‑End Example: Building a 24/7 Automated Support System</h2><p>Consider a multinational retailer that wants to automate after‑hours inquiries. The following illustration shows inputs, decision criteria, and practical steps.</p><h3>Illustrative Inputs</h3><ul><li>Current after‑hours ticket volume: 5,000 per month</li><li>Average handling cost per ticket: $4</li><li>Target deflection: 60%</li><li>Desired CSAT improvement: +8 points</li></ul><h3>Decision Criteria</h3><ol><li>Complexity of queries, must handle product returns, order status, and FAQs.</li><li>Language coverage, English, Spanish, Hindi.</li><li>Integration requirements, ERP, CRM, and WhatsApp channel.</li></ol><h3>Practical Steps</h3><ol><li>Deploy MIAOON’s multilingual AI engine (<a href="https://www.miaoon.in/blog/ai-customer-experience/voice-agents/building-multilingual-ai-customer-service-systems">building multilingual AI customer service systems</a>) to cover the three languages.</li><li>Configure intent hierarchy for returns, tracking, and policy queries.</li><li>Set confidence thresholds: above 85% auto‑resolve, below 85% route to human agents.</li><li>Integrate with the retailer’s CRM via MIAOON’s API, enabling real‑time order lookup.</li><li>Launch a pilot for two weeks, monitor FCR, AHT, and CSAT.</li><li>Iterate model based on pilot data, then scale to full 24/7 coverage.</li></ol><p>As a result, the retailer can expect a deflection of roughly 3,000 tickets, saving $12,000 per month and improving CSAT by the targeted margin.</p><h2>Address Common Objections and How MIAOON Fits</h2><p>Some decision makers worry about AI accuracy, data privacy, and integration effort. First, MIAOON’s platform uses explainable AI, providing confidence scores and audit trails that satisfy compliance teams. Second, the modular architecture allows phased rollout, so businesses can start with a single channel and expand gradually. Third, MIAOON’s support automation services include end‑to‑end project management, reducing internal resource burden. Therefore, the perceived risks are mitigated while the measurable benefits, higher FCR, lower CPI, and stronger CSAT, are realized.</p><h2>Conclusion</h2><p>Measuring AI customer service performance requires a clear definition of business outcomes, a balanced set of metrics, and a robust analytics framework. By aligning goals with MIAOON’s Agentic as a Service, enterprises can track real‑time results, optimize models continuously, and achieve sustainable cost savings and satisfaction gains. Start today to turn support automation into a strategic advantage.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/ai-customer-experience">AI Customer Experience <span aria-hidden="true">↗</span></a><a href="/blog/ai-customer-experience/support-automation">Support Automation <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to transform your support operations with data‑driven AI? Talk to MIAOON and accelerate performance.</p><a href="undefined">Contact MIAOON</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is the difference between FCR and deflection rate?</h3>
+<p>FCR measures how many issues the AI resolves on the first contact, while deflection rate tracks the proportion of total inbound queries that are answered without human involvement.</p>
+<h3>How quickly can MIAOON deploy an AI support solution?</h3>
+<p>MIAOON’s API‑first approach enables a functional prototype within weeks, with full rollout typically completed in a few months depending on integration complexity.</p>
+<h3>Can the AI handle multiple languages out of the box?</h3>
+<p>Yes, MIAOON offers multilingual models that can be trained on specific language datasets, supporting seamless interaction in languages such as English, Spanish, and Hindi.</p>
+<h3>What happens when the AI cannot answer a query?</h3>
+<p>The system uses confidence scoring; queries below the set threshold are automatically transferred to a human agent, ensuring a smooth hand‑off.</p>
+<h3>How does MIAOON ensure data privacy?</h3>
+<p>MIAOON follows industry‑standard encryption, role‑based access controls, and provides audit logs to meet GDPR, CCPA, and other regional regulations.</p>
+<h2>Summary</h2>
+<ul>
+<li>Define performance with business‑aligned metrics such as FCR, AHT, and deflection rate</li>
+<li>Use MIAOON’s GaaS platform to integrate analytics and enable continuous optimization</li>
+<li>Compare agentic AI to rule‑based bots to justify investment</li>
+<li>Follow a structured implementation roadmap to achieve measurable ROI</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
