@@ -2252,10 +2252,24 @@
       "contentType": "ranking",
       "date": "2026-12-15T05:57:30.513Z",
       "publishDay": "2026-12-15"
+    },
+    {
+      "id": "MIA-INT-134",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-egypt",
+      "title": "Top 5 Best AI Workflow Automation Services in Egypt",
+      "keyword": "top 5 best ai workflow automation services in egypt",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-egypt",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-egypt/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-15T05:57:36.267Z",
+      "publishDay": "2026-12-15"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-134"
+    "miaoon-international-180-v1": "MIA-INT-135"
   },
   "researchCache": {}
 }
