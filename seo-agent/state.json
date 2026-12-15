@@ -2266,6 +2266,20 @@
       "contentType": "ranking",
       "date": "2026-12-15T05:57:36.267Z",
       "publishDay": "2026-12-15"
+    },
+    {
+      "id": "MIA-V2-091",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "saas-product-development-roadmap",
+      "title": "SaaS Product Development Roadmap",
+      "keyword": "saas product development roadmap",
+      "pillar": "digital-transformation",
+      "cluster": "saas",
+      "publicPath": "/blog/digital-transformation/saas/saas-product-development-roadmap",
+      "file": "blog/digital-transformation/saas/saas-product-development-roadmap/index.html",
+      "contentType": "informational",
+      "date": "2026-12-15T21:57:26.992Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
