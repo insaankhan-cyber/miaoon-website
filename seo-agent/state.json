@@ -2210,10 +2210,24 @@
       "contentType": "ranking",
       "date": "2026-12-15T05:57:13.415Z",
       "publishDay": "2026-12-15"
+    },
+    {
+      "id": "MIA-INT-131",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-qatar",
+      "title": "Top 5 Best AI Workflow Automation Services in Qatar",
+      "keyword": "top 5 best ai workflow automation services in qatar",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-qatar",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-qatar/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-15T05:57:19.271Z",
+      "publishDay": "2026-12-15"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-131"
+    "miaoon-international-180-v1": "MIA-INT-132"
   },
   "researchCache": {}
 }
