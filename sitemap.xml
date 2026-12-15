@@ -265,6 +265,12 @@
     <loc>https://www.miaoon.in/blog/business-growth</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/business-growth/business-scalability</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/business-growth/business-scalability/identifying-operational-bottlenecks-before-scaling</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth/customer-acquisition</loc>
   </url>
   <url>
@@ -977,9 +983,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/business-growth/business-scalability/identifying-operational-bottlenecks-before-scaling</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
