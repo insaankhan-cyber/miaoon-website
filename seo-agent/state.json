@@ -2238,10 +2238,24 @@
       "contentType": "ranking",
       "date": "2026-12-15T05:57:25.120Z",
       "publishDay": "2026-12-15"
+    },
+    {
+      "id": "MIA-INT-133",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-bahrain",
+      "title": "Top 5 Best AI Workflow Automation Services in Bahrain",
+      "keyword": "top 5 best ai workflow automation services in bahrain",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-bahrain",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-15T05:57:30.513Z",
+      "publishDay": "2026-12-15"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-133"
+    "miaoon-international-180-v1": "MIA-INT-134"
   },
   "researchCache": {}
 }
