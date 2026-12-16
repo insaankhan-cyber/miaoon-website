@@ -2336,10 +2336,24 @@
       "contentType": "informational",
       "date": "2026-12-15T21:58:58.771Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-INT-135",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-ai-workflow-automation-companies-in-united-states",
+      "title": "Top 5 Best AI Workflow Automation Services in the United States",
+      "keyword": "top 5 best ai workflow automation services in the united states",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/best-ai-workflow-automation-companies-in-united-states",
+      "file": "blog/gaas/automation/best-ai-workflow-automation-companies-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T04:00:44.435Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-135"
+    "miaoon-international-180-v1": "MIA-INT-136"
   },
   "researchCache": {}
 }
