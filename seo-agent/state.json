@@ -2350,10 +2350,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T04:00:44.435Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-INT-136",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-germany",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Germany",
+      "keyword": "top 5 best digital marketing services for real estate in germany",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-germany",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T04:00:49.953Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-136"
+    "miaoon-international-180-v1": "MIA-INT-137"
   },
   "researchCache": {}
 }
