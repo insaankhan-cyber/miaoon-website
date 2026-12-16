@@ -2462,10 +2462,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T19:14:19.691Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-INT-144",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-qatar",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Qatar",
+      "keyword": "top 5 best digital marketing services for real estate in qatar",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-qatar",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-qatar/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T19:14:25.725Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-144"
+    "miaoon-international-180-v1": "MIA-INT-145"
   },
   "researchCache": {}
 }
