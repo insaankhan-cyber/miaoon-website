@@ -2434,10 +2434,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T19:14:02.483Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-INT-142",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-united-arab-emirates",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in the United Arab Emirates",
+      "keyword": "top 5 best digital marketing services for real estate in the united arab emirates",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-arab-emirates",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T19:14:08.837Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-142"
+    "miaoon-international-180-v1": "MIA-INT-143"
   },
   "researchCache": {}
 }
