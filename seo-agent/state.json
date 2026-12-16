@@ -2392,10 +2392,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T04:01:05.631Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-INT-139",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-spain",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Spain",
+      "keyword": "top 5 best digital marketing services for real estate in spain",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-spain",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T04:01:11.180Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-139"
+    "miaoon-international-180-v1": "MIA-INT-140"
   },
   "researchCache": {}
 }
