@@ -2364,10 +2364,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T04:00:49.953Z",
       "publishDay": "2026-12-16"
+    },
+    {
+      "id": "MIA-INT-137",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-france",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in France",
+      "keyword": "top 5 best digital marketing services for real estate in france",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-france",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T04:00:55.580Z",
+      "publishDay": "2026-12-16"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-137"
+    "miaoon-international-180-v1": "MIA-INT-138"
   },
   "researchCache": {}
 }
