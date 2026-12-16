@@ -2448,10 +2448,24 @@
       "contentType": "ranking",
       "date": "2026-12-16T19:14:08.837Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-INT-143",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-saudi-arabia",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Saudi Arabia",
+      "keyword": "top 5 best digital marketing services for real estate in saudi arabia",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-saudi-arabia",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-16T19:14:19.691Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-143"
+    "miaoon-international-180-v1": "MIA-INT-144"
   },
   "researchCache": {}
 }
