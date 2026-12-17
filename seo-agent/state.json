@@ -2476,6 +2476,20 @@
       "contentType": "ranking",
       "date": "2026-12-16T19:14:25.725Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-V2-097",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-to-structure-technical-documentation-for-answer-engines",
+      "title": "How to Structure Technical Documentation for Answer Engines",
+      "keyword": "structure technical documentation for answer engines",
+      "pillar": "digital-marketing",
+      "cluster": "aeo",
+      "publicPath": "/blog/digital-marketing/aeo/how-to-structure-technical-documentation-for-answer-engines",
+      "file": "blog/digital-marketing/aeo/how-to-structure-technical-documentation-for-answer-engines/index.html",
+      "contentType": "informational",
+      "date": "2026-12-17T08:41:52.837Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
