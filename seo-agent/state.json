@@ -2490,6 +2490,20 @@
       "contentType": "informational",
       "date": "2026-12-17T08:41:52.837Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-V2-098",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "connecting-marketing-campaigns-with-sales-pipelines",
+      "title": "Connecting Marketing Campaigns with Sales Pipelines",
+      "keyword": "marketing campaigns with sales pipelines",
+      "pillar": "lead-generation",
+      "cluster": "crm",
+      "publicPath": "/blog/lead-generation/crm/connecting-marketing-campaigns-with-sales-pipelines",
+      "file": "blog/lead-generation/crm/connecting-marketing-campaigns-with-sales-pipelines/index.html",
+      "contentType": "informational",
+      "date": "2026-12-17T08:42:01.298Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
