@@ -2532,6 +2532,20 @@
       "contentType": "informational",
       "date": "2026-12-17T08:42:45.533Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-V2-103",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "creating-an-omnichannel-ai-customer-experience",
+      "title": "Creating an Omnichannel AI Customer Experience",
+      "keyword": "an omnichannel ai customer experience",
+      "pillar": "ai-customer-experience",
+      "cluster": "support-automation",
+      "publicPath": "/blog/ai-customer-experience/support-automation/creating-an-omnichannel-ai-customer-experience",
+      "file": "blog/ai-customer-experience/support-automation/creating-an-omnichannel-ai-customer-experience/index.html",
+      "contentType": "informational",
+      "date": "2026-12-17T08:42:56.378Z",
+      "publishDay": "2026-12-17"
     }
   ],
   "researchCursor": {
