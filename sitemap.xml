@@ -172,6 +172,9 @@
     <loc>https://www.miaoon.in/blog/ai-customer-experience/support-automation/building-a-24-7-automated-customer-support-system</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/ai-customer-experience/support-automation/creating-an-omnichannel-ai-customer-experience</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/ai-customer-experience/support-automation/how-ai-reduces-customer-support-costs</loc>
   </url>
   <url>
@@ -425,6 +428,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/saas</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/saas/ai-integration-strategies-for-saas-products</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/saas/building-a-scalable-multi-tenant-saas-platform</loc>
@@ -1025,13 +1031,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/saas/ai-integration-strategies-for-saas-products</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/ai-customer-experience/support-automation/creating-an-omnichannel-ai-customer-experience</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
