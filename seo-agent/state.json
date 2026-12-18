@@ -2672,10 +2672,24 @@
       "contentType": "ranking",
       "date": "2026-12-18T15:30:43.749Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-INT-149",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-canada",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Canada",
+      "keyword": "top 5 best digital marketing services for real estate in canada",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-canada",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-canada/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-18T15:30:48.704Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-149"
+    "miaoon-international-180-v1": "MIA-INT-150"
   },
   "researchCache": {}
 }
