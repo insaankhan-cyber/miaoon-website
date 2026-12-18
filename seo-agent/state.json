@@ -2644,10 +2644,24 @@
       "contentType": "ranking",
       "date": "2026-12-18T15:30:33.628Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-INT-147",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-egypt",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Egypt",
+      "keyword": "top 5 best digital marketing services for real estate in egypt",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-egypt",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-egypt/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-18T15:30:38.617Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-147"
+    "miaoon-international-180-v1": "MIA-INT-148"
   },
   "researchCache": {}
 }
