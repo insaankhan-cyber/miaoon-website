@@ -2588,6 +2588,20 @@
       "contentType": "informational",
       "date": "2026-12-18T08:36:20.354Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-V2-108",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "using-customer-questions-to-build-answer-libraries",
+      "title": "Using Customer Questions to Build Answer Libraries",
+      "keyword": "customer questions to build answer libraries",
+      "pillar": "digital-marketing",
+      "cluster": "aeo",
+      "publicPath": "/blog/digital-marketing/aeo/using-customer-questions-to-build-answer-libraries",
+      "file": "blog/digital-marketing/aeo/using-customer-questions-to-build-answer-libraries/index.html",
+      "contentType": "informational",
+      "date": "2026-12-18T08:36:42.853Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
