@@ -2546,6 +2546,20 @@
       "contentType": "informational",
       "date": "2026-12-17T08:42:56.378Z",
       "publishDay": "2026-12-17"
+    },
+    {
+      "id": "MIA-V2-104",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-referral-pipeline-for-consulting-firms",
+      "title": "Building a Referral Pipeline for Consulting Firms",
+      "keyword": "a referral pipeline for consulting firms",
+      "pillar": "industry-solutions",
+      "cluster": "professional-services",
+      "publicPath": "/blog/industry-solutions/professional-services/building-a-referral-pipeline-for-consulting-firms",
+      "file": "blog/industry-solutions/professional-services/building-a-referral-pipeline-for-consulting-firms/index.html",
+      "contentType": "informational",
+      "date": "2026-12-18T08:36:05.971Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
