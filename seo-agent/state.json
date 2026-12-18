@@ -2658,10 +2658,24 @@
       "contentType": "ranking",
       "date": "2026-12-18T15:30:38.617Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-INT-148",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-united-states",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in the United States",
+      "keyword": "top 5 best digital marketing services for real estate in the united states",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-states",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-18T15:30:43.749Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-148"
+    "miaoon-international-180-v1": "MIA-INT-149"
   },
   "researchCache": {}
 }
