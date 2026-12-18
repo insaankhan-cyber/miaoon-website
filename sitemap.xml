@@ -328,6 +328,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/aeo/how-to-structure-technical-documentation-for-answer-engines</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/aeo/using-customer-questions-to-build-answer-libraries</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/agency-selection</loc>
   </url>
   <url>
@@ -680,6 +683,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/crm</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/crm/automating-lead-capture-across-multiple-channels</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/crm/connecting-marketing-campaigns-with-sales-pipelines</loc>
@@ -1043,13 +1049,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/aeo/using-customer-questions-to-build-answer-libraries</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/crm/automating-lead-capture-across-multiple-channels</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
