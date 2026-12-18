@@ -2630,10 +2630,24 @@
       "contentType": "ranking",
       "date": "2026-12-18T15:30:27.514Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-INT-146",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-bahrain",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in Bahrain",
+      "keyword": "top 5 best digital marketing services for real estate in bahrain",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-bahrain",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-18T15:30:33.628Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-146"
+    "miaoon-international-180-v1": "MIA-INT-147"
   },
   "researchCache": {}
 }
