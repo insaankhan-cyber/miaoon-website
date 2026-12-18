@@ -2602,6 +2602,20 @@
       "contentType": "informational",
       "date": "2026-12-18T08:36:42.853Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-V2-109",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "automating-lead-capture-across-multiple-channels",
+      "title": "Automating Lead Capture Across Multiple Channels",
+      "keyword": "lead capture across multiple channels",
+      "pillar": "lead-generation",
+      "cluster": "crm",
+      "publicPath": "/blog/lead-generation/crm/automating-lead-capture-across-multiple-channels",
+      "file": "blog/lead-generation/crm/automating-lead-capture-across-multiple-channels/index.html",
+      "contentType": "informational",
+      "date": "2026-12-18T08:37:12.258Z",
+      "publishDay": "2026-12-18"
     }
   ],
   "researchCursor": {
