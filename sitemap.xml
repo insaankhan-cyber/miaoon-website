@@ -274,6 +274,9 @@
     <loc>https://www.miaoon.in/blog/business-growth/business-scalability</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/business-growth/business-scalability/building-a-business-that-scales-through-intelligent-automation</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/business-growth/business-scalability/identifying-operational-bottlenecks-before-scaling</loc>
   </url>
   <url>
@@ -589,6 +592,9 @@
     <loc>https://www.miaoon.in/blog/gaas/gaas</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/gaas/gaas/how-to-define-service-level-agreements-for-agentic-services</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas</loc>
   </url>
   <url>
@@ -611,6 +617,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/healthcare/designing-patient-appointment-acquisition-funnels</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/industry-solutions/professional-services</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/industry-solutions/professional-services/building-a-referral-pipeline-for-consulting-firms</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions/real-estate</loc>
@@ -1031,17 +1043,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/industry-solutions/professional-services/building-a-referral-pipeline-for-consulting-firms</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/business-growth/business-scalability/building-a-business-that-scales-through-intelligent-automation</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/gaas/how-to-define-service-level-agreements-for-agentic-services</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
