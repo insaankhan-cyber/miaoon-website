@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover how to build, implement and measure lead scoring models for B2B enterprises. Learn concrete examples, decision criteria and MIAOON's AI‑driven services.">
+    <title>Lead Scoring Models for B2B Businesses</title>
+  <meta property="og:description" content="Discover how to build, implement and measure lead scoring models for B2B enterprises. Learn concrete examples, decision criteria and MIAOON's AI‑driven services.">
+  <meta property="og:title" content="Lead Scoring Models for B2B Businesses">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Lead Scoring Models for B2B Businesses","description":"Discover how to build, implement and measure lead scoring models for B2B enterprises. Learn concrete examples, decision criteria and MIAOON's AI‑driven services.","datePublished":"2026-12-19","dateModified":"2026-12-19","mainEntityOfPage":"https://miaoon.in/blog/lead-generation/crm/lead-scoring-models-for-b2b-businesses","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between MQL and SQL in lead scoring?","acceptedAnswer":{"@type":"Answer","text":"MQL (Marketing Qualified Lead) meets a predefined engagement threshold and is ready for nurture, while SQL (Sales Qualified Lead) exceeds a higher score and is handed to sales for direct outreach."}},{"@type":"Question","name":"Can lead scoring work without AI?","acceptedAnswer":{"@type":"Answer","text":"Yes, rule‑based scoring works without AI, but AI adds predictive power, dynamic adjustments and faster scaling as data volume grows."}},{"@type":"Question","name":"How often should I review my scoring model?","acceptedAnswer":{"@type":"Answer","text":"Review quarterly or after major campaign launches to ensure points reflect current buyer behaviour and market shifts."}},{"@type":"Question","name":"What CRM platforms does MIAOON integrate with?","acceptedAnswer":{"@type":"Answer","text":"MIAOON supports major CRMs including Salesforce, HubSpot, Microsoft Dynamics and custom solutions via API."}},{"@type":"Question","name":"Is lead scoring suitable for small startups?","acceptedAnswer":{"@type":"Answer","text":"Absolutely; even a simple rule‑based model helps startups focus limited sales resources on the most promising prospects."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"lead generation","item":"https://miaoon.in/blog/lead-generation"},{"@type":"ListItem","position":3,"name":"crm","item":"https://miaoon.in/blog/lead-generation/crm"},{"@type":"ListItem","position":4,"name":"Lead Scoring Models for B2B Businesses","item":"https://miaoon.in/blog/lead-generation/crm/lead-scoring-models-for-b2b-businesses"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Lead Scoring Models for B2B Businesses</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Lead Scoring Models Transform Raw Leads Into Predictable Revenue</h2><p class="miaoon-opening">Lead scoring models assign a numeric value to each prospect based on behavioural and firmographic signals, enabling sales and marketing teams to prioritize outreach and accelerate pipeline velocity. By integrating scoring with a CRM, enterprises can automate routing, nurture the right leads, and measure the impact on win rates.</p><h2>Core Components of a B2B Lead Scoring Model</h2><p>Effective scoring rests on three pillars: data inputs, weighting logic, and operational thresholds. Data inputs combine explicit information such as company size, industry and job title with implicit signals like website visits, content downloads and email engagement. Weighting logic translates each signal into points; for example, a visit to a pricing page may be worth more than a generic blog read. Operational thresholds define when a lead becomes marketing qualified (MQL) and when it is handed to sales as a sales qualified lead (SQL). Therefore, the model must be transparent, auditable and aligned with revenue goals.</p><h3>Typical Data Inputs</h3><ul><li><strong>Firmographic attributes</strong>: annual revenue, employee count, vertical, geographic region.</li><li><strong>Technographic data</strong>: existing tech stack, SaaS usage, procurement cycles.</li><li><strong>Behavioural signals</strong>: page views, form submissions, webinar attendance, demo requests.</li><li><strong>Engagement metrics</strong>: email opens, click‑through rates, social interactions.</li></ul><p>These inputs are readily available in most <a href="https://www.miaoon.in/blog/lead-generation">lead generation</a> platforms and can be enriched through MIAOON's AI agents for lead qualification and routing.</p><h2>Designing a Scoring Framework That Aligns With Business Goals</h2><p>Start by mapping each data input to a business outcome. For example, a prospect from the manufacturing sector that downloads a whitepaper on supply‑chain optimisation should receive higher points if your company sells ERP solutions for that vertical. Consequently, the scoring rubric reflects strategic priorities rather than arbitrary metrics.</p><p>Next, assign point ranges. A common approach is:</p><ol><li>0‑20 points: low intent, nurture with educational content.</li><li>21‑50 points: medium intent, trigger drip campaigns.</li><li>51‑100 points: high intent, route to sales within 24 hours.</li></ol><p>In addition, apply decay functions so that older interactions lose weight over time, ensuring the model reflects current interest.</p><h2>Implementation Checklist and Comparison of Scoring Approaches</h2><p>The following table contrasts three popular scoring methods and highlights where MIAOON’s services add value.</p><table><thead><tr><th>Approach</th><th>Complexity</th><th>Data Requirements</th><th>Scalability</th><th>MIAOON Service Fit</th></tr></thead><tbody><tr><td>Rule‑Based Scoring</td><td>Low</td><td>Basic CRM fields & web analytics</td><td>Medium, manual updates needed</td><td>AI‑enhanced rule engine for dynamic point adjustments</td></tr><tr><td>Predictive Scoring (ML)</td><td>High</td><td>Historical win/loss data, enriched firmographics</td><td>High, model retrains automatically</td><td>Agentic AI as a Service (GaaS) to train and monitor models</td></tr><tr><td>Hybrid Scoring</td><td>Medium</td><td>Rule‑based + predictive features</td><td>High, best of both worlds</td><td>End‑to‑end workflow orchestration across CRM and ad platforms</td></tr></tbody></table><p>Therefore, enterprises that need rapid deployment may start with rule‑based scoring, then evolve to a hybrid or predictive model as data volume grows.</p><h2>End‑to‑End Example: From Lead Capture to Closed Deal</h2><p>Consider a mid‑size SaaS vendor targeting procurement managers in the automotive industry. The following illustration shows how a lead moves through the scoring pipeline.</p><h3>Illustrative Inputs</h3><ul><li>Company revenue: $50 M (30 points)</li><li>Industry match: Automotive (20 points)</li><li>Visited pricing page twice (25 points)</li><li>Registered for a webinar on procurement automation (15 points)</li><li>Last activity 5 days ago (no decay)</li></ul><h3>Decision Criteria</h3><ol><li>If total score ≥ 70 → mark as SQL and assign to sales rep.</li><li>If 40 ≤ score < 70 → add to nurture stream for 2 weeks.</li><li>If score < 40 → place in low‑intent bucket for monthly newsletters.</li></ol><h3>Practical Steps</h3><ul><li>Integrate website forms with MIAOON’s CRM services.</li><li>Configure AI agents to enrich firmographic data in real time.</li><li>Set up the scoring rules in the CRM scoring module.</li><li>Automate lead routing via MIAOON’s Agentic as a Service platform.</li><li>Track conversion metrics (MQL‑to‑SQL rate, average deal size) in a dashboard.</li></ul><p>As a result, the vendor reduced lead response time from 48 hours to under 12 hours and observed a measurable lift in qualified pipeline.</p><h2>Addressing Common Objections and How MIAOON Helps</h2><p>Many decision‑makers worry about data quality, model bias, and integration effort. First, MIAOON’s data‑cleaning layer validates and normalises inputs before scoring, mitigating garbage‑in‑garbage‑out risk. Second, the AI agents provide explainable scores, so sales leaders can see which attributes drove a high rating, reducing bias concerns. Third, our seamless CRM integration eliminates siloed workflows; see our article on <a href="https://www.miaoon.in/blog/lead-generation/crm/why-lead-generation-needs-crm-integration">why lead generation needs CRM integration</a> for a deeper dive.</p><p>In addition, MIAOON offers a performance‑marketing overlay that aligns paid campaigns with scoring thresholds, ensuring that budget is spent on prospects most likely to convert. For example, the <a href="https://www.miaoon.in/google-ads-vs-linkedin-ads-for-b2b-lead-generation.html">Google Ads vs LinkedIn Ads</a> guide explains how to allocate spend based on scoring insights.</p><h2>Conclusion</h2><p>Lead scoring models turn raw prospect data into actionable insights, accelerate sales cycles and improve marketing ROI. By defining clear inputs, applying transparent weighting, and leveraging MIAOON’s AI‑driven services, enterprises can build a scalable, data‑rich scoring engine that aligns with revenue targets. Start with a rule‑based framework, evolve to predictive scoring as data matures, and continuously measure outcomes against your lead‑generation strategy.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/lead-generation">Lead Generation <span aria-hidden="true">↗</span></a><a href="/blog/lead-generation/crm">CRM <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to turn every prospect into a revenue opportunity? Talk to MIAOON’s experts today and accelerate your lead‑scoring journey.</p><a href="undefined">Schedule a Call</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is the difference between MQL and SQL in lead scoring?</h3>
+<p>MQL (Marketing Qualified Lead) meets a predefined engagement threshold and is ready for nurture, while SQL (Sales Qualified Lead) exceeds a higher score and is handed to sales for direct outreach.</p>
+<h3>Can lead scoring work without AI?</h3>
+<p>Yes, rule‑based scoring works without AI, but AI adds predictive power, dynamic adjustments and faster scaling as data volume grows.</p>
+<h3>How often should I review my scoring model?</h3>
+<p>Review quarterly or after major campaign launches to ensure points reflect current buyer behaviour and market shifts.</p>
+<h3>What CRM platforms does MIAOON integrate with?</h3>
+<p>MIAOON supports major CRMs including Salesforce, HubSpot, Microsoft Dynamics and custom solutions via API.</p>
+<h3>Is lead scoring suitable for small startups?</h3>
+<p>Absolutely; even a simple rule‑based model helps startups focus limited sales resources on the most promising prospects.</p>
+<h2>Summary</h2>
+<ul>
+<li>Lead scoring converts behavioural data into prioritized sales pipelines</li>
+<li>Rule‑based models are quick to launch; predictive models scale with data</li>
+<li>MIAOON’s AI agents provide real‑time enrichment and explainable scores</li>
+<li>Continuous measurement and iteration drive measurable revenue growth</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

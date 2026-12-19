@@ -2728,6 +2728,20 @@
       "contentType": "informational",
       "date": "2026-12-19T08:17:35.516Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-V2-116",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "lead-scoring-models-for-b2b-businesses",
+      "title": "Lead Scoring Models for B2B Businesses",
+      "keyword": "lead scoring models for b2b businesses",
+      "pillar": "lead-generation",
+      "cluster": "crm",
+      "publicPath": "/blog/lead-generation/crm/lead-scoring-models-for-b2b-businesses",
+      "file": "blog/lead-generation/crm/lead-scoring-models-for-b2b-businesses/index.html",
+      "contentType": "informational",
+      "date": "2026-12-19T08:18:27.125Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
