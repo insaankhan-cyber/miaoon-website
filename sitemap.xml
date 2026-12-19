@@ -343,6 +343,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/geo</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing</loc>
   </url>
   <url>
@@ -419,6 +422,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/ai-integrations</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/ai-integrations/integrating-ai-into-existing-business-software</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/applications</loc>
@@ -593,6 +602,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/gaas</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/gaas/gaas-vs-business-process-outsourcing</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/gaas/how-to-define-service-level-agreements-for-agentic-services</loc>
@@ -1064,17 +1076,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/ai-integrations/integrating-ai-into-existing-business-software</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/gaas/gaas-vs-business-process-outsourcing</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
