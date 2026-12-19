@@ -2700,6 +2700,20 @@
       "contentType": "informational",
       "date": "2026-12-19T08:17:22.680Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-V2-113",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "gaas-vs-business-process-outsourcing",
+      "title": "GaaS vs Business Process Outsourcing",
+      "keyword": "gaas vs business process outsourcing",
+      "pillar": "gaas",
+      "cluster": "gaas",
+      "publicPath": "/blog/gaas/gaas/gaas-vs-business-process-outsourcing",
+      "file": "blog/gaas/gaas/gaas-vs-business-process-outsourcing/index.html",
+      "contentType": "informational",
+      "date": "2026-12-19T08:17:29.592Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
