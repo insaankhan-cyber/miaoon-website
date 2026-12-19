@@ -2686,6 +2686,20 @@
       "contentType": "ranking",
       "date": "2026-12-18T15:30:48.704Z",
       "publishDay": "2026-12-18"
+    },
+    {
+      "id": "MIA-V2-112",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "integrating-ai-into-existing-business-software",
+      "title": "Integrating AI into Existing Business Software",
+      "keyword": "ai into existing business software",
+      "pillar": "digital-transformation",
+      "cluster": "ai-integrations",
+      "publicPath": "/blog/digital-transformation/ai-integrations/integrating-ai-into-existing-business-software",
+      "file": "blog/digital-transformation/ai-integrations/integrating-ai-into-existing-business-software/index.html",
+      "contentType": "informational",
+      "date": "2026-12-19T08:17:22.680Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
