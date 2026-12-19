@@ -2798,10 +2798,24 @@
       "contentType": "ranking",
       "date": "2026-12-19T14:49:50.599Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-INT-153",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-italy",
+      "title": "Top 5 Best Business Growth Consulting Services in Italy",
+      "keyword": "top 5 best business growth consulting services in italy",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-italy",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-italy/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-19T14:49:55.129Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-153"
+    "miaoon-international-180-v1": "MIA-INT-154"
   },
   "researchCache": {}
 }
