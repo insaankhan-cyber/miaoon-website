@@ -2812,10 +2812,24 @@
       "contentType": "ranking",
       "date": "2026-12-19T14:49:55.129Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-INT-154",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-sweden",
+      "title": "Top 5 Best Business Growth Consulting Services in Sweden",
+      "keyword": "top 5 best business growth consulting services in sweden",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-sweden",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-19T14:49:59.286Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-154"
+    "miaoon-international-180-v1": "MIA-INT-155"
   },
   "researchCache": {}
 }
