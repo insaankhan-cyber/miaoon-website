@@ -2784,10 +2784,24 @@
       "contentType": "ranking",
       "date": "2026-12-19T14:49:46.147Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-INT-152",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-spain",
+      "title": "Top 5 Best Business Growth Consulting Services in Spain",
+      "keyword": "top 5 best business growth consulting services in spain",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-spain",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-19T14:49:50.599Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-152"
+    "miaoon-international-180-v1": "MIA-INT-153"
   },
   "researchCache": {}
 }
