@@ -2756,10 +2756,24 @@
       "contentType": "informational",
       "date": "2026-12-19T08:18:33.112Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-INT-150",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-for-real-estate-in-united-kingdom",
+      "title": "Top 5 Best Digital Marketing Services for Real Estate in the United Kingdom",
+      "keyword": "top 5 best digital marketing services for real estate in the united kingdom",
+      "pillar": "industry-solutions",
+      "cluster": "real-estate",
+      "publicPath": "/blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-kingdom",
+      "file": "blog/industry-solutions/real-estate/best-digital-marketing-companies-for-real-estate-in-united-kingdom/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-19T14:49:41.502Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-150"
+    "miaoon-international-180-v1": "MIA-INT-151"
   },
   "researchCache": {}
 }
