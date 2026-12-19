@@ -2770,10 +2770,24 @@
       "contentType": "ranking",
       "date": "2026-12-19T14:49:41.502Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-INT-151",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-netherlands",
+      "title": "Top 5 Best Business Growth Consulting Services in the Netherlands",
+      "keyword": "top 5 best business growth consulting services in the netherlands",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-netherlands",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-19T14:49:46.147Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-151"
+    "miaoon-international-180-v1": "MIA-INT-152"
   },
   "researchCache": {}
 }
