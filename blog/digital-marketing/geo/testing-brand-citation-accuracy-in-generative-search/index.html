@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to test and improve brand citation accuracy in generative search with concrete steps, decision criteria, and MIAOON's AI‑powered services.">
+    <title>Testing Brand Citation Accuracy in Generative Search</title>
+  <meta property="og:description" content="Learn how to test and improve brand citation accuracy in generative search with concrete steps, decision criteria, and MIAOON's AI‑powered services.">
+  <meta property="og:title" content="Testing Brand Citation Accuracy in Generative Search">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Testing Brand Citation Accuracy in Generative Search","description":"Learn how to test and improve brand citation accuracy in generative search with concrete steps, decision criteria, and MIAOON's AI‑powered services.","datePublished":"2026-12-19","dateModified":"2026-12-19","mainEntityOfPage":"https://miaoon.in/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does brand citation accuracy matter in generative search?","acceptedAnswer":{"@type":"Answer","text":"Accurate citations protect brand reputation, reduce legal risk, and improve user trust, which directly impacts conversion rates."}},{"@type":"Question","name":"Can I test citations without building my own AI model?","acceptedAnswer":{"@type":"Answer","text":"Yes, MIAOON’s GaaS provides ready‑to‑use agents that capture and verify citations without requiring in‑house model development."}},{"@type":"Question","name":"How often should citation standards be reviewed?","acceptedAnswer":{"@type":"Answer","text":"Review them quarterly or whenever major brand updates occur to ensure source freshness and regulatory compliance."}},{"@type":"Question","name":"What is the typical time to see measurable improvements?","acceptedAnswer":{"@type":"Answer","text":"Most clients observe a noticeable lift in citation accuracy within 4‑6 weeks of deploying the automated testing loop."}},{"@type":"Question","name":"Does MIAOON support multilingual citation checks?","acceptedAnswer":{"@type":"Answer","text":"MIAOON’s platform includes language‑aware parsers and geo‑service modules that handle multilingual sources out of the box."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"digital marketing","item":"https://miaoon.in/blog/digital-marketing"},{"@type":"ListItem","position":3,"name":"geo","item":"https://miaoon.in/blog/digital-marketing/geo"},{"@type":"ListItem","position":4,"name":"Testing Brand Citation Accuracy in Generative Search","item":"https://miaoon.in/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Testing Brand Citation Accuracy in Generative Search</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Brand Citation Accuracy in Generative Search Is Measurable and Controllable</h2>
+<p class="miaoon-opening">Generative search engines such as AI chat assistants now surface brand information alongside traditional results. Accuracy of those citations directly influences consumer trust, legal risk, and campaign ROI. Therefore, enterprises must adopt a repeatable testing framework that validates each brand mention against verified sources before it reaches the end user.</p>
+<h2>Define Clear Citation Standards and Benchmarks</h2>
+<p>First, establish what constitutes a correct citation for your brand. Typical criteria include:</p>
+<ul>
+  <li><strong>Source authority</strong>: official website, press releases, regulatory filings.</li>
+  <li><strong>Timeliness</strong>: information must be no older than 12 months unless historical context is required.</li>
+  <li><strong>Contextual relevance</strong>: the citation should answer the user query without distortion.</li>
+</ul>
+<p>These standards become the baseline for every test case. MIAOON’s <a href="https://www.miaoon.in/ai-agents-for-digital-marketing-a-practical-use-case-guide.html">AI agents for digital marketing</a> can automate the extraction of source metadata, ensuring consistency across geographies.</p>
+<h2>Implement an End‑to‑End Testing Workflow</h2>
+<p>Below is a concrete workflow that can be deployed across global teams:</p>
+<ol>
+  <li><strong>Query selection</strong>: Choose high‑volume brand‑related queries from each target market (e.g., "MIAOON AI branding services" in India, Germany, Brazil).</li>
+  <li><strong>Generative response capture</strong>: Use a sandbox version of the generative model to retrieve answers.</li>
+  <li><strong>Citation extraction</strong>: Parse the response for URLs, document titles, or embedded data.
+    <ul>
+      <li>Leverage MIAOON’s Agentic as a Service (GaaS) to run a custom parser that flags missing or ambiguous citations.</li>
+    </ul>
+  </li>
+  <li><strong>Source verification</strong>: Cross‑check each citation against the standards defined earlier.</li>
+  <li><strong>Scoring and reporting</strong>: Assign a binary pass/fail flag and a confidence score based on source authority and freshness.</li>
+  <li><strong>Feedback loop</strong>: Feed failures back into model fine‑tuning or prompt engineering.</li>
+</ol>
+<p>By automating steps 2‑4, enterprises reduce manual effort while maintaining rigorous quality control.</p>
+<h2>Comparison of In‑House vs. MIAOON‑Powered Testing Solutions</h2>
+<table>
+  <thead>
+    <tr><th>Aspect</th><th>In‑House Build</th><th>MIAOON GaaS</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Initial development time</td><td>6‑12 months</td><td>2‑4 weeks</td></tr>
+    <tr><td>Scalability across geo services</td><td>Limited by internal resources</td><td>Globally distributed AI agents</td></tr>
+    <tr><td>Maintenance overhead</td><td>High (model updates, parser bugs)</td><td>Included in service SLA</td></tr>
+    <tr><td>Integration with digital‑marketing strategy</td><td>Manual effort</td><td>Seamless via MIAOON’s digital‑marketing platform</td></tr>
+  </tbody>
+</table>
+<p>Enterprises that need rapid rollout and cross‑border consistency typically choose MIAOON’s GaaS. The platform also aligns with broader <a href="https://www.miaoon.in/ai-search-changing-digital-marketing-strategies-2027.html">AI‑driven marketing strategies for 2027</a>.</p>
+<h2>Objections and How MIAOON Addresses Them</h2>
+<p>Some decision makers worry about data privacy, cost, or loss of control. MIAOON mitigates these concerns through:</p>
+<ul>
+  <li><strong>Private deployment options</strong>: Models can run within your VPC, ensuring no external data leakage.</li>
+  <li><strong>Transparent pricing</strong>: Consumption‑based billing lets you scale without surprise fees.</li>
+  <li><strong>Customizable prompts and policies</strong>: You retain full control over citation rules, which the platform enforces automatically.</li>
+</ul>
+<p>In addition, MIAOON’s geo‑services expertise helps adapt citation standards to local regulations, a critical factor for multinational brands.</p>
+<h2>Measurable Outcomes and KPI Tracking</h2>
+<p>After implementation, track these key performance indicators:</p>
+<ul>
+  <li><strong>Citation accuracy rate</strong>: Percentage of generative responses that meet all standards.</li>
+  <li><strong>User trust score</strong>: Survey‑based metric collected after interactions.</li>
+  <li><strong>Legal exposure incidents</strong>: Count of brand‑misrepresentation complaints.</li>
+  <li><strong>Time to remediation</strong>: Average hours to correct a failed citation.</li>
+</ul>
+<p>For a typical enterprise, accuracy improvements of 15‑25 % translate into higher conversion rates and reduced brand risk. Detailed case studies are available in MIAOON’s <a href="https://www.miaoon.in/blog-digital-marketing-diagnostic-labs.html">Digital Marketing Diagnostic Labs</a>.</p>
+<h2>Conclusion</h2>
+<p>Testing brand citation accuracy in generative search is no longer optional for global brands. By defining clear standards, automating a repeatable workflow, and leveraging MIAOON’s Agentic as a Service, enterprises can ensure trustworthy AI outputs while supporting their broader digital‑marketing strategy.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/digital-marketing">Digital Marketing <span aria-hidden="true">↗</span></a><a href="/blog/digital-marketing/geo">GEO <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to secure your brand’s voice in AI‑driven search? Let MIAOON design a custom citation‑accuracy program for you.</p><a href="undefined">Talk to MIAOON</a></div>
+<h2>Frequently asked questions</h2>
+<h3>Why does brand citation accuracy matter in generative search?</h3>
+<p>Accurate citations protect brand reputation, reduce legal risk, and improve user trust, which directly impacts conversion rates.</p>
+<h3>Can I test citations without building my own AI model?</h3>
+<p>Yes, MIAOON’s GaaS provides ready‑to‑use agents that capture and verify citations without requiring in‑house model development.</p>
+<h3>How often should citation standards be reviewed?</h3>
+<p>Review them quarterly or whenever major brand updates occur to ensure source freshness and regulatory compliance.</p>
+<h3>What is the typical time to see measurable improvements?</h3>
+<p>Most clients observe a noticeable lift in citation accuracy within 4‑6 weeks of deploying the automated testing loop.</p>
+<h3>Does MIAOON support multilingual citation checks?</h3>
+<p>MIAOON’s platform includes language‑aware parsers and geo‑service modules that handle multilingual sources out of the box.</p>
+<h2>Summary</h2>
+<ul>
+<li>Define concrete citation standards for authority, timeliness, and relevance</li>
+<li>Automate extraction and verification with MIAOON’s GaaS</li>
+<li>Use a comparison table to decide between in‑house and managed solutions</li>
+<li>Track KPI such as accuracy rate and user trust to demonstrate ROI</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

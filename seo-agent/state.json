@@ -2714,6 +2714,20 @@
       "contentType": "informational",
       "date": "2026-12-19T08:17:29.592Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-V2-114",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "testing-brand-citation-accuracy-in-generative-search",
+      "title": "Testing Brand Citation Accuracy in Generative Search",
+      "keyword": "brand citation accuracy in generative search",
+      "pillar": "digital-marketing",
+      "cluster": "geo",
+      "publicPath": "/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search",
+      "file": "blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search/index.html",
+      "contentType": "informational",
+      "date": "2026-12-19T08:17:35.516Z",
+      "publishDay": "2026-12-19"
     }
   ],
   "researchCursor": {
