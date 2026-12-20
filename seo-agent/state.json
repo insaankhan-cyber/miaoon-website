@@ -2868,6 +2868,20 @@
       "contentType": "informational",
       "date": "2026-12-20T08:33:18.637Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-V2-123",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "how-ai-voice-agents-qualify-sales-leads",
+      "title": "How AI Voice Agents Qualify Sales Leads",
+      "keyword": "how ai voice agents qualify sales leads",
+      "pillar": "lead-generation",
+      "cluster": "ai-calling",
+      "publicPath": "/blog/lead-generation/ai-calling/how-ai-voice-agents-qualify-sales-leads",
+      "file": "blog/lead-generation/ai-calling/how-ai-voice-agents-qualify-sales-leads/index.html",
+      "contentType": "informational",
+      "date": "2026-12-20T08:34:09.894Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
