@@ -2826,6 +2826,20 @@
       "contentType": "ranking",
       "date": "2026-12-19T14:49:59.286Z",
       "publishDay": "2026-12-19"
+    },
+    {
+      "id": "MIA-V2-118",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "connecting-crm-erp-and-marketing-platforms-with-ai",
+      "title": "Connecting CRM ERP and Marketing Platforms with AI",
+      "keyword": "crm erp and marketing platforms with ai",
+      "pillar": "digital-transformation",
+      "cluster": "ai-integrations",
+      "publicPath": "/blog/digital-transformation/ai-integrations/connecting-crm-erp-and-marketing-platforms-with-ai",
+      "file": "blog/digital-transformation/ai-integrations/connecting-crm-erp-and-marketing-platforms-with-ai/index.html",
+      "contentType": "informational",
+      "date": "2026-12-20T08:33:06.037Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
