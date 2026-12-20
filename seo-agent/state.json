@@ -2910,10 +2910,24 @@
       "contentType": "ranking",
       "date": "2026-12-20T14:59:07.631Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-INT-156",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-saudi-arabia",
+      "title": "Top 5 Best Business Growth Consulting Services in Saudi Arabia",
+      "keyword": "top 5 best business growth consulting services in saudi arabia",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-saudi-arabia",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-20T14:59:12.059Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-156"
+    "miaoon-international-180-v1": "MIA-INT-157"
   },
   "researchCache": {}
 }
