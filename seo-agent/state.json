@@ -2854,6 +2854,20 @@
       "contentType": "informational",
       "date": "2026-12-20T08:33:12.616Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-V2-122",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-generative-search-prompt-benchmark",
+      "title": "Building a Generative Search Prompt Benchmark",
+      "keyword": "a generative search prompt benchmark",
+      "pillar": "digital-marketing",
+      "cluster": "geo",
+      "publicPath": "/blog/digital-marketing/geo/building-a-generative-search-prompt-benchmark",
+      "file": "blog/digital-marketing/geo/building-a-generative-search-prompt-benchmark/index.html",
+      "contentType": "informational",
+      "date": "2026-12-20T08:33:18.637Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
