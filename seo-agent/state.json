@@ -2952,10 +2952,24 @@
       "contentType": "ranking",
       "date": "2026-12-20T14:59:21.018Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-INT-159",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-bahrain",
+      "title": "Top 5 Best Business Growth Consulting Services in Bahrain",
+      "keyword": "top 5 best business growth consulting services in bahrain",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-bahrain",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-20T14:59:29.054Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-159"
+    "miaoon-international-180-v1": "MIA-INT-160"
   },
   "researchCache": {}
 }
