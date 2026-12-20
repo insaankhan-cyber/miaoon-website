@@ -2938,10 +2938,24 @@
       "contentType": "ranking",
       "date": "2026-12-20T14:59:16.496Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-INT-158",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-kuwait",
+      "title": "Top 5 Best Business Growth Consulting Services in Kuwait",
+      "keyword": "top 5 best business growth consulting services in kuwait",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-kuwait",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-20T14:59:21.018Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-158"
+    "miaoon-international-180-v1": "MIA-INT-159"
   },
   "researchCache": {}
 }
