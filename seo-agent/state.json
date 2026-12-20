@@ -2896,10 +2896,24 @@
       "contentType": "informational",
       "date": "2026-12-20T08:34:30.573Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-INT-155",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-united-arab-emirates",
+      "title": "Top 5 Best Business Growth Consulting Services in the United Arab Emirates",
+      "keyword": "top 5 best business growth consulting services in the united arab emirates",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-arab-emirates",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-20T14:59:07.631Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-155"
+    "miaoon-international-180-v1": "MIA-INT-156"
   },
   "researchCache": {}
 }
