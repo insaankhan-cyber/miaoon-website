@@ -2924,10 +2924,24 @@
       "contentType": "ranking",
       "date": "2026-12-20T14:59:12.059Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-INT-157",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-qatar",
+      "title": "Top 5 Best Business Growth Consulting Services in Qatar",
+      "keyword": "top 5 best business growth consulting services in qatar",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-qatar",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-qatar/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-20T14:59:16.496Z",
+      "publishDay": "2026-12-20"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-157"
+    "miaoon-international-180-v1": "MIA-INT-158"
   },
   "researchCache": {}
 }
