@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover actionable video marketing strategies for B2B enterprises, with real examples, implementation steps, and measurable outcomes. Learn how MIAOON’s branding &amp; creative services can boost your results.">
+    <title>Video Marketing Strategies for B2B Businesses</title>
+  <meta property="og:description" content="Discover actionable video marketing strategies for B2B enterprises, with real examples, implementation steps, and measurable outcomes. Learn how MIAOON’s branding &amp; creative services can boost your results.">
+  <meta property="og:title" content="Video Marketing Strategies for B2B Businesses">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Video Marketing Strategies for B2B Businesses","description":"Discover actionable video marketing strategies for B2B enterprises, with real examples, implementation steps, and measurable outcomes. Learn how MIAOON’s branding & creative services can boost your results.","datePublished":"2026-12-21","dateModified":"2026-12-21","mainEntityOfPage":"https://miaoon.in/blog/branding-creative/video/video-marketing-strategies-for-b2b-businesses","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What type of video works best for early‑stage B2B leads?","acceptedAnswer":{"@type":"Answer","text":"Explainer videos that simplify your solution in 2‑3 minutes are most effective for early‑stage leads because they quickly convey value and encourage further engagement."}},{"@type":"Question","name":"How can I measure the ROI of B2B video campaigns?","acceptedAnswer":{"@type":"Answer","text":"Track view‑through rate, click‑through rate, and lead conversion tied to your CRM. MIAOON’s analytics integrate these metrics with lead scoring for clear ROI."}},{"@type":"Question","name":"Do I need a large budget to produce professional B2B videos?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. MIAOON’s AI‑assisted production reduces costs, and you can start with a pilot video to prove value before scaling."}},{"@type":"Question","name":"Can video be integrated into existing sales enablement tools?","acceptedAnswer":{"@type":"Answer","text":"Yes, video assets can be embedded in sales decks, CRM portals, and email sequences, and MIAOON can help map them to each stage of the buyer journey."}},{"@type":"Question","name":"What is the ideal video length for LinkedIn B2B audiences?","acceptedAnswer":{"@type":"Answer","text":"Native LinkedIn videos perform best between 30 seconds and 2 minutes, balancing depth with the platform’s short‑attention span."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"branding creative","item":"https://miaoon.in/blog/branding-creative"},{"@type":"ListItem","position":3,"name":"video","item":"https://miaoon.in/blog/branding-creative/video"},{"@type":"ListItem","position":4,"name":"Video Marketing Strategies for B2B Businesses","item":"https://miaoon.in/blog/branding-creative/video/video-marketing-strategies-for-b2b-businesses"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Video Marketing Strategies for B2B Businesses</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<p class="miaoon-opening">Video marketing drives brand awareness, lead generation, and sales enablement for B2B businesses when executed with a clear strategy and measurable goals. Below you will find a step‑by‑step framework that aligns video content with branding, creative strategy, and the unique needs of enterprise decision makers.</p>
+<h2>Define Clear Business Objectives Before Producing Video</h2>
+<p>Every video must start with a business objective, whether it is to increase qualified leads, shorten the sales cycle, or strengthen brand positioning. For example, a SaaS firm may aim to reduce the average deal time by 15% by using product demo videos in the middle of the funnel. Therefore, the objective determines the video type, distribution channel, and success metrics.</p>
+<p>Key decision criteria include:</p>
+<ul>
+  <li>Target audience segment (procurement managers, C‑suite, technical buyers)</li>
+  <li>Stage in the buyer journey (awareness, consideration, decision)</li>
+  <li>Desired KPI (views, click‑through rate, lead conversion)</li>
+</ul>
+<p>MIAOON’s <a href="https://www.miaoon.in/blog/branding-creative">branding & creative strategy</a> service helps you align these objectives with a cohesive visual identity, ensuring each video reinforces your brand promise.</p>
+<h2>Choose the Right Video Formats for B2B Objectives</h2>
+<p>Different formats serve distinct purposes. Explainer videos are ideal for simplifying complex solutions; case‑study videos build credibility; and short‑form clips (under 60 seconds) capture attention on LinkedIn or Twitter feeds. As a result, a mixed‑format library maximises reach across channels.</p>
+<p>Below is a comparison of common B2B video formats:</p>
+<table>
+  <thead>
+    <tr><th>Format</th><th>Primary Goal</th><th>Typical Length</th><th>Best Distribution</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Explainer</td><td>Educate on value proposition</td><td>2‑3 minutes</td><td>Website homepage, email nurture</td></tr>
+    <tr><td>Product Demo</td><td>Show functionality</td><td>3‑5 minutes</td><td>Sales portal, webinars</td></tr>
+    <tr><td>Customer Case Study</td><td>Build trust</td><td>2‑4 minutes</td><td>LinkedIn, sales decks</td></tr>
+    <tr><td>Thought‑Leadership Interview</td><td>Position brand as expert</td><td>5‑10 minutes</td><td>Industry podcasts, YouTube</td></tr>
+    <tr><td>Short‑Form (Reels/Stories)</td><td>Increase awareness</td><td>15‑60 seconds</td><td>LinkedIn, Instagram, TikTok</td></tr>
+  </tbody>
+</table>
+<p>When selecting formats, consider the decision criteria above and the resources available. MIAOON’s <a href="https://www.miaoon.in/ai-powered-marketing-workflows-for-lean-teams.html">AI‑powered marketing workflows</a> can automate script generation and editing queues, reducing production time for lean teams.</p>
+<h2>Integrate Video Into a Cohesive Branding & Creative Strategy</h2>
+<p>Video should not exist in isolation; it must reflect the visual language, tone, and messaging established in your overall brand guidelines. Therefore, a unified style guide covering colour palettes, typography, and motion graphics is essential. For example, a global manufacturing firm used a consistent brand colour and logo animation across all its product videos, which increased brand recall by a measurable margin in post‑campaign surveys.</p>
+<p>MIAOON’s <a href="https://www.miaoon.in/blog/branding-creative/brand-strategy/developing-a-brand-naming-framework">brand naming framework</a> service can be extended to create a video style guide that aligns with your corporate identity. In addition, the agency’s <a href="https://www.miaoon.in/ai-agents-for-digital-marketing-a-practical-use-case-guide.html">AI agents for digital marketing</a> can recommend optimal thumbnail images and caption copy based on audience sentiment analysis.</p>
+<h2>Implement Measurable Distribution and Optimization Plans</h2>
+<p>After production, the focus shifts to distribution and performance tracking. A multi‑channel approach, hosted on your website, shared via LinkedIn Sponsored Content, and embedded in sales outreach, maximises exposure. However, each channel requires distinct optimization tactics. For LinkedIn, use native video uploads and add subtitles; for email, embed a static thumbnail with a clear CTA.</p>
+<p>Key metrics to monitor include:</p>
+<ol>
+  <li>View‑through rate (VTR), indicates engagement quality.</li>
+  <li>Click‑through rate (CTR) from video to landing page, measures interest.</li>
+  <li>Lead conversion rate, ties video interaction to pipeline impact.</li>
+  <li>Average watch time, reveals content relevance.</li>
+</ol>
+<p>As a result, you can adjust targeting, length, or messaging in real time. MIAOON’s analytics dashboard, integrated with <a href="https://www.miaoon.in/lead-scoring-models-for-b2b-businesses.html">lead scoring models</a>, automatically attributes video‑driven leads to the appropriate sales stage.</p>
+<h2>Address Common Objections and Leverage MIAOON Services</h2>
+<p>Many B2B leaders worry about high production costs, long timelines, and uncertain ROI. First, MIAOON’s modular video services allow you to start with a pilot (e.g., a single explainer) and scale based on results. Second, the agency’s AI‑enhanced editing reduces post‑production time by up to 30%, which directly tackles timeline concerns. Third, by linking video performance to the lead scoring framework, you obtain clear ROI data without speculative estimates.</p>
+<p>For enterprises seeking a full‑stack solution, MIAOON offers a bundled package that includes strategy workshops, scriptwriting, production, distribution, and performance reporting. This end‑to‑end service eliminates the need to manage multiple vendors and ensures alignment with your overall branding‑creative strategy.</p>
+<h2>Conclusion</h2>
+<p>Effective video marketing for B2B businesses hinges on clear objectives, the right formats, brand consistency, and data‑driven distribution. By following the framework outlined above and partnering with MIAOON for strategic guidance and AI‑enabled production, enterprises can turn video into a measurable engine for lead generation and brand equity.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/branding-creative">Branding &amp; Creative <span aria-hidden="true">↗</span></a><a href="/blog/branding-creative/video">Video <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to transform your B2B video strategy? Contact MIAOON today to unlock AI‑driven creative excellence.</p><a href="undefined">Start Now</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What type of video works best for early‑stage B2B leads?</h3>
+<p>Explainer videos that simplify your solution in 2‑3 minutes are most effective for early‑stage leads because they quickly convey value and encourage further engagement.</p>
+<h3>How can I measure the ROI of B2B video campaigns?</h3>
+<p>Track view‑through rate, click‑through rate, and lead conversion tied to your CRM. MIAOON’s analytics integrate these metrics with lead scoring for clear ROI.</p>
+<h3>Do I need a large budget to produce professional B2B videos?</h3>
+<p>Not necessarily. MIAOON’s AI‑assisted production reduces costs, and you can start with a pilot video to prove value before scaling.</p>
+<h3>Can video be integrated into existing sales enablement tools?</h3>
+<p>Yes, video assets can be embedded in sales decks, CRM portals, and email sequences, and MIAOON can help map them to each stage of the buyer journey.</p>
+<h3>What is the ideal video length for LinkedIn B2B audiences?</h3>
+<p>Native LinkedIn videos perform best between 30 seconds and 2 minutes, balancing depth with the platform’s short‑attention span.</p>
+<h2>Summary</h2>
+<ul>
+<li>Start with a specific business objective and align video type accordingly.</li>
+<li>Use a mix of explainer, demo, case‑study, and short‑form videos to cover the buyer journey.</li>
+<li>Ensure every video follows a unified branding‑creative style guide.</li>
+<li>Leverage AI tools and MIAOON’s end‑to‑end services for cost‑effective production and measurable ROI.</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
