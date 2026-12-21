@@ -1135,4 +1135,8 @@
     <loc>https://miaoon.in/blog/digital-transformation/ai-integrations/building-api-driven-business-automation</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/gaas/gaas/building-a-gaas-pilot-scorecard</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

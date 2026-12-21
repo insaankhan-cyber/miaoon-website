@@ -2980,6 +2980,20 @@
       "contentType": "informational",
       "date": "2026-12-21T09:22:38.967Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-V2-127",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-a-gaas-pilot-scorecard",
+      "title": "Building a GaaS Pilot Scorecard",
+      "keyword": "a gaas pilot scorecard",
+      "pillar": "gaas",
+      "cluster": "gaas",
+      "publicPath": "/blog/gaas/gaas/building-a-gaas-pilot-scorecard",
+      "file": "blog/gaas/gaas/building-a-gaas-pilot-scorecard/index.html",
+      "contentType": "informational",
+      "date": "2026-12-21T09:22:44.950Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
