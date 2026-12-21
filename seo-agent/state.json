@@ -3092,10 +3092,24 @@
       "contentType": "ranking",
       "date": "2026-12-21T18:27:38.961Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-INT-164",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-germany",
+      "title": "Top 5 Best Business Growth Consulting Services in Germany",
+      "keyword": "top 5 best business growth consulting services in germany",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-germany",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-21T18:27:44.173Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-164"
+    "miaoon-international-180-v1": "MIA-INT-165"
   },
   "researchCache": {}
 }
