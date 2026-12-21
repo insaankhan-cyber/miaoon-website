@@ -3036,10 +3036,24 @@
       "contentType": "informational",
       "date": "2026-12-21T09:24:04.625Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-INT-160",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-egypt",
+      "title": "Top 5 Best Business Growth Consulting Services in Egypt",
+      "keyword": "top 5 best business growth consulting services in egypt",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-egypt",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-egypt/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-21T18:27:00.922Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-160"
+    "miaoon-international-180-v1": "MIA-INT-161"
   },
   "researchCache": {}
 }
