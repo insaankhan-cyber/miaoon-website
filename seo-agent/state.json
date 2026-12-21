@@ -3050,10 +3050,24 @@
       "contentType": "ranking",
       "date": "2026-12-21T18:27:00.922Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-INT-161",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-united-states",
+      "title": "Top 5 Best Business Growth Consulting Services in the United States",
+      "keyword": "top 5 best business growth consulting services in the united states",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-states",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-21T18:27:25.600Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-161"
+    "miaoon-international-180-v1": "MIA-INT-162"
   },
   "researchCache": {}
 }
