@@ -2966,6 +2966,20 @@
       "contentType": "ranking",
       "date": "2026-12-20T14:59:29.054Z",
       "publishDay": "2026-12-20"
+    },
+    {
+      "id": "MIA-V2-126",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-api-driven-business-automation",
+      "title": "Building API-Driven Business Automation",
+      "keyword": "api-driven business automation",
+      "pillar": "digital-transformation",
+      "cluster": "ai-integrations",
+      "publicPath": "/blog/digital-transformation/ai-integrations/building-api-driven-business-automation",
+      "file": "blog/digital-transformation/ai-integrations/building-api-driven-business-automation/index.html",
+      "contentType": "informational",
+      "date": "2026-12-21T09:22:38.967Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
