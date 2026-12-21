@@ -379,6 +379,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/geo/building-a-generative-search-prompt-benchmark</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/geo/how-to-maintain-consistent-company-facts-across-the-web</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/geo/testing-brand-citation-accuracy-in-generative-search</loc>
   </url>
   <url>
@@ -461,6 +464,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/ai-integrations</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-transformation/ai-integrations/building-api-driven-business-automation</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-transformation/ai-integrations/connecting-crm-erp-and-marketing-platforms-with-ai</loc>
@@ -643,6 +649,9 @@
     <loc>https://www.miaoon.in/blog/gaas/gaas</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/gaas/gaas/building-a-gaas-pilot-scorecard</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/gaas/gaas/contracting-for-outcome-based-ai-services</loc>
   </url>
   <url>
@@ -755,6 +764,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/ai-calling</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/ai-calling/ai-calling-vs-traditional-telecalling</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/ai-calling/how-ai-voice-agents-qualify-sales-leads</loc>
@@ -1130,21 +1142,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-transformation/ai-integrations/building-api-driven-business-automation</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/gaas/building-a-gaas-pilot-scorecard</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/geo/how-to-maintain-consistent-company-facts-across-the-web</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/ai-calling/ai-calling-vs-traditional-telecalling</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
