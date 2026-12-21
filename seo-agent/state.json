@@ -3078,10 +3078,24 @@
       "contentType": "ranking",
       "date": "2026-12-21T18:27:33.399Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-INT-163",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-united-kingdom",
+      "title": "Top 5 Best Business Growth Consulting Services in the United Kingdom",
+      "keyword": "top 5 best business growth consulting services in the united kingdom",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-kingdom",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-united-kingdom/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-21T18:27:38.961Z",
+      "publishDay": "2026-12-21"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-163"
+    "miaoon-international-180-v1": "MIA-INT-164"
   },
   "researchCache": {}
 }
