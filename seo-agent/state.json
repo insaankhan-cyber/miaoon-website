@@ -3148,6 +3148,20 @@
       "contentType": "informational",
       "date": "2026-12-22T09:21:02.772Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-V2-137",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "planning-a-product-demonstration-video-library",
+      "title": "Planning a Product Demonstration Video Library",
+      "keyword": "a product demonstration video library",
+      "pillar": "branding-creative",
+      "cluster": "video",
+      "publicPath": "/blog/branding-creative/video/planning-a-product-demonstration-video-library",
+      "file": "blog/branding-creative/video/planning-a-product-demonstration-video-library/index.html",
+      "contentType": "informational",
+      "date": "2026-12-22T09:21:25.775Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
