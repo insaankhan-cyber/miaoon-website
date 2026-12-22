@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to calculate digital transformation ROI with concrete examples, decision criteria, and MIAOoon’s Agentic-as-a-Service solutions.">
+    <title>Measuring Digital Transformation ROI</title>
+  <meta property="og:description" content="Learn how to calculate digital transformation ROI with concrete examples, decision criteria, and MIAOoon’s Agentic-as-a-Service solutions.">
+  <meta property="og:title" content="Measuring Digital Transformation ROI">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Measuring Digital Transformation ROI","description":"Learn how to calculate digital transformation ROI with concrete examples, decision criteria, and MIAOoon’s Agentic-as-a-Service solutions.","datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":"https://miaoon.in/blog/digital-transformation/digital-strategy/measuring-digital-transformation-roi","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the basic formula for digital transformation ROI?","acceptedAnswer":{"@type":"Answer","text":"ROI equals (Revenue increase + Cost savings, Total investment) divided by Total investment, expressed as a percentage."}},{"@type":"Question","name":"How long does it take to see ROI from AI‑driven initiatives?","acceptedAnswer":{"@type":"Answer","text":"Typical projects show measurable ROI within 6‑12 months, depending on scope and data readiness."}},{"@type":"Question","name":"Can ROI be measured for non‑revenue projects?","acceptedAnswer":{"@type":"Answer","text":"Yes, cost‑avoidance, process speed, and customer satisfaction improvements can be monetised and included in the calculation."}},{"@type":"Question","name":"What role does MIAOON’s GaaS play in ROI calculation?","acceptedAnswer":{"@type":"Answer","text":"GaaS provides pre‑built AI agents that reduce implementation time and cost, making the ROI denominator smaller."}},{"@type":"Question","name":"Do I need a dedicated analytics team to track ROI?","acceptedAnswer":{"@type":"Answer","text":"A basic ROI calculator can be built in Excel, but a dedicated analytics function improves accuracy and insight over time."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"digital transformation","item":"https://miaoon.in/blog/digital-transformation"},{"@type":"ListItem","position":3,"name":"digital strategy","item":"https://miaoon.in/blog/digital-transformation/digital-strategy"},{"@type":"ListItem","position":4,"name":"Measuring Digital Transformation ROI","item":"https://miaoon.in/blog/digital-transformation/digital-strategy/measuring-digital-transformation-roi"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Measuring Digital Transformation ROI</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Digital Transformation ROI Must Be Quantified Early</h2><p class="miaoon-opening">To determine whether a digital transformation investment delivers value, enterprises need a clear, data‑driven measurement framework. The first 50 words of this guide answer the core question: <strong>digital transformation ROI is the net financial benefit derived from digital initiatives divided by the total cost of those initiatives, expressed as a percentage.</strong> By applying this formula consistently, leaders can compare projects, justify budgets, and optimise future spend.</p><h2>Define the Metrics That Matter</h2><p>Effective ROI measurement starts with the right metrics. <em>Revenue uplift, cost reduction, speed to market, and customer lifetime value</em> are the most common. For example, a retailer that implements an AI‑driven inventory system may track:</p><ul><li>Inventory holding cost reduction (cost metric)</li><li>Sales growth from improved stock availability (revenue metric)</li><li>Order fulfilment time decrease (speed metric)</li></ul><p>These metrics align with the broader <a href="https://www.miaoon.in/blog/digital-transformation">digital transformation</a> goals and can be captured through existing analytics platforms.</p><h2>Build a Structured ROI Calculator</h2><p>Once metrics are chosen, translate them into a calculator that captures:</p><ol><li><strong>Baseline performance</strong>, current cost, revenue, and process times.</li><li><strong>Projected impact</strong>, expected changes after implementation.</li><li><strong>Investment cost</strong>, software licences, integration, training, and ongoing support.</li></ol><p>Below is a comparison table that illustrates how two typical initiatives differ in cost structure and expected returns.</p><table><thead><tr><th>Initiative</th><th>Up‑front Cost</th><th>Annual Operating Cost</th><th>Projected Revenue Increase</th><th>Projected Cost Savings</th></tr></thead><tbody><tr><td>AI‑enabled customer support</td><td>$250,000</td><td>$80,000</td><td>12% YoY</td><td>18% YoY</td></tr><tr><td>Omni‑channel marketing platform</td><td>$180,000</td><td>$60,000</td><td>9% YoY</td><td>10% YoY</td></tr></tbody></table><p>Plugging these numbers into the ROI formula (<em>(Revenue + Savings, Cost) ÷ Cost × 100</em>) yields a clear percentage that can be compared across projects.</p><h2>Implementation Considerations and Decision Criteria</h2><p>When selecting a digital transformation strategy, decision makers should weigh four criteria:</p><ul><li><strong>Strategic alignment</strong>, Does the initiative support the core business vision?</li><li><strong>Scalability</strong>, Can the solution grow with the organisation?</li><li><strong>Data readiness</strong>, Are the required data sources clean and integrated?</li><li><strong>Change management capability</strong>, Is the workforce prepared for new processes?</li></ul><p>For enterprises that lack internal AI expertise, MIAOON’s <strong>Agentic as a Service (GaaS)</strong> provides pre‑trained AI agents that accelerate deployment while reducing risk. The service also includes a diagnostic lab to benchmark current performance, similar to the <a href="https://www.miaoon.in/blog-digital-marketing-diagnostic-labs.html">digital marketing diagnostic labs</a> we offer.</p><h2>End‑to‑End Example: From Strategy to Measurable ROI</h2><p>Consider a multinational consumer‑goods company that wants to improve its e‑commerce conversion rate. The end‑to‑end workflow looks like this:</p><h3>Illustrative Inputs</h3><ul><li>Current monthly e‑commerce revenue: $5 M</li><li>Average conversion rate: 2.5%</li><li>Target conversion rate after AI personalization: 3.2%</li><li>Project cost (software + integration + training): $400 k</li></ul><h3>Decision Criteria</h3><ol><li>Alignment with digital‑first growth strategy (checked)</li><li>Scalable AI personalization engine (checked)</li><li>Existing data lake with customer behaviour data (checked)</li><li>Change‑management plan approved by senior leadership (checked)</li></ol><h3>Practical Steps</h3><ol><li>Run a baseline audit using MIAOON’s <a href="https://www.miaoon.in/blog/digital-transformation">digital transformation</a> framework.</li><li>Deploy an AI‑driven recommendation engine via GaaS.</li><li>Integrate the engine with the checkout flow and A/B test for 8 weeks.</li><li>Collect post‑implementation data: new conversion rate, incremental revenue, and support cost.</li><li>Calculate ROI: ((($5 M × 0.032), ($5 M × 0.025)), $0.4 M) ÷ $0.4 M × 100 ≈ 28%.</li></ol><p>The result demonstrates a tangible 28% ROI within the first year, validating the investment and providing a benchmark for future initiatives.</p><h2>Address Common Objections with MIAOON Services</h2><p>Many leaders worry about hidden costs, technology lock‑in, or insufficient expertise. MIAOON mitigates these concerns through:</p><ul><li><strong>Transparent pricing</strong>, GaaS contracts detail all recurring fees.</li><li><strong>Modular architecture</strong>, Solutions can be swapped without disrupting core systems.</li><li><strong>Expertise on demand</strong>, Our AI agents are continuously updated, and our consulting team guides change management.</li></ul><p>These safeguards align with the <a href="https://www.miaoon.in/blog/posts/digital-brand-strategy-2026-miaoon.html">digital brand strategy 2026</a> roadmap and ensure sustainable ROI.</p><h2>Conclusion</h2><p>Measuring digital transformation ROI is not a one‑off exercise; it is an ongoing discipline that requires clear metrics, a robust calculator, and disciplined execution. By following the framework above, enterprises can justify spend, prioritise high‑impact projects, and leverage MIAOON’s Agentic‑as‑a‑Service to accelerate results.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/digital-transformation">Digital Transformation <span aria-hidden="true">↗</span></a><a href="/blog/digital-transformation/digital-strategy">Digital Strategy <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to turn digital ambition into measurable profit? Talk to MIAOON today.</p><a href="undefined">Start Conversation</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is the basic formula for digital transformation ROI?</h3>
+<p>ROI equals (Revenue increase + Cost savings, Total investment) divided by Total investment, expressed as a percentage.</p>
+<h3>How long does it take to see ROI from AI‑driven initiatives?</h3>
+<p>Typical projects show measurable ROI within 6‑12 months, depending on scope and data readiness.</p>
+<h3>Can ROI be measured for non‑revenue projects?</h3>
+<p>Yes, cost‑avoidance, process speed, and customer satisfaction improvements can be monetised and included in the calculation.</p>
+<h3>What role does MIAOON’s GaaS play in ROI calculation?</h3>
+<p>GaaS provides pre‑built AI agents that reduce implementation time and cost, making the ROI denominator smaller.</p>
+<h3>Do I need a dedicated analytics team to track ROI?</h3>
+<p>A basic ROI calculator can be built in Excel, but a dedicated analytics function improves accuracy and insight over time.</p>
+<h2>Summary</h2>
+<ul>
+<li>Define clear, financially relevant metrics before starting any project</li>
+<li>Use a structured calculator to translate impact into ROI percentages</li>
+<li>Apply decision criteria to ensure strategic alignment and scalability</li>
+<li>Leverage MIAOON’s Agentic‑as‑a‑Service to reduce cost and accelerate results</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
