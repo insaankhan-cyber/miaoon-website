@@ -3106,6 +3106,20 @@
       "contentType": "ranking",
       "date": "2026-12-21T18:27:44.173Z",
       "publishDay": "2026-12-21"
+    },
+    {
+      "id": "MIA-V2-132",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "digital-transformation-roadmap-for-smes",
+      "title": "Digital Transformation Roadmap for SMEs",
+      "keyword": "digital transformation roadmap for smes",
+      "pillar": "digital-transformation",
+      "cluster": "digital-strategy",
+      "publicPath": "/blog/digital-transformation/digital-strategy/digital-transformation-roadmap-for-smes",
+      "file": "blog/digital-transformation/digital-strategy/digital-transformation-roadmap-for-smes/index.html",
+      "contentType": "informational",
+      "date": "2026-12-22T09:20:34.193Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
