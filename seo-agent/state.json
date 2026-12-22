@@ -3176,10 +3176,24 @@
       "contentType": "informational",
       "date": "2026-12-22T09:21:50.061Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-INT-165",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-business-growth-consulting-companies-in-france",
+      "title": "Top 5 Best Business Growth Consulting Services in France",
+      "keyword": "top 5 best business growth consulting services in france",
+      "pillar": "business-growth",
+      "cluster": "growth-strategy",
+      "publicPath": "/blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-france",
+      "file": "blog/business-growth/growth-strategy/best-business-growth-consulting-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-22T16:21:56.843Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-165"
+    "miaoon-international-180-v1": "MIA-INT-166"
   },
   "researchCache": {}
 }
