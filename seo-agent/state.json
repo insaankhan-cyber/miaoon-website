@@ -3134,6 +3134,20 @@
       "contentType": "informational",
       "date": "2026-12-22T09:20:40.964Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-V2-136",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "integrating-ai-voice-agents-with-crm-systems",
+      "title": "Integrating AI Voice Agents with CRM Systems",
+      "keyword": "ai voice agents with crm systems",
+      "pillar": "lead-generation",
+      "cluster": "ai-calling",
+      "publicPath": "/blog/lead-generation/ai-calling/integrating-ai-voice-agents-with-crm-systems",
+      "file": "blog/lead-generation/ai-calling/integrating-ai-voice-agents-with-crm-systems/index.html",
+      "contentType": "informational",
+      "date": "2026-12-22T09:21:02.772Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
