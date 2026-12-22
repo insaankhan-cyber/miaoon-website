@@ -3218,10 +3218,24 @@
       "contentType": "ranking",
       "date": "2026-12-22T16:22:05.987Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-INT-168",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-united-arab-emirates",
+      "title": "Top 5 Best Social Media Marketing Services in the United Arab Emirates",
+      "keyword": "top 5 best social media marketing services in the united arab emirates",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-united-arab-emirates",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-22T16:22:10.673Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-168"
+    "miaoon-international-180-v1": "MIA-INT-169"
   },
   "researchCache": {}
 }
