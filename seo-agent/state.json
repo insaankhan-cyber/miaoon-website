@@ -3120,6 +3120,20 @@
       "contentType": "informational",
       "date": "2026-12-22T09:20:34.193Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-V2-134",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "evaluating-source-quality-in-ai-search-results",
+      "title": "Evaluating Source Quality in AI Search Results",
+      "keyword": "source quality in ai search results",
+      "pillar": "digital-marketing",
+      "cluster": "geo",
+      "publicPath": "/blog/digital-marketing/geo/evaluating-source-quality-in-ai-search-results",
+      "file": "blog/digital-marketing/geo/evaluating-source-quality-in-ai-search-results/index.html",
+      "contentType": "informational",
+      "date": "2026-12-22T09:20:40.964Z",
+      "publishDay": "2026-12-22"
     }
   ],
   "researchCursor": {
