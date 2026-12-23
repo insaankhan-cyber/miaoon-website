@@ -3316,10 +3316,24 @@
       "contentType": "informational",
       "date": "2026-12-23T08:59:36.644Z",
       "publishDay": "2026-12-23"
+    },
+    {
+      "id": "MIA-INT-170",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-qatar",
+      "title": "Top 5 Best Social Media Marketing Services in Qatar",
+      "keyword": "top 5 best social media marketing services in qatar",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-qatar",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-qatar/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-23T16:09:09.253Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-170"
+    "miaoon-international-180-v1": "MIA-INT-171"
   },
   "researchCache": {}
 }
