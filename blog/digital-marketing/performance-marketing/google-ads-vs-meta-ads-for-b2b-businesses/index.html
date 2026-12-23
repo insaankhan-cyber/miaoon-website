@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover how Google Ads and Meta Ads differ for B2B enterprises, with clear decision criteria, implementation steps, and measurable outcomes.">
+    <title>Google Ads vs Meta Ads for B2B Businesses</title>
+  <meta property="og:description" content="Discover how Google Ads and Meta Ads differ for B2B enterprises, with clear decision criteria, implementation steps, and measurable outcomes.">
+  <meta property="og:title" content="Google Ads vs Meta Ads for B2B Businesses">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Google Ads vs Meta Ads for B2B Businesses","description":"Discover how Google Ads and Meta Ads differ for B2B enterprises, with clear decision criteria, implementation steps, and measurable outcomes.","datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":"https://miaoon.in/blog/digital-marketing/performance-marketing/google-ads-vs-meta-ads-for-b2b-businesses","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When should a B2B company prioritize Google Ads over Meta?","acceptedAnswer":{"@type":"Answer","text":"Prioritise Google Ads when prospects are actively searching for solutions, because the platform captures high‑intent traffic that converts more readily."}},{"@type":"Question","name":"Can Meta Ads generate qualified leads for B2B?","acceptedAnswer":{"@type":"Answer","text":"Yes, especially when you use firmographic targeting and retargeting sequences that guide prospects from awareness to a lead‑gen form."}},{"@type":"Question","name":"How does MIAOON measure ROI across both platforms?","acceptedAnswer":{"@type":"Answer","text":"MIAOON integrates UTM tagging, CRM source fields, and AI‑driven dashboards to attribute pipeline revenue to each ad channel accurately."}},{"@type":"Question","name":"What budget split is recommended for a new B2B campaign?","acceptedAnswer":{"@type":"Answer","text":"A common starting point is 60 % Google Search and 40 % Meta, adjusting later based on CPL and pipeline contribution."}},{"@type":"Question","name":"Do I need separate creative assets for Google and Meta?","acceptedAnswer":{"@type":"Answer","text":"Yes; Google relies on concise text and extensions, while Meta benefits from visual formats like video and carousel ads."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"digital marketing","item":"https://miaoon.in/blog/digital-marketing"},{"@type":"ListItem","position":3,"name":"performance marketing","item":"https://miaoon.in/blog/digital-marketing/performance-marketing"},{"@type":"ListItem","position":4,"name":"Google Ads vs Meta Ads for B2B Businesses","item":"https://miaoon.in/blog/digital-marketing/performance-marketing/google-ads-vs-meta-ads-for-b2b-businesses"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Google Ads vs Meta Ads for B2B Businesses</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Google Ads Deliver Intent‑Driven Lead Capture for B2B</h2><p class="miaoon-opening">Google Ads places your message at the moment a prospect actively searches for a solution, which means higher intent and clearer conversion pathways. For example, a SaaS vendor targeting "enterprise data integration platform" can appear above organic results and capture qualified clicks instantly. Therefore, the platform excels at demand capture, especially when paired with MIAOON's performance marketing services that optimise keyword bids, ad copy, and landing‑page relevance.</p><p>In addition, Google’s robust conversion tracking and automated bidding algorithms enable precise ROI measurement. As a result, B2B decision‑makers can allocate budget to the exact keywords that generate pipeline revenue. However, success requires a well‑structured account, granular match‑type strategy, and continuous data‑driven optimisation.</p><h2>Meta Ads Build Audience Awareness and Retargeting Power</h2><p>Meta (Facebook, Instagram, and LinkedIn) offers rich audience data that lets you target by job title, industry, company size, and even purchase intent signals. This makes Meta Ads ideal for top‑of‑funnel awareness and mid‑funnel nurturing. For instance, a manufacturing equipment supplier can serve video ads to procurement managers in the Gulf region, then retarget those viewers with a lead‑gen form offering a product demo.</p><p>Meta’s visual format also supports brand storytelling, which can be amplified by MIAOON’s creative services. However, because users are not actively searching for solutions, click‑through rates are typically lower than Google Ads, and conversion attribution can be more complex. Therefore, Meta should be integrated with a robust CRM and attribution model to prove its contribution to pipeline growth.</p><h2>Decision Criteria for Choosing Between Google and Meta</h2><p>When evaluating platforms, consider the following criteria:</p><ul><li><strong>Buyer intent:</strong> Use Google Ads when prospects are in the active search phase; use Meta when you need to build awareness or nurture leads.</li><li><strong>Targeting granularity:</strong> Meta excels at demographic and firmographic targeting; Google excels at keyword intent.</li><li><strong>Creative format:</strong> Meta supports rich media (carousel, video) that aligns with brand storytelling; Google relies on text and limited image extensions.</li><li><strong>Measurement needs:</strong> Google provides straightforward click‑through and conversion data; Meta requires multi‑touch attribution.</li><li><strong>Budget allocation:</strong> Start with a 60/40 split favouring Google for demand capture, then shift spend to Meta as brand awareness improves.</li></ul><p>By applying these criteria, enterprises can design a balanced mix that maximises pipeline velocity.</p><h2>End‑to‑End Implementation Example</h2><p>Below is a concrete scenario for a B2B IT services firm targeting global CIOs.</p><table><thead><tr><th>Step</th><th>Inputs</th><th>Decision Criteria</th><th>Action</th></tr></thead><tbody><tr><td>1. Audience definition</td><td>Job titles: CIO, VP of IT; Regions: North America, EMEA</td><td>High‑value personas</td><td>Create Meta custom audience and Google keyword list (e.g., "enterprise cloud migration")</td></tr><tr><td>2. Creative development</td><td>White‑paper offer, 30‑second explainer video</td><td>Format suitability</td><td>Use Meta video carousel; use Google responsive search ads with sitelink extensions</td></tr><tr><td>3. Campaign setup</td><td>Monthly budget $100k</td><td>Budget split</td><td>Allocate $60k to Google Search (target CPA), $40k to Meta awareness + retargeting</td></tr><tr><td>4. Tracking & attribution</td><td>UTM parameters, CRM lead source fields</td><td>Accurate ROI</td><td>Implement MIAOON's digital‑marketing diagnostic labs to validate data flow</td></tr><tr><td>5. Optimisation loop</td><td>Weekly performance reports</td><td>KPIs: CPL, MQL conversion, pipeline contribution</td><td>Adjust bids, refine audiences, test new creatives every 2 weeks</td></tr></tbody></table><p>This workflow demonstrates how MIAOON can orchestrate both platforms, provide ongoing optimisation, and deliver measurable outcomes without speculative claims.</p><h2>Addressing Common Objections</h2><p>Some decision‑makers worry that Meta Ads lack B2B relevance. In practice, Meta’s detailed firmographic filters allow you to reach procurement managers and senior engineers directly, especially when combined with video marketing strategies for B2B businesses (<a href="https://www.miaoon.in/blog/branding-creative/video/video-marketing-strategies-for-b2b-businesses">see example</a>). Others fear that Google Ads are too costly for niche markets. MIAOON’s Agentic as a Service (GaaS) leverages AI‑driven bid management to keep cost‑per‑lead within target thresholds, reducing waste.</p><p>Finally, concerns about attribution are mitigated by integrating Google and Meta data into a unified performance marketing dashboard, a service highlighted in our <a href="https://www.miaoon.in/performance-marketing-strategy-for-b2b-service-businesses.html">performance marketing strategy for B2B service businesses</a>. This ensures every touchpoint is accounted for in the sales funnel.</p><h2>Conclusion</h2><p>Google Ads and Meta Ads each play distinct, complementary roles in a B2B digital‑marketing strategy. Google excels at capturing high‑intent demand, while Meta builds brand awareness and nurtures prospects through rich media. By applying clear decision criteria, structuring campaigns thoughtfully, and leveraging MIAOON’s performance marketing services and AI‑driven optimisation, enterprises can achieve a balanced, measurable mix that drives pipeline growth.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/digital-marketing">Digital Marketing <span aria-hidden="true">↗</span></a><a href="/blog/digital-marketing/performance-marketing">Performance Marketing <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to optimise your B2B advertising mix? Talk to MIAOON’s experts today.</p><a href="undefined">Start a Consultation</a></div>
+<h2>Frequently asked questions</h2>
+<h3>When should a B2B company prioritize Google Ads over Meta?</h3>
+<p>Prioritise Google Ads when prospects are actively searching for solutions, because the platform captures high‑intent traffic that converts more readily.</p>
+<h3>Can Meta Ads generate qualified leads for B2B?</h3>
+<p>Yes, especially when you use firmographic targeting and retargeting sequences that guide prospects from awareness to a lead‑gen form.</p>
+<h3>How does MIAOON measure ROI across both platforms?</h3>
+<p>MIAOON integrates UTM tagging, CRM source fields, and AI‑driven dashboards to attribute pipeline revenue to each ad channel accurately.</p>
+<h3>What budget split is recommended for a new B2B campaign?</h3>
+<p>A common starting point is 60 % Google Search and 40 % Meta, adjusting later based on CPL and pipeline contribution.</p>
+<h3>Do I need separate creative assets for Google and Meta?</h3>
+<p>Yes; Google relies on concise text and extensions, while Meta benefits from visual formats like video and carousel ads.</p>
+<h2>Summary</h2>
+<ul>
+<li>Google Ads capture intent‑driven demand efficiently.</li>
+<li>Meta Ads excel at audience targeting and brand storytelling.</li>
+<li>Use clear decision criteria to allocate budget and creative resources.</li>
+<li>MIAOON’s AI‑driven GaaS and performance marketing services ensure measurable ROI.</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
