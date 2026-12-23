@@ -3302,6 +3302,20 @@
       "contentType": "informational",
       "date": "2026-12-23T08:58:45.398Z",
       "publishDay": "2026-12-23"
+    },
+    {
+      "id": "MIA-V2-146",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "designing-offline-conversion-imports-for-lead-campaigns",
+      "title": "Designing Offline Conversion Imports for Lead Campaigns",
+      "keyword": "offline conversion imports for lead campaigns",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/designing-offline-conversion-imports-for-lead-campaigns",
+      "file": "blog/digital-marketing/performance-marketing/designing-offline-conversion-imports-for-lead-campaigns/index.html",
+      "contentType": "informational",
+      "date": "2026-12-23T08:59:36.644Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
