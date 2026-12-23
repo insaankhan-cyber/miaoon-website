@@ -3246,6 +3246,20 @@
       "contentType": "ranking",
       "date": "2026-12-22T16:22:15.307Z",
       "publishDay": "2026-12-22"
+    },
+    {
+      "id": "MIA-V2-141",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "agentic-service-procurement-technical-due-diligence",
+      "title": "Agentic Service Procurement: Technical Due Diligence",
+      "keyword": "agentic service procurement: technical due diligence",
+      "pillar": "gaas",
+      "cluster": "gaas",
+      "publicPath": "/blog/gaas/gaas/agentic-service-procurement-technical-due-diligence",
+      "file": "blog/gaas/gaas/agentic-service-procurement-technical-due-diligence/index.html",
+      "contentType": "informational",
+      "date": "2026-12-23T08:57:56.641Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
