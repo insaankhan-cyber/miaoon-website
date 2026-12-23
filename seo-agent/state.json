@@ -3330,10 +3330,24 @@
       "contentType": "ranking",
       "date": "2026-12-23T16:09:09.253Z",
       "publishDay": "2026-12-23"
+    },
+    {
+      "id": "MIA-INT-171",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-kuwait",
+      "title": "Top 5 Best Social Media Marketing Services in Kuwait",
+      "keyword": "top 5 best social media marketing services in kuwait",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-kuwait",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-23T16:09:14.783Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-171"
+    "miaoon-international-180-v1": "MIA-INT-172"
   },
   "researchCache": {}
 }
