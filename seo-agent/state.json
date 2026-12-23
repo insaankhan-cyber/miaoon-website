@@ -3274,6 +3274,20 @@
       "contentType": "informational",
       "date": "2026-12-23T08:58:02.556Z",
       "publishDay": "2026-12-23"
+    },
+    {
+      "id": "MIA-V2-143",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "measuring-the-effectiveness-of-ai-sales-calls",
+      "title": "Measuring the Effectiveness of AI Sales Calls",
+      "keyword": "the effectiveness of ai sales calls",
+      "pillar": "lead-generation",
+      "cluster": "ai-calling",
+      "publicPath": "/blog/lead-generation/ai-calling/measuring-the-effectiveness-of-ai-sales-calls",
+      "file": "blog/lead-generation/ai-calling/measuring-the-effectiveness-of-ai-sales-calls/index.html",
+      "contentType": "informational",
+      "date": "2026-12-23T08:58:23.819Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
