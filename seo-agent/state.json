@@ -3372,10 +3372,24 @@
       "contentType": "ranking",
       "date": "2026-12-23T16:09:25.505Z",
       "publishDay": "2026-12-23"
+    },
+    {
+      "id": "MIA-INT-174",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-united-states",
+      "title": "Top 5 Best Social Media Marketing Services in the United States",
+      "keyword": "top 5 best social media marketing services in the united states",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-united-states",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-23T16:09:31.095Z",
+      "publishDay": "2026-12-23"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-174"
+    "miaoon-international-180-v1": "MIA-INT-175"
   },
   "researchCache": {}
 }
