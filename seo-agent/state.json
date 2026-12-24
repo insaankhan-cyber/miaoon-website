@@ -3456,10 +3456,24 @@
       "contentType": "informational",
       "date": "2026-12-24T09:07:43.134Z",
       "publishDay": "2026-12-24"
+    },
+    {
+      "id": "MIA-INT-175",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-canada",
+      "title": "Top 5 Best Social Media Marketing Services in Canada",
+      "keyword": "top 5 best social media marketing services in canada",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-canada",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-canada/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-24T16:00:35.835Z",
+      "publishDay": "2026-12-24"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-175"
+    "miaoon-international-180-v1": "MIA-INT-176"
   },
   "researchCache": {}
 }
