@@ -3512,10 +3512,24 @@
       "contentType": "ranking",
       "date": "2026-12-24T16:00:50.438Z",
       "publishDay": "2026-12-24"
+    },
+    {
+      "id": "MIA-INT-179",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-netherlands",
+      "title": "Top 5 Best Social Media Marketing Services in the Netherlands",
+      "keyword": "top 5 best social media marketing services in the netherlands",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-netherlands",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-24T16:00:54.989Z",
+      "publishDay": "2026-12-24"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-179"
+    "miaoon-international-180-v1": "MIA-INT-180"
   },
   "researchCache": {}
 }
