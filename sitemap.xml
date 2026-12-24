@@ -466,6 +466,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing/google-ads-vs-meta-ads-for-b2b-businesses</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing/how-to-diagnose-rising-cost-per-click</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/seo</loc>
   </url>
   <url>
@@ -671,6 +674,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/automation/ai-automation-for-invoice-reconciliation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/automation/automating-supplier-onboarding-with-ai</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/automation/best-ai-workflow-automation-companies-in-bahrain</loc>
@@ -896,6 +902,15 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/lead-generation/outbound/how-to-identify-your-ideal-customer-profile</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/sales-automation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/sales-automation/building-an-end-to-end-sales-automation-funnel</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/lead-generation/sales-automation/designing-sales-lead-response-time-slas</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/posts/Miaoon-Marketing-Analytics-Blog-2026.html</loc>
@@ -1223,21 +1238,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/sales-automation/designing-sales-lead-response-time-slas</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/automation/automating-supplier-onboarding-with-ai</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/performance-marketing/how-to-diagnose-rising-cost-per-click</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/lead-generation/sales-automation/building-an-end-to-end-sales-automation-funnel</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
