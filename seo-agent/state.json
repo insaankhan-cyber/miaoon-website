@@ -3428,6 +3428,20 @@
       "contentType": "informational",
       "date": "2026-12-24T09:07:15.620Z",
       "publishDay": "2026-12-24"
+    },
+    {
+      "id": "MIA-V2-151",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-an-end-to-end-sales-automation-funnel",
+      "title": "Building an End-to-End Sales Automation Funnel",
+      "keyword": "an end-to-end sales automation funnel",
+      "pillar": "lead-generation",
+      "cluster": "sales-automation",
+      "publicPath": "/blog/lead-generation/sales-automation/building-an-end-to-end-sales-automation-funnel",
+      "file": "blog/lead-generation/sales-automation/building-an-end-to-end-sales-automation-funnel/index.html",
+      "contentType": "informational",
+      "date": "2026-12-24T09:07:21.530Z",
+      "publishDay": "2026-12-24"
     }
   ],
   "researchCursor": {
