@@ -3540,6 +3540,20 @@
       "contentType": "informational",
       "date": "2026-12-25T09:19:01.946Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-V2-154",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "reducing-lead-leakage-through-automation",
+      "title": "Reducing Lead Leakage Through Automation",
+      "keyword": "reducing lead leakage through automation",
+      "pillar": "lead-generation",
+      "cluster": "sales-automation",
+      "publicPath": "/blog/lead-generation/sales-automation/reducing-lead-leakage-through-automation",
+      "file": "blog/lead-generation/sales-automation/reducing-lead-leakage-through-automation/index.html",
+      "contentType": "informational",
+      "date": "2026-12-25T09:19:08.390Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
