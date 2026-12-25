@@ -3582,6 +3582,20 @@
       "contentType": "informational",
       "date": "2026-12-25T09:19:50.172Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-V2-158",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "cost-per-lead-vs-cost-per-qualified-lead",
+      "title": "Cost Per Lead vs Cost Per Qualified Lead",
+      "keyword": "cost per lead vs cost per qualified lead",
+      "pillar": "lead-generation",
+      "cluster": "sales-automation",
+      "publicPath": "/blog/lead-generation/sales-automation/cost-per-lead-vs-cost-per-qualified-lead",
+      "file": "blog/lead-generation/sales-automation/cost-per-lead-vs-cost-per-qualified-lead/index.html",
+      "contentType": "informational",
+      "date": "2026-12-25T09:20:11.148Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
