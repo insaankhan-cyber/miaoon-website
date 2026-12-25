@@ -3652,10 +3652,24 @@
       "contentType": "ranking",
       "date": "2026-12-25T16:09:11.305Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-INT-005",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-france",
+      "title": "Top 5 Best Digital Marketing Services in France",
+      "keyword": "top 5 best digital marketing services in france",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-france",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-25T16:09:32.493Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-005"
+    "miaoon-international-180-v1": "MIA-INT-006"
   },
   "researchCache": {}
 }
