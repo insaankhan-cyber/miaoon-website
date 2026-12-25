@@ -3554,6 +3554,20 @@
       "contentType": "informational",
       "date": "2026-12-25T09:19:08.390Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-V2-156",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "automating-meeting-action-items-across-teams",
+      "title": "Automating Meeting Action Items Across Teams",
+      "keyword": "meeting action items across teams",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/automating-meeting-action-items-across-teams",
+      "file": "blog/gaas/automation/automating-meeting-action-items-across-teams/index.html",
+      "contentType": "informational",
+      "date": "2026-12-25T09:19:29.327Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
