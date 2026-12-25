@@ -3596,10 +3596,24 @@
       "contentType": "informational",
       "date": "2026-12-25T09:20:11.148Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-INT-180",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-social-media-marketing-agencies-in-spain",
+      "title": "Top 5 Best Social Media Marketing Services in Spain",
+      "keyword": "top 5 best social media marketing services in spain",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-spain",
+      "file": "blog/digital-marketing/social-media/best-social-media-marketing-agencies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-25T16:08:54.630Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-180"
+    "miaoon-international-180-v1": "MIA-INT-002"
   },
   "researchCache": {}
 }
