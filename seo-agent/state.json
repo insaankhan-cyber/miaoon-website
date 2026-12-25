@@ -3638,10 +3638,24 @@
       "contentType": "ranking",
       "date": "2026-12-25T16:09:06.466Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-INT-004",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-germany",
+      "title": "Top 5 Best Digital Marketing Services in Germany",
+      "keyword": "top 5 best digital marketing services in germany",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-germany",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-germany/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-25T16:09:11.305Z",
+      "publishDay": "2026-12-25"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-004"
+    "miaoon-international-180-v1": "MIA-INT-005"
   },
   "researchCache": {}
 }
