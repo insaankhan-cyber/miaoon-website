@@ -3722,6 +3722,20 @@
       "contentType": "informational",
       "date": "2026-12-26T08:54:15.629Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-V2-166",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "designing-agent-to-agent-handoffs",
+      "title": "Designing Agent-to-Agent Handoffs",
+      "keyword": "agent-to-agent handoffs",
+      "pillar": "gaas",
+      "cluster": "orchestration",
+      "publicPath": "/blog/gaas/orchestration/designing-agent-to-agent-handoffs",
+      "file": "blog/gaas/orchestration/designing-agent-to-agent-handoffs/index.html",
+      "contentType": "informational",
+      "date": "2026-12-26T08:54:39.556Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
