@@ -484,6 +484,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing/how-to-forecast-paid-media-lead-volume</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing/understanding-impression-share-in-google-ads</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/performance-marketing/using-negative-keywords-to-reduce-wasted-search-spend</loc>
   </url>
   <url>
@@ -707,6 +710,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/automation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/automation/ai-automation-for-inventory-exception-management</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/automation/ai-automation-for-invoice-reconciliation</loc>
@@ -1286,13 +1292,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/automation/ai-automation-for-inventory-exception-management</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/performance-marketing/understanding-impression-share-in-google-ads</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
