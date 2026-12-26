@@ -3736,10 +3736,24 @@
       "contentType": "informational",
       "date": "2026-12-26T08:54:39.556Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-INT-006",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-netherlands",
+      "title": "Top 5 Best Digital Marketing Services in the Netherlands",
+      "keyword": "top 5 best digital marketing services in the netherlands",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-netherlands",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-26T15:25:35.094Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-006"
+    "miaoon-international-180-v1": "MIA-INT-007"
   },
   "researchCache": {}
 }
