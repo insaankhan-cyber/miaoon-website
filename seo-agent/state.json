@@ -3680,6 +3680,20 @@
       "contentType": "informational",
       "date": "2026-12-26T08:53:44.695Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-V2-162",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "understanding-impression-share-in-google-ads",
+      "title": "Understanding Impression Share in Google Ads",
+      "keyword": "impression share in google ads",
+      "pillar": "digital-marketing",
+      "cluster": "performance-marketing",
+      "publicPath": "/blog/digital-marketing/performance-marketing/understanding-impression-share-in-google-ads",
+      "file": "blog/digital-marketing/performance-marketing/understanding-impression-share-in-google-ads/index.html",
+      "contentType": "informational",
+      "date": "2026-12-26T08:53:50.143Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
