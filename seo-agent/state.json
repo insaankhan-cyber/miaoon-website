@@ -3792,10 +3792,24 @@
       "contentType": "ranking",
       "date": "2026-12-26T15:25:47.268Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-INT-010",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-united-arab-emirates",
+      "title": "Top 5 Best Digital Marketing Services in the United Arab Emirates",
+      "keyword": "top 5 best digital marketing services in the united arab emirates",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-united-arab-emirates",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-26T15:25:51.325Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-010"
+    "miaoon-international-180-v1": "MIA-INT-011"
   },
   "researchCache": {}
 }
