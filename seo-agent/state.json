@@ -3778,10 +3778,24 @@
       "contentType": "ranking",
       "date": "2026-12-26T15:25:43.063Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-INT-009",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-sweden",
+      "title": "Top 5 Best Digital Marketing Services in Sweden",
+      "keyword": "top 5 best digital marketing services in sweden",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-sweden",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-26T15:25:47.268Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-009"
+    "miaoon-international-180-v1": "MIA-INT-010"
   },
   "researchCache": {}
 }
