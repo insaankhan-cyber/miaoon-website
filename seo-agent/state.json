@@ -3666,6 +3666,20 @@
       "contentType": "ranking",
       "date": "2026-12-25T16:09:32.493Z",
       "publishDay": "2026-12-25"
+    },
+    {
+      "id": "MIA-V2-161",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-automation-for-inventory-exception-management",
+      "title": "AI Automation for Inventory Exception Management",
+      "keyword": "ai automation for inventory exception management",
+      "pillar": "gaas",
+      "cluster": "automation",
+      "publicPath": "/blog/gaas/automation/ai-automation-for-inventory-exception-management",
+      "file": "blog/gaas/automation/ai-automation-for-inventory-exception-management/index.html",
+      "contentType": "informational",
+      "date": "2026-12-26T08:53:44.695Z",
+      "publishDay": "2026-12-26"
     }
   ],
   "researchCursor": {
