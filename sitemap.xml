@@ -1330,4 +1330,8 @@
     <loc>https://miaoon.in/blog/digital-marketing/social-media/how-to-build-a-social-media-crisis-response-plan</loc>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/gaas/orchestration/ai-agent-queue-management-and-retry-policies</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
