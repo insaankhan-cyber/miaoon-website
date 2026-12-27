@@ -3820,6 +3820,20 @@
       "contentType": "informational",
       "date": "2026-12-27T09:09:34.645Z",
       "publishDay": "2026-12-27"
+    },
+    {
+      "id": "MIA-V2-168",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "managing-shared-context-across-ai-agents",
+      "title": "Managing Shared Context Across AI Agents",
+      "keyword": "shared context across ai agents",
+      "pillar": "gaas",
+      "cluster": "orchestration",
+      "publicPath": "/blog/gaas/orchestration/managing-shared-context-across-ai-agents",
+      "file": "blog/gaas/orchestration/managing-shared-context-across-ai-agents/index.html",
+      "contentType": "informational",
+      "date": "2026-12-27T09:09:39.983Z",
+      "publishDay": "2026-12-27"
     }
   ],
   "researchCursor": {

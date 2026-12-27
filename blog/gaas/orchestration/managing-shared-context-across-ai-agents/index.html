@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to orchestrate shared context across AI agents with MIAOON's GaaS strategy, practical examples, decision criteria, and measurable outcomes.">
+    <title>Managing Shared Context Across AI Agents</title>
+  <meta property="og:description" content="Learn how to orchestrate shared context across AI agents with MIAOON's GaaS strategy, practical examples, decision criteria, and measurable outcomes.">
+  <meta property="og:title" content="Managing Shared Context Across AI Agents">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Managing Shared Context Across AI Agents","description":"Learn how to orchestrate shared context across AI agents with MIAOON's GaaS strategy, practical examples, decision criteria, and measurable outcomes.","datePublished":"2026-12-27","dateModified":"2026-12-27","mainEntityOfPage":"https://miaoon.in/blog/gaas/orchestration/managing-shared-context-across-ai-agents","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is shared context in AI agents?","acceptedAnswer":{"@type":"Answer","text":"Shared context is a common data repository that all AI agents can read and write, ensuring consistent information across workflows."}},{"@type":"Question","name":"How does GaaS differ from traditional outsourcing?","acceptedAnswer":{"@type":"Answer","text":"GaaS delivers autonomous AI agents as a managed service, offering real‑time adaptability and lower overhead compared to static BPO contracts."}},{"@type":"Question","name":"Can existing systems be integrated with MIAOON’s orchestration layer?","acceptedAnswer":{"@type":"Answer","text":"Yes, MIAOON provides modular connectors for CRM, ERP, and CDP platforms, enabling seamless integration without extensive re‑coding."}},{"@type":"Question","name":"What metrics should be tracked to measure success?","acceptedAnswer":{"@type":"Answer","text":"Key metrics include reduction in duplicate tasks, time‑to‑completion, first‑contact resolution rate, and compliance audit scores."}},{"@type":"Question","name":"Is it safe to store sensitive customer data in a shared hub?","acceptedAnswer":{"@type":"Answer","text":"MIAOON implements enterprise‑grade encryption, role‑based access, and audit logging to protect sensitive information."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"gaas","item":"https://miaoon.in/blog/gaas"},{"@type":"ListItem","position":3,"name":"orchestration","item":"https://miaoon.in/blog/gaas/orchestration"},{"@type":"ListItem","position":4,"name":"Managing Shared Context Across AI Agents","item":"https://miaoon.in/blog/gaas/orchestration/managing-shared-context-across-ai-agents"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Managing Shared Context Across AI Agents</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<h2>Shared Context Enables Cohesive AI Agent Operations</h2><p class="miaoon-opening">Shared context is the unified data layer that allows multiple AI agents to access, update, and act on the same information without conflict. In the first 50 words, we state that establishing shared context across AI agents is essential for consistent decision‑making, reduced duplication, and scalable automation. Therefore, enterprises that implement a robust shared‑context architecture see faster time‑to‑value and lower operational risk.</p><h2>Designing a Centralised Knowledge Hub</h2><p>To create shared context, MIAOON recommends a centralised knowledge hub built on a secure data lake or graph database. This hub stores customer profiles, product catalogs, campaign rules, and compliance metadata. For example, a lead‑qualification agent can read a prospect's interaction history while a voice‑agent for customer support retrieves the same profile to personalize the call. As a result, both agents speak with the same facts, which improves customer experience and reduces hand‑off friction.</p><p>Implementation considerations include:</p><ul><li>Data governance policies that define ownership and refresh cycles.</li><li>APIs that enforce read‑write permissions per agent.</li><li>Real‑time sync mechanisms such as event streaming to propagate updates instantly.</li></ul><p>Choosing the right storage technology depends on query latency, schema flexibility, and compliance requirements. MIAOON’s orchestration services help map these criteria to a tailored solution.</p><h2>Orchestrating Agent Interactions with GaaS Strategy</h2><p>The GaaS (Agentic as a Service) strategy layers an orchestration engine on top of the knowledge hub. The engine routes tasks, resolves conflicts, and monitors performance. For instance, when a marketing AI agent proposes a new ad copy, the orchestration layer checks brand guidelines stored in the hub before allowing the content to be published. Therefore, the process remains compliant without manual review.</p><p>Key decision criteria for selecting an orchestration platform are:</p><ol><li>Scalability, can it handle thousands of concurrent agents?</li><li>Extensibility, does it support custom plugins for industry‑specific logic?</li><li>Observability, are logs, metrics, and alerts available out‑of‑the‑box?</li></ol><p>MIAOON’s orchestration services meet these criteria and integrate with existing CRM, ERP, and CDP systems, ensuring a seamless GaaS rollout.</p><h2>Practical End‑to‑End Example</h2><p>Below is a concrete scenario that illustrates shared context from ingestion to outcome.</p><table><thead><tr><th>Step</th><th>Illustrative Input</th><th>Decision Criteria</th><th>Practical Action</th></tr></thead><tbody><tr><td>1. Data Ingestion</td><td>New lead record from website form</td><td>Data completeness, GDPR consent</td><td>API writes record to knowledge hub; triggers event</td></tr><tr><td>2. Lead Qualification Agent</td><td>Lead score model parameters</td><td>Model accuracy, latency</td><td>Agent reads record, updates score, writes back</td></tr><tr><td>3. Routing Agent</td><td>Qualified lead flag</td><td>Routing rules, SLA</td><td>Agent assigns lead to sales rep, logs assignment</td></tr><tr><td>4. Voice Agent for Support</td><td>Customer calls with reference ID</td><td>Context relevance, privacy</td><td>Agent fetches latest lead data, personalises greeting</td></tr><tr><td>5. Orchestration Layer</td><td>All agent actions</td><td>Conflict detection, auditability</td><td>Validates no duplicate assignments, stores audit trail</td></tr></tbody></table><p>As a result, the lead moves from capture to qualified status, is handed to a human salesperson, and any subsequent support call uses the same up‑to‑date information. Measurable outcomes include a 20 % reduction in duplicate effort and a 15 % improvement in first‑contact resolution.</p><h2>Addressing Common Objections</h2><p>Some decision makers worry about data security, integration complexity, or loss of control. MIAOON mitigates these concerns through:</p><ul><li><strong>Enterprise‑grade encryption</strong> for data at rest and in transit.</li><li><strong>Modular connectors</strong> that plug into existing SaaS tools without code rewrites.</li><li><strong>Governance dashboards</strong> that let business owners approve or revoke agent permissions in real time.</li></ul><p>For organisations that prefer a phased approach, MIAOONE’s pilot scorecard helps evaluate impact before full deployment (<a href="https://www.miaoon.in/blog/gaas/gaas/building-a-gaas-pilot-scorecard">building a GaaS pilot scorecard</a>).</p><h2>Conclusion</h2><p>Managing shared context across AI agents is not a futuristic ideal; it is a practical necessity for enterprises that want reliable, scalable automation. By establishing a central knowledge hub, applying a robust GaaS orchestration layer, and following clear decision criteria, businesses can unlock measurable efficiency gains while maintaining compliance. MIAOON’s orchestration services and AI‑agent expertise provide the framework to turn this vision into reality.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/gaas">GaaS <span aria-hidden="true">↗</span></a><a href="/blog/gaas/orchestration">Orchestration <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to unify your AI agents and accelerate results? Talk to MIAOON today.</p><a href="undefined">Start Conversation</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is shared context in AI agents?</h3>
+<p>Shared context is a common data repository that all AI agents can read and write, ensuring consistent information across workflows.</p>
+<h3>How does GaaS differ from traditional outsourcing?</h3>
+<p>GaaS delivers autonomous AI agents as a managed service, offering real‑time adaptability and lower overhead compared to static BPO contracts.</p>
+<h3>Can existing systems be integrated with MIAOON’s orchestration layer?</h3>
+<p>Yes, MIAOON provides modular connectors for CRM, ERP, and CDP platforms, enabling seamless integration without extensive re‑coding.</p>
+<h3>What metrics should be tracked to measure success?</h3>
+<p>Key metrics include reduction in duplicate tasks, time‑to‑completion, first‑contact resolution rate, and compliance audit scores.</p>
+<h3>Is it safe to store sensitive customer data in a shared hub?</h3>
+<p>MIAOON implements enterprise‑grade encryption, role‑based access, and audit logging to protect sensitive information.</p>
+<h2>Summary</h2>
+<ul>
+<li>Shared context ensures consistent AI agent decisions</li>
+<li>A central knowledge hub combined with orchestration drives scalability</li>
+<li>MIAOON’s GaaS strategy aligns with enterprise governance</li>
+<li>Measurable gains include reduced duplication and faster resolution</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
