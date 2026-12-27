@@ -583,6 +583,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/social-media/creating-a-b2b-social-listening-framework</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/social-media/how-to-build-a-social-media-crisis-response-plan</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-transformation</loc>
   </url>
   <url>
@@ -818,6 +821,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/orchestration</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/orchestration/ai-agent-queue-management-and-retry-policies</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/orchestration/designing-agent-to-agent-handoffs</loc>
@@ -1325,13 +1331,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/social-media/how-to-build-a-social-media-crisis-response-plan</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/orchestration/ai-agent-queue-management-and-retry-policies</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
