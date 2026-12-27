@@ -3918,10 +3918,24 @@
       "contentType": "ranking",
       "date": "2026-12-27T15:48:17.808Z",
       "publishDay": "2026-12-27"
+    },
+    {
+      "id": "MIA-INT-014",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-bahrain",
+      "title": "Top 5 Best Digital Marketing Services in Bahrain",
+      "keyword": "top 5 best digital marketing services in bahrain",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-bahrain",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-27T15:48:22.069Z",
+      "publishDay": "2026-12-27"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-014"
+    "miaoon-international-180-v1": "MIA-INT-015"
   },
   "researchCache": {}
 }
