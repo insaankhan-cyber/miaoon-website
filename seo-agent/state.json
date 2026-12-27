@@ -3876,10 +3876,24 @@
       "contentType": "informational",
       "date": "2026-12-27T09:10:41.691Z",
       "publishDay": "2026-12-27"
+    },
+    {
+      "id": "MIA-INT-011",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-saudi-arabia",
+      "title": "Top 5 Best Digital Marketing Services in Saudi Arabia",
+      "keyword": "top 5 best digital marketing services in saudi arabia",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-saudi-arabia",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-27T15:48:09.908Z",
+      "publishDay": "2026-12-27"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-011"
+    "miaoon-international-180-v1": "MIA-INT-012"
   },
   "researchCache": {}
 }
