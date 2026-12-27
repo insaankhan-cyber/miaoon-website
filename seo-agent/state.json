@@ -3806,6 +3806,20 @@
       "contentType": "ranking",
       "date": "2026-12-26T15:25:51.325Z",
       "publishDay": "2026-12-26"
+    },
+    {
+      "id": "MIA-V2-167",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "creating-a-b2b-social-listening-framework",
+      "title": "Creating a B2B Social Listening Framework",
+      "keyword": "a b2b social listening framework",
+      "pillar": "digital-marketing",
+      "cluster": "social-media",
+      "publicPath": "/blog/digital-marketing/social-media/creating-a-b2b-social-listening-framework",
+      "file": "blog/digital-marketing/social-media/creating-a-b2b-social-listening-framework/index.html",
+      "contentType": "informational",
+      "date": "2026-12-27T09:09:34.645Z",
+      "publishDay": "2026-12-27"
     }
   ],
   "researchCursor": {
