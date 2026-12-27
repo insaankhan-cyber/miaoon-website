@@ -3904,10 +3904,24 @@
       "contentType": "ranking",
       "date": "2026-12-27T15:48:14.059Z",
       "publishDay": "2026-12-27"
+    },
+    {
+      "id": "MIA-INT-013",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-digital-marketing-companies-in-kuwait",
+      "title": "Top 5 Best Digital Marketing Services in Kuwait",
+      "keyword": "top 5 best digital marketing services in kuwait",
+      "pillar": "digital-marketing",
+      "cluster": "agency-selection",
+      "publicPath": "/blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-kuwait",
+      "file": "blog/digital-marketing/agency-selection/best-digital-marketing-companies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-27T15:48:17.808Z",
+      "publishDay": "2026-12-27"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-013"
+    "miaoon-international-180-v1": "MIA-INT-014"
   },
   "researchCache": {}
 }
