@@ -580,6 +580,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/social-media/building-a-linkedin-employee-advocacy-programme</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/social-media/creating-a-b2b-social-listening-framework</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-transformation</loc>
   </url>
   <url>
@@ -818,6 +821,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/orchestration/designing-agent-to-agent-handoffs</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/orchestration/managing-shared-context-across-ai-agents</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/industry-solutions</loc>
@@ -1319,13 +1325,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/social-media/creating-a-b2b-social-listening-framework</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/orchestration/managing-shared-context-across-ai-agents</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
