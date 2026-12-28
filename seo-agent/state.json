@@ -4058,10 +4058,24 @@
       "contentType": "ranking",
       "date": "2026-12-28T19:37:50.050Z",
       "publishDay": "2026-12-29"
+    },
+    {
+      "id": "MIA-INT-019",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-netherlands",
+      "title": "Top 5 Best Agentic AI Services in the Netherlands",
+      "keyword": "top 5 best agentic ai services in the netherlands",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-netherlands",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-28T19:37:54.468Z",
+      "publishDay": "2026-12-29"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-019"
+    "miaoon-international-180-v1": "MIA-INT-020"
   },
   "researchCache": {}
 }
