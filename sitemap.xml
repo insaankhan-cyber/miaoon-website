@@ -1359,4 +1359,8 @@
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/gaas/orchestration/observability-for-multi-agent-workflows</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
