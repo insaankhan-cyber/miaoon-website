@@ -4016,10 +4016,24 @@
       "contentType": "informational",
       "date": "2026-12-28T10:07:09.498Z",
       "publishDay": "2026-12-28"
+    },
+    {
+      "id": "MIA-INT-016",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-united-kingdom",
+      "title": "Top 5 Best Agentic AI Services in the United Kingdom",
+      "keyword": "top 5 best agentic ai services in the united kingdom",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-united-kingdom",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-united-kingdom/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-28T19:37:40.155Z",
+      "publishDay": "2026-12-29"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-016"
+    "miaoon-international-180-v1": "MIA-INT-017"
   },
   "researchCache": {}
 }
