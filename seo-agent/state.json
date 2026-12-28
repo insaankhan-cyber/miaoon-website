@@ -4044,10 +4044,24 @@
       "contentType": "ranking",
       "date": "2026-12-28T19:37:45.532Z",
       "publishDay": "2026-12-29"
+    },
+    {
+      "id": "MIA-INT-018",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-france",
+      "title": "Top 5 Best Agentic AI Services in France",
+      "keyword": "top 5 best agentic ai services in france",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-france",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-28T19:37:50.050Z",
+      "publishDay": "2026-12-29"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-018"
+    "miaoon-international-180-v1": "MIA-INT-019"
   },
   "researchCache": {}
 }
