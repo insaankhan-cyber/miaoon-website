@@ -4002,6 +4002,20 @@
       "contentType": "informational",
       "date": "2026-12-28T10:06:59.150Z",
       "publishDay": "2026-12-28"
+    },
+    {
+      "id": "MIA-V2-178",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "auditing-ai-agent-tool-usage",
+      "title": "Auditing AI Agent Tool Usage",
+      "keyword": "ai agent tool usage",
+      "pillar": "gaas",
+      "cluster": "governance",
+      "publicPath": "/blog/gaas/governance/auditing-ai-agent-tool-usage",
+      "file": "blog/gaas/governance/auditing-ai-agent-tool-usage/index.html",
+      "contentType": "informational",
+      "date": "2026-12-28T10:07:09.498Z",
+      "publishDay": "2026-12-28"
     }
   ],
   "researchCursor": {
