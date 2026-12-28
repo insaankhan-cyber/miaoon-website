@@ -3946,6 +3946,20 @@
       "contentType": "ranking",
       "date": "2026-12-27T15:48:25.751Z",
       "publishDay": "2026-12-27"
+    },
+    {
+      "id": "MIA-V2-173",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "integrating-ai-agents-with-legacy-systems",
+      "title": "Integrating AI Agents with Legacy Systems",
+      "keyword": "ai agents with legacy systems",
+      "pillar": "gaas",
+      "cluster": "orchestration",
+      "publicPath": "/blog/gaas/orchestration/integrating-ai-agents-with-legacy-systems",
+      "file": "blog/gaas/orchestration/integrating-ai-agents-with-legacy-systems/index.html",
+      "contentType": "informational",
+      "date": "2026-12-28T10:06:09.954Z",
+      "publishDay": "2026-12-28"
     }
   ],
   "researchCursor": {
