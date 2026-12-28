@@ -439,6 +439,12 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/content-marketing</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr/building-a-journalist-outreach-list-for-b2b-brands</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/geo</loc>
   </url>
   <url>
@@ -839,6 +845,12 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/governance</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/governance/auditing-ai-agent-tool-usage</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/orchestration</loc>
@@ -1361,13 +1373,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/digital-pr/building-a-journalist-outreach-list-for-b2b-brands</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/governance/auditing-ai-agent-tool-usage</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
