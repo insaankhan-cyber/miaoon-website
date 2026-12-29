@@ -4114,6 +4114,20 @@
       "contentType": "informational",
       "date": "2026-12-29T09:50:23.425Z",
       "publishDay": "2026-12-29"
+    },
+    {
+      "id": "MIA-V2-188",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "building-content-for-procurement-decision-makers",
+      "title": "Building Content for Procurement Decision Makers",
+      "keyword": "content for procurement decision makers",
+      "pillar": "digital-marketing",
+      "cluster": "content-marketing",
+      "publicPath": "/blog/digital-marketing/content-marketing/building-content-for-procurement-decision-makers",
+      "file": "blog/digital-marketing/content-marketing/building-content-for-procurement-decision-makers/index.html",
+      "contentType": "informational",
+      "date": "2026-12-29T09:58:02.042Z",
+      "publishDay": "2026-12-29"
     }
   ],
   "researchCursor": {
