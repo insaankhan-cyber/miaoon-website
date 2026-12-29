@@ -4100,6 +4100,20 @@
       "contentType": "informational",
       "date": "2026-12-29T09:50:16.616Z",
       "publishDay": "2026-12-29"
+    },
+    {
+      "id": "MIA-V2-182",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "protecting-sensitive-data-in-ai-agent-workflows",
+      "title": "Protecting Sensitive Data in AI Agent Workflows",
+      "keyword": "sensitive data in ai agent workflows",
+      "pillar": "gaas",
+      "cluster": "governance",
+      "publicPath": "/blog/gaas/governance/protecting-sensitive-data-in-ai-agent-workflows",
+      "file": "blog/gaas/governance/protecting-sensitive-data-in-ai-agent-workflows/index.html",
+      "contentType": "informational",
+      "date": "2026-12-29T09:50:23.425Z",
+      "publishDay": "2026-12-29"
     }
   ],
   "researchCursor": {
