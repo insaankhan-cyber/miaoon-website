@@ -4142,6 +4142,20 @@
       "contentType": "informational",
       "date": "2026-12-30T09:41:47.170Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-V2-184",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "ai-agent-incident-response-planning",
+      "title": "AI Agent Incident Response Planning",
+      "keyword": "ai agent incident response planning",
+      "pillar": "gaas",
+      "cluster": "governance",
+      "publicPath": "/blog/gaas/governance/ai-agent-incident-response-planning",
+      "file": "blog/gaas/governance/ai-agent-incident-response-planning/index.html",
+      "contentType": "informational",
+      "date": "2026-12-30T09:41:52.822Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {
