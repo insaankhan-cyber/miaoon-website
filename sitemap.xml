@@ -448,7 +448,13 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr/building-a-journalist-outreach-list-for-b2b-brands</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr/creating-a-digital-pr-newsroom-for-your-website</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr/how-to-earn-editorial-backlinks-through-expert-commentary</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr/measuring-referral-traffic-from-earned-media</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/geo</loc>
@@ -869,6 +875,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/governance</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/governance/ai-agent-incident-response-planning</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/governance/auditing-ai-agent-tool-usage</loc>
@@ -1397,17 +1406,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/digital-pr/creating-a-digital-pr-newsroom-for-your-website</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/governance/ai-agent-incident-response-planning</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/digital-pr/measuring-referral-traffic-from-earned-media</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
