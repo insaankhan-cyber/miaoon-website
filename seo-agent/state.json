@@ -4156,6 +4156,20 @@
       "contentType": "informational",
       "date": "2026-12-30T09:41:52.822Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-V2-186",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "measuring-referral-traffic-from-earned-media",
+      "title": "Measuring Referral Traffic from Earned Media",
+      "keyword": "referral traffic from earned media",
+      "pillar": "digital-marketing",
+      "cluster": "digital-pr",
+      "publicPath": "/blog/digital-marketing/digital-pr/measuring-referral-traffic-from-earned-media",
+      "file": "blog/digital-marketing/digital-pr/measuring-referral-traffic-from-earned-media/index.html",
+      "contentType": "informational",
+      "date": "2026-12-30T09:41:58.095Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {
