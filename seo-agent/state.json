@@ -4240,10 +4240,24 @@
       "contentType": "ranking",
       "date": "2026-12-30T16:42:48.669Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-INT-024",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-saudi-arabia",
+      "title": "Top 5 Best Agentic AI Services in Saudi Arabia",
+      "keyword": "top 5 best agentic ai services in saudi arabia",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-saudi-arabia",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-30T16:42:52.994Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-024"
+    "miaoon-international-180-v1": "MIA-INT-025"
   },
   "researchCache": {}
 }
