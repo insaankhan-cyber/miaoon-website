@@ -17,7 +17,7 @@ def load_env(path=os.path.join(BASE, ".env")):
 
 
 load_env()
-import agent, store  # noqa: E402  (after env is loaded)
+import agent, store, notify  # noqa: E402  (after env is loaded)
 
 ALLOWED = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "https://miaoon.in,https://www.miaoon.in,http://localhost:8000").split(",") if o.strip()]
 RATE = int(os.getenv("RATE_PER_MIN", "20"))
@@ -144,9 +144,12 @@ class H(BaseHTTPRequestHandler):
                     data['website'] = site.geturl()
             except (ValueError, TypeError):
                 return self._send(400, {"error": "Please check your contact details and privacy acknowledgement."})
+            is_new = store.get_prechat(sid) is None
             store.save_prechat(sid, data)
             saved = store.get_prechat(sid)
             store.set_conv(sid, contact=saved['email'])
+            if is_new:
+                notify.new_lead(saved)
             if agent.crm_enabled():
                 agent.CRM_WORKER.submit(agent.crm_sync_safe, sid)
             return self._send(200, {"ok": True})
