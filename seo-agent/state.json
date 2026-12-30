@@ -4170,6 +4170,20 @@
       "contentType": "informational",
       "date": "2026-12-30T09:41:58.095Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-V2-187",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "version-control-for-ai-agent-prompts",
+      "title": "Version Control for AI Agent Prompts",
+      "keyword": "version control for ai agent prompts",
+      "pillar": "gaas",
+      "cluster": "governance",
+      "publicPath": "/blog/gaas/governance/version-control-for-ai-agent-prompts",
+      "file": "blog/gaas/governance/version-control-for-ai-agent-prompts/index.html",
+      "contentType": "informational",
+      "date": "2026-12-30T09:42:19.650Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {

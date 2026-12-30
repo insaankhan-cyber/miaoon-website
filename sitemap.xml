@@ -1407,4 +1407,8 @@
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
   </url>
+  <url>
+    <loc>https://miaoon.in/blog/gaas/governance/version-control-for-ai-agent-prompts</loc>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
