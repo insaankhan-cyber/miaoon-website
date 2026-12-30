@@ -4198,10 +4198,24 @@
       "contentType": "informational",
       "date": "2026-12-30T09:43:11.704Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-INT-021",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-italy",
+      "title": "Top 5 Best Agentic AI Services in Italy",
+      "keyword": "top 5 best agentic ai services in italy",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-italy",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-italy/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-30T16:42:39.694Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-021"
+    "miaoon-international-180-v1": "MIA-INT-022"
   },
   "researchCache": {}
 }
