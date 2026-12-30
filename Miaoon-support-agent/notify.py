@@ -27,7 +27,7 @@ def _email(subject, body):
     key = _env("RESEND_API_KEY")
     if key:  # HTTPS API: works on hosts that block SMTP ports
         sender = _env("NOTIFY_FROM", "agent@reply.miaoon.in")
-        print(f"{VERSION}: sending from {sender} to {to}", flush=True)
+      print(f"{VERSION}: key starts {key[:8]}, length {len(key)}", flush=True)
         payload = {"from": f"Miaoon Support Agent <{sender}>", "to": [to], "subject": subject, "text": body}
         req = urllib.request.Request("https://api.resend.com/emails", json.dumps(payload).encode(),
                                      {"Authorization": "Bearer " + key, "Content-Type": "application/json",
