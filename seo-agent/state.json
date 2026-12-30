@@ -4212,10 +4212,24 @@
       "contentType": "ranking",
       "date": "2026-12-30T16:42:39.694Z",
       "publishDay": "2026-12-30"
+    },
+    {
+      "id": "MIA-INT-022",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-sweden",
+      "title": "Top 5 Best Agentic AI Services in Sweden",
+      "keyword": "top 5 best agentic ai services in sweden",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-sweden",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-sweden/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-30T16:42:44.419Z",
+      "publishDay": "2026-12-30"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-022"
+    "miaoon-international-180-v1": "MIA-INT-023"
   },
   "researchCache": {}
 }
