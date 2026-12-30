@@ -402,6 +402,7 @@ def _respond(sid, text):
 
 def respond(sid, text):
     result = _respond(sid, text)
+    notify.schedule_transcript(sid)
     try:
         if crm_enabled():
             CRM_WORKER.submit(crm_sync_safe, sid)
