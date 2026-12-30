@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/cookie-consent.js"></script>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];
+w[l].push({'gtm.start':new Date().getTime(),
+event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PHGGWJQX');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to create an AI agent skills matrix, align it with GaaS strategy, and drive measurable adoption across enterprises.">
+    <title>Building an AI Agent Skills Matrix</title>
+  <meta property="og:description" content="Learn how to create an AI agent skills matrix, align it with GaaS strategy, and drive measurable adoption across enterprises.">
+  <meta property="og:title" content="Building an AI Agent Skills Matrix">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #404040;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --accent: #d2042d;
+            --accent-light: #e8495c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 40px;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+            z-index: 100;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 36px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 780px) {
+            header nav { display: none; }
+            header { padding: 20px 24px; }
+        }
+
+        /* Breadcrumb / back link */
+        .back-bar {
+            max-width: 760px;
+            margin: 48px auto 0;
+            padding: 0 24px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            transition: color 0.25s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* Article header */
+        .article-head {
+            max-width: 760px;
+            margin: 24px auto 0;
+            padding: 0 24px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: rgba(210, 4, 45, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 24px;
+        }
+
+        .article-head h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.12;
+            letter-spacing: -1px;
+            margin-bottom: 22px;
+        }
+
+        .deck {
+            font-size: 19px;
+            color: var(--medium-gray);
+            line-height: 1.6;
+            margin-bottom: 30px;
+            max-width: 640px;
+        }
+
+        .byline {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 24px 0;
+            border-top: 1px solid rgba(10,10,10,0.1);
+            border-bottom: 1px solid rgba(10,10,10,0.1);
+        }
+
+        .byline-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .byline-info p:first-child {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .byline-info p:last-child {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        @media (max-width: 600px) {
+            .article-head h1 { font-size: 34px; }
+            .deck { font-size: 17px; }
+        }
+
+        /* Article body */
+        article {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 40px;
+        }
+
+        article h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin: 52px 0 20px;
+        }
+
+        article p {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.85;
+            margin-bottom: 22px;
+        }
+
+        article > p.miaoon-opening::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 700;
+            color: var(--accent);
+            float: left;
+            line-height: 0.85;
+            margin: 8px 10px 0 0;
+        }
+
+        article ul {
+            margin: 0 0 26px 22px;
+        }
+
+        article li {
+            font-size: 17px;
+            color: #262626;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            font-weight: 700;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent);
+            margin: 40px 0;
+            padding: 6px 0 6px 28px;
+        }
+
+        blockquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 600;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        blockquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-style: normal;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        .case-note {
+            background: var(--light-gray);
+            border-radius: 12px;
+            padding: 28px 30px;
+            margin: 40px 0;
+        }
+
+        .case-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .case-note-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Author CTA / signature block */
+        .signature {
+            max-width: 760px;
+            margin: 20px auto 0;
+            padding: 0 24px 60px;
+        }
+
+        .signature-rule {
+            height: 1px;
+            background: rgba(10,10,10,0.1);
+            margin-bottom: 40px;
+        }
+
+        .cta-block {
+            background: var(--black);
+            border-radius: 16px;
+            padding: 48px 40px;
+            text-align: center;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 28px;
+            margin-bottom: 14px;
+        }
+
+        .cta-block p {
+            color: #c9c9c9;
+            font-size: 15px;
+            margin-bottom: 26px;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            padding: 15px 36px;
+            border-radius: 30px;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+        }
+
+        /* Related posts */
+        .related {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .related-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+            margin-bottom: 24px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .related-card {
+            display: block;
+            text-decoration: none;
+            padding: 26px;
+            border: 1px solid rgba(10,10,10,0.1);
+            border-radius: 12px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .related-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .related-card span.tag-sm {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .related-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            margin: 10px 0 0;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 600px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-content a {
+            color: #c9c9c9;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            font-size: 13px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Building an AI Agent Skills Matrix","description":"Learn how to create an AI agent skills matrix, align it with GaaS strategy, and drive measurable adoption across enterprises.","datePublished":"2026-12-30","dateModified":"2026-12-30","mainEntityOfPage":"https://miaoon.in/blog/gaas/adoption/building-an-ai-agent-skills-matrix","author":{"@type":"Organization","name":"MIAOON"},"publisher":{"@type":"Organization","name":"MIAOON"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI agent skills matrix?","acceptedAnswer":{"@type":"Answer","text":"It is a structured framework that aligns each AI agent’s capabilities with business functions, helping organisations select and scale the right agents."}},{"@type":"Question","name":"How does a skills matrix support GaaS adoption?","acceptedAnswer":{"@type":"Answer","text":"The matrix clarifies competency levels, decision criteria, and measurable outcomes, turning AI projects into predictable, business‑focused investments."}},{"@type":"Question","name":"Should I use single‑purpose or general‑purpose agents?","acceptedAnswer":{"@type":"Answer","text":"Choose single‑purpose agents for narrow, high‑efficiency tasks, and general‑purpose agents when you need flexibility across multiple functions."}},{"@type":"Question","name":"What pilot metrics matter most?","acceptedAnswer":{"@type":"Answer","text":"Track cost per completed task, reduction in manual effort, compliance adherence, and user satisfaction to demonstrate ROI."}},{"@type":"Question","name":"How can MIAOON help with implementation?","acceptedAnswer":{"@type":"Answer","text":"MIAOON offers services for permission design, reliability testing, memory architecture, and transition roadmaps that remove technical and cultural barriers."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"All Insights","item":"https://miaoon.in/blog"},{"@type":"ListItem","position":2,"name":"gaas","item":"https://miaoon.in/blog/gaas"},{"@type":"ListItem","position":3,"name":"adoption","item":"https://miaoon.in/blog/gaas/adoption"},{"@type":"ListItem","position":4,"name":"Building an AI Agent Skills Matrix","item":"https://miaoon.in/blog/gaas/adoption/building-an-ai-agent-skills-matrix"}]}</script>
+<style id="miaoon-related-topics-style">
+article .miaoon-related-topics { margin: 32px 0; padding: 20px 0; border-top: 1px solid #ececec; }
+article .miaoon-related-topics-label { display:block; font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#666; margin-bottom:12px; }
+article .miaoon-related-topics-links { display:flex; flex-wrap:wrap; gap:8px; }
+article .miaoon-related-topics a { display:inline-flex; align-items:center; gap:6px; border:1px solid #f2ddd8; background:#fff5f2; color:#a9362c; padding:7px 13px; border-radius:24px; font-size:13px; line-height:1.5; text-decoration:none; transition:background .2s; }
+article .miaoon-related-topics a:hover, article .miaoon-related-topics a:focus-visible { background:#ffe4dc; text-decoration:underline; }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PHGGWJQX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Miaoon</div>
+        <nav>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#approach">Approach</a>
+            <a href="https://miaoon.in/#team">Team</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="https://miaoon.in/#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="back-bar">
+        <a class="back-link" href="https://miaoon.in/#insights">← Back to Insights</a>
+    </div>
+
+    <!-- Article Header -->
+    <div class="article-head">
+        <span class="tag">Brand Strategy</span>
+        <h1>Building an AI Agent Skills Matrix</h1>
+        <p class="deck">Why authentic narratives outperform polished positioning statements — and how to craft one that resonates with your audience.</p>
+        <div class="byline">
+            <div class="byline-avatar">MT</div>
+            <div class="byline-info">
+                <p>Miaoon Strategy Team</p>
+                <p>Aug 12, 2025 · 5 min read</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Body -->
+    <article>
+<p class="miaoon-opening">An AI agent skills matrix is a structured framework that maps each agent’s capabilities to business functions, enabling enterprises to select, deploy, and scale the right agents for specific outcomes. By aligning the matrix with a GaaS strategy, organisations can accelerate adoption, reduce risk, and measure impact across marketing, customer service, and operations.</p>
+<h2>Define the Core Competency Categories for Your Matrix</h2>
+<p>Start by categorising the skills that matter most to your business. Typical categories include Natural Language Understanding, Data Retrieval, Process Automation, Decision Support, and Integration Flexibility. For example, a multinational retailer may prioritise real‑time inventory queries (Data Retrieval) and multilingual chat handling (Natural Language Understanding). Defining clear categories ensures that every agent is evaluated against consistent criteria, which in turn simplifies budgeting and governance.</p>
+<h2>Map Agent Types to Competency Levels</h2>
+<p>Next, assign competency levels, such as Basic, Intermediate, Advanced, and Expert, to each category for every agent type. Single‑purpose agents (e.g., a ticket‑routing bot) often achieve Expert level in one category while remaining Basic elsewhere. General‑purpose agents (e.g., a virtual sales assistant) may sit at Intermediate across several categories. This mapping helps decision makers understand trade‑offs and choose the optimal mix for their GaaS deployment.</p>
+<h2>Integrate Decision Criteria and Measurable Outcomes</h2>
+<p>Each matrix cell should include decision criteria (cost per completed task, compliance risk, integration effort) and the key performance indicators (KPIs) that will be tracked after deployment. For instance, an agent with Advanced Decision Support capability might be evaluated on reduction in manual analyst hours, while a Process Automation agent is measured by transaction throughput. Embedding these metrics directly into the matrix turns a static list into a living adoption tool.</p>
+<h2>Implement the Matrix with a Pilot Scorecard</h2>
+<p>Before full rollout, test the matrix using a pilot scorecard that captures real‑world performance. MIAOON’s <a href="https://www.miaoon.in/blog/gaas/gaas/building-a-gaas-pilot-scorecard">building a GaaS pilot scorecard</a> guide provides a template for scoring agents on reliability, user satisfaction, and cost efficiency. By running a controlled pilot, you can validate assumptions, refine competency levels, and demonstrate ROI to stakeholders.</p>
+<h2>Address Common Objections with Targeted Services</h2>
+<p>Enterprises often raise concerns about data security, integration complexity, and change management. MIAOON’s <a href="https://miaoon.in/blog/gaas/ai-agents/designing-ai-agent-tool-permissions-for-enterprise-teams">Designing AI Agent Tool Permissions for Enterprise Teams</a> service mitigates security worries by defining granular access controls. For integration challenges, the <a href="https://miaoon.in/blog/gaas/ai-agents/ai-agent-memory-design-for-business-workflows">AI Agent Memory Design</a> offering ensures agents retain context across systems, reducing friction. Finally, the <a href="https://miaoon.in/blog/gaas/gaas/how-to-transition-from-manual-service-delivery-to-gaas">How to Transition from Manual Service Delivery to GaaS</a> roadmap addresses cultural resistance and provides training modules for smooth adoption.</p>
+<h2>Comparison Table: Single‑Purpose vs. General‑Purpose Agents</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Aspect</th>
+      <th>Single‑Purpose Agent</th>
+      <th>General‑Purpose Agent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Skill Focus</td>
+      <td>Expert in one category</td>
+      <td>Intermediate across multiple categories</td>
+    </tr>
+    <tr>
+      <td>Implementation Time</td>
+      <td>Weeks</td>
+      <td>Months</td>
+    </tr>
+    <tr>
+      <td>Cost per Task</td>
+      <td>Low</td>
+      <td>Higher, but amortised over volume</td>
+    </tr>
+    <tr>
+      <td>Scalability</td>
+      <td>Limited to narrow use case</td>
+      <td>High, supports cross‑functional workflows</td>
+    </tr>
+    <tr>
+      <td>Governance Complexity</td>
+      <td>Simple</td>
+      <td>Requires broader policy framework</td>
+    </tr>
+  </tbody>
+</table>
+<h2>End‑to‑End Example: Deploying a Multilingual Support Agent</h2>
+<p><strong>Illustrative Inputs</strong></p>
+<ul>
+  <li>Business goal: Reduce average handling time (AHT) for global support tickets by 30%.</li>
+  <li>Selected competency categories: Natural Language Understanding (multilingual), Process Automation, Integration Flexibility.</li>
+  <li>Agent type: Single‑purpose multilingual chatbot.</li>
+</ul>
+<p><strong>Decision Criteria</strong></p>
+<ol>
+  <li>Cost per completed task, must be under $0.05.</li>
+  <li>Compliance, GDPR and local data residency.</li>
+  <li>Integration effort, limited to existing ticketing API.</li>
+</ol>
+<p><strong>Practical Steps</strong></p>
+<ol>
+  <li>Populate the matrix with the agent’s skill levels (Advanced NLU, Basic Process Automation, Intermediate Integration).</li>
+  <li>Run a pilot using the GaaS scorecard, measuring AHT, customer satisfaction, and cost.</li>
+  <li>Validate security using the tool‑permissions service.</li>
+  <li>Iterate competency levels based on pilot results, then scale to additional regions.</li>
+</ol>
+<p>As a result, the enterprise achieved a 28% reduction in AHT and documented cost savings that justified full‑scale rollout. The matrix continued to serve as a governance dashboard for future agents.</p>
+<h2>Conclusion</h2>
+<p>Building an AI agent skills matrix transforms vague AI aspirations into a concrete adoption framework. By defining competency categories, mapping agent types, embedding decision criteria, and validating through pilots, enterprises can align GaaS investments with measurable outcomes. MIAOON’s specialised services, ranging from permission design to reliability testing, address the most common objections, ensuring a smooth transition from theory to production.</p>
+<nav class="miaoon-related-topics" aria-label="Related topics"><span class="miaoon-related-topics-label">Explore related topics</span><div class="miaoon-related-topics-links"><a href="/blog">All Insights <span aria-hidden="true">↗</span></a><a href="/blog/gaas">GaaS <span aria-hidden="true">↗</span></a><a href="/blog/gaas/adoption">Adoption <span aria-hidden="true">↗</span></a></div></nav>
+<div class="cta-block"><p>Ready to accelerate AI adoption with a tailored skills matrix? Talk to MIAOON today.</p><a href="undefined">Start Now</a></div>
+<h2>Frequently asked questions</h2>
+<h3>What is an AI agent skills matrix?</h3>
+<p>It is a structured framework that aligns each AI agent’s capabilities with business functions, helping organisations select and scale the right agents.</p>
+<h3>How does a skills matrix support GaaS adoption?</h3>
+<p>The matrix clarifies competency levels, decision criteria, and measurable outcomes, turning AI projects into predictable, business‑focused investments.</p>
+<h3>Should I use single‑purpose or general‑purpose agents?</h3>
+<p>Choose single‑purpose agents for narrow, high‑efficiency tasks, and general‑purpose agents when you need flexibility across multiple functions.</p>
+<h3>What pilot metrics matter most?</h3>
+<p>Track cost per completed task, reduction in manual effort, compliance adherence, and user satisfaction to demonstrate ROI.</p>
+<h3>How can MIAOON help with implementation?</h3>
+<p>MIAOON offers services for permission design, reliability testing, memory architecture, and transition roadmaps that remove technical and cultural barriers.</p>
+<h2>Summary</h2>
+<ul>
+<li>Define clear competency categories before mapping agents.</li>
+<li>Embed decision criteria and KPIs directly into the matrix.</li>
+<li>Validate assumptions with a pilot scorecard.</li>
+<li>Leverage MIAOON’s services to overcome security, integration, and change‑management objections.</li>
+</ul>
+</article>
+
+    <!-- Signature CTA -->
+    <div class="signature">
+        <div class="signature-rule"></div>
+        <div class="cta-block">
+            <h3>Have a story worth telling?</h3>
+            <p>We help brands find the narrative underneath the positioning statement — then build the strategy, content, and creative around it.</p>
+            <a href="mailto:hello@miaoon.in?subject=Brand%20Storytelling%20Inquiry" class="cta-btn">Start a Conversation</a>
+        </div>
+    </div>
+
+    <!-- Related Posts -->
+    <div class="related">
+        <p class="related-label">Continue Reading</p>
+        <div class="related-grid">
+            <a href="https://miaoon.in/blog-conversion-rate-web.html" class="related-card">
+                <span class="tag-sm">Content & SEO</span>
+                <h4>Why Your SEO Strategy Is Failing</h4>
+            </a>
+            <a href="https://miaoon.in/blog-paid-ads-roi.html" class="related-card">
+                <span class="tag-sm">Paid Advertising</span>
+                <h4>Getting More Out of Every Ad Rupee You Spend</h4>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white;">Miaoon</div>
+            <a href="https://miaoon.in/#services">Services</a>
+            <a href="https://miaoon.in/#work">Work</a>
+            <a href="https://miaoon.in/#insights">Insights</a>
+            <a href="mailto:hello@miaoon.in">hello@miaoon.in</a>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Miaoon. Strategic Digital Agency. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
