@@ -4282,6 +4282,20 @@
       "contentType": "informational",
       "date": "2026-12-31T09:42:28.426Z",
       "publishDay": "2026-12-31"
+    },
+    {
+      "id": "MIA-V2-192",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "estimating-ai-agent-inference-costs",
+      "title": "Estimating AI Agent Inference Costs",
+      "keyword": "ai agent inference costs",
+      "pillar": "gaas",
+      "cluster": "adoption",
+      "publicPath": "/blog/gaas/adoption/estimating-ai-agent-inference-costs",
+      "file": "blog/gaas/adoption/estimating-ai-agent-inference-costs/index.html",
+      "contentType": "informational",
+      "date": "2026-12-31T09:42:34.572Z",
+      "publishDay": "2026-12-31"
     }
   ],
   "researchCursor": {
