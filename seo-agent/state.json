@@ -4366,10 +4366,24 @@
       "contentType": "ranking",
       "date": "2026-12-31T16:54:41.368Z",
       "publishDay": "2026-12-31"
+    },
+    {
+      "id": "MIA-INT-028",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-egypt",
+      "title": "Top 5 Best Agentic AI Services in Egypt",
+      "keyword": "top 5 best agentic ai services in egypt",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-egypt",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-egypt/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-31T16:54:46.257Z",
+      "publishDay": "2026-12-31"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-028"
+    "miaoon-international-180-v1": "MIA-INT-029"
   },
   "researchCache": {}
 }
