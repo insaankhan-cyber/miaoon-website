@@ -1,0 +1,49 @@
+name: Add Support Agent
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add widget to all pages
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          SRC = "https://miaoon-support-agent.onrender.com/widget.js"
+          TAG = f'<!-- Miaoon AI Support Agent -->\n<script defer src="{SRC}"></script>\n'
+          SKIP = {".git", ".cms", ".github", "node_modules", "Miaoon-support-agent"}
+
+          added = no_body = 0
+          for p in Path(".").rglob("*.html"):
+              if SKIP & set(p.parts):
+                  continue
+              old = p.read_bytes().decode("utf-8", "surrogateescape")
+              new = re.sub(r'<link[^>]*client(?:\.relay)?\.crisp\.chat[^>]*>', "", old)
+              new = re.sub(r'<script>window\.\$crisp=.*?</script>', "", new, flags=re.S)
+              if SRC not in new:
+                  i = new.lower().rfind("</body>")
+                  if i < 0:
+                      no_body += 1
+                  else:
+                      new = new[:i] + TAG + new[i:]
+                      added += 1
+              if new != old:
+                  p.write_bytes(new.encode("utf-8", "surrogateescape"))
+          print(f"added: {added}, skipped (no </body>): {no_body}")
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Miaoon support agent to all pages"
+            git push origin HEAD:main
+          fi
