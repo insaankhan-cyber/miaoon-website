@@ -4310,6 +4310,20 @@
       "contentType": "informational",
       "date": "2026-12-31T09:42:40.867Z",
       "publishDay": "2026-12-31"
+    },
+    {
+      "id": "MIA-V2-194",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "selecting-pilot-processes-for-ai-automation",
+      "title": "Selecting Pilot Processes for AI Automation",
+      "keyword": "pilot processes for ai automation",
+      "pillar": "gaas",
+      "cluster": "adoption",
+      "publicPath": "/blog/gaas/adoption/selecting-pilot-processes-for-ai-automation",
+      "file": "blog/gaas/adoption/selecting-pilot-processes-for-ai-automation/index.html",
+      "contentType": "informational",
+      "date": "2026-12-31T09:43:02.129Z",
+      "publishDay": "2026-12-31"
     }
   ],
   "researchCursor": {
