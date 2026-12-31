@@ -4380,10 +4380,24 @@
       "contentType": "ranking",
       "date": "2026-12-31T16:54:46.257Z",
       "publishDay": "2026-12-31"
+    },
+    {
+      "id": "MIA-INT-029",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-agentic-ai-companies-in-united-states",
+      "title": "Top 5 Best Agentic AI Services in the United States",
+      "keyword": "top 5 best agentic ai services in the united states",
+      "pillar": "gaas",
+      "cluster": "agentic-ai",
+      "publicPath": "/blog/gaas/agentic-ai/best-agentic-ai-companies-in-united-states",
+      "file": "blog/gaas/agentic-ai/best-agentic-ai-companies-in-united-states/index.html",
+      "contentType": "ranking",
+      "date": "2026-12-31T16:54:51.441Z",
+      "publishDay": "2026-12-31"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-029"
+    "miaoon-international-180-v1": "MIA-INT-030"
   },
   "researchCache": {}
 }
