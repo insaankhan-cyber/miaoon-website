@@ -4408,6 +4408,20 @@
       "contentType": "ranking",
       "date": "2026-12-31T16:54:56.364Z",
       "publishDay": "2026-12-31"
+    },
+    {
+      "id": "MIA-V2-197",
+      "batchId": "miaoon-40-day-200-v2",
+      "slug": "training-operations-teams-to-supervise-ai-agents",
+      "title": "Training Operations Teams to Supervise AI Agents",
+      "keyword": "operations teams to supervise ai agents",
+      "pillar": "gaas",
+      "cluster": "adoption",
+      "publicPath": "/blog/gaas/adoption/training-operations-teams-to-supervise-ai-agents",
+      "file": "blog/gaas/adoption/training-operations-teams-to-supervise-ai-agents/index.html",
+      "contentType": "informational",
+      "date": "2027-01-01T09:59:43.310Z",
+      "publishDay": "2027-01-01"
     }
   ],
   "researchCursor": {
