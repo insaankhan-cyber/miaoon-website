@@ -451,6 +451,9 @@
     <loc>https://www.miaoon.in/blog/digital-marketing/content-marketing/designing-a-content-library-for-sales-enablement</loc>
   </url>
   <url>
+    <loc>https://www.miaoon.in/blog/digital-marketing/content-marketing/how-to-measure-content-assisted-pipeline</loc>
+  </url>
+  <url>
     <loc>https://www.miaoon.in/blog/digital-marketing/digital-pr</loc>
   </url>
   <url>
@@ -755,6 +758,9 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/adoption/selecting-pilot-processes-for-ai-automation</loc>
+  </url>
+  <url>
+    <loc>https://www.miaoon.in/blog/gaas/adoption/training-operations-teams-to-supervise-ai-agents</loc>
   </url>
   <url>
     <loc>https://www.miaoon.in/blog/gaas/agentic-ai</loc>
@@ -1460,13 +1466,5 @@
   </url>
   <url>
     <loc>https://www.miaoon.in/zero-click-searches-visibility.html</loc>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/gaas/adoption/training-operations-teams-to-supervise-ai-agents</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://miaoon.in/blog/digital-marketing/content-marketing/how-to-measure-content-assisted-pipeline</loc>
-    <changefreq>monthly</changefreq>
   </url>
 </urlset>
