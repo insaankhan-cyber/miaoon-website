@@ -4478,10 +4478,24 @@
       "contentType": "ranking",
       "date": "2027-01-01T17:00:41.756Z",
       "publishDay": "2027-01-01"
+    },
+    {
+      "id": "MIA-INT-034",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-italy",
+      "title": "Top 5 Best B2B Lead Generation Services in Italy",
+      "keyword": "top 5 best b2b lead generation services in italy",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-italy",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-italy/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-01T17:00:46.322Z",
+      "publishDay": "2027-01-01"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-034"
+    "miaoon-international-180-v1": "MIA-INT-035"
   },
   "researchCache": {}
 }
