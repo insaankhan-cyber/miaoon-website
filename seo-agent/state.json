@@ -4436,10 +4436,24 @@
       "contentType": "informational",
       "date": "2027-01-01T09:59:49.284Z",
       "publishDay": "2027-01-01"
+    },
+    {
+      "id": "MIA-INT-031",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-france",
+      "title": "Top 5 Best B2B Lead Generation Services in France",
+      "keyword": "top 5 best b2b lead generation services in france",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-france",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-france/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-01T17:00:32.013Z",
+      "publishDay": "2027-01-01"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-031"
+    "miaoon-international-180-v1": "MIA-INT-032"
   },
   "researchCache": {}
 }
