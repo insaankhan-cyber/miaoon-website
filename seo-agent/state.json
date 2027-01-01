@@ -4450,10 +4450,24 @@
       "contentType": "ranking",
       "date": "2027-01-01T17:00:32.013Z",
       "publishDay": "2027-01-01"
+    },
+    {
+      "id": "MIA-INT-032",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-netherlands",
+      "title": "Top 5 Best B2B Lead Generation Services in the Netherlands",
+      "keyword": "top 5 best b2b lead generation services in the netherlands",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-netherlands",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-netherlands/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-01T17:00:37.086Z",
+      "publishDay": "2027-01-01"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-032"
+    "miaoon-international-180-v1": "MIA-INT-033"
   },
   "researchCache": {}
 }
