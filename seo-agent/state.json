@@ -4464,10 +4464,24 @@
       "contentType": "ranking",
       "date": "2027-01-01T17:00:37.086Z",
       "publishDay": "2027-01-01"
+    },
+    {
+      "id": "MIA-INT-033",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-spain",
+      "title": "Top 5 Best B2B Lead Generation Services in Spain",
+      "keyword": "top 5 best b2b lead generation services in spain",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-spain",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-spain/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-01T17:00:41.756Z",
+      "publishDay": "2027-01-01"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-033"
+    "miaoon-international-180-v1": "MIA-INT-034"
   },
   "researchCache": {}
 }
