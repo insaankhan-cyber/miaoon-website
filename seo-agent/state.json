@@ -4506,10 +4506,24 @@
       "contentType": "ranking",
       "date": "2027-01-01T17:00:50.389Z",
       "publishDay": "2027-01-01"
+    },
+    {
+      "id": "MIA-INT-036",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-united-arab-emirates",
+      "title": "B2B Lead Generation Services in the United Arab Emirates: Providers to Consider",
+      "keyword": "top 5 best b2b lead generation services in the united arab emirates",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-united-arab-emirates",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-united-arab-emirates/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-02T15:56:03.760Z",
+      "publishDay": "2027-01-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-036"
+    "miaoon-international-180-v1": "MIA-INT-037"
   },
   "researchCache": {}
 }
