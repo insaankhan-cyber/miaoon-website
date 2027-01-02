@@ -4548,10 +4548,24 @@
       "contentType": "ranking",
       "date": "2027-01-02T15:56:12.913Z",
       "publishDay": "2027-01-02"
+    },
+    {
+      "id": "MIA-INT-039",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-kuwait",
+      "title": "Top 5 Best B2B Lead Generation Services in Kuwait",
+      "keyword": "top 5 best b2b lead generation services in kuwait",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-kuwait",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-kuwait/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-02T15:56:17.330Z",
+      "publishDay": "2027-01-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-039"
+    "miaoon-international-180-v1": "MIA-INT-040"
   },
   "researchCache": {}
 }
