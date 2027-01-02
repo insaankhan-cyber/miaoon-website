@@ -4520,10 +4520,24 @@
       "contentType": "ranking",
       "date": "2027-01-02T15:56:03.760Z",
       "publishDay": "2027-01-02"
+    },
+    {
+      "id": "MIA-INT-037",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-saudi-arabia",
+      "title": "Top 5 Best B2B Lead Generation Services in Saudi Arabia",
+      "keyword": "top 5 best b2b lead generation services in saudi arabia",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-saudi-arabia",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-saudi-arabia/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-02T15:56:08.592Z",
+      "publishDay": "2027-01-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-037"
+    "miaoon-international-180-v1": "MIA-INT-038"
   },
   "researchCache": {}
 }
