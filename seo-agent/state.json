@@ -4562,10 +4562,24 @@
       "contentType": "ranking",
       "date": "2027-01-02T15:56:17.330Z",
       "publishDay": "2027-01-02"
+    },
+    {
+      "id": "MIA-INT-040",
+      "batchId": "miaoon-international-180-v1",
+      "slug": "best-b2b-lead-generation-companies-in-bahrain",
+      "title": "Top 5 Best B2B Lead Generation Services in Bahrain",
+      "keyword": "top 5 best b2b lead generation services in bahrain",
+      "pillar": "lead-generation",
+      "cluster": "outbound",
+      "publicPath": "/blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-bahrain",
+      "file": "blog/lead-generation/outbound/best-b2b-lead-generation-companies-in-bahrain/index.html",
+      "contentType": "ranking",
+      "date": "2027-01-02T15:56:21.801Z",
+      "publishDay": "2027-01-02"
     }
   ],
   "researchCursor": {
-    "miaoon-international-180-v1": "MIA-INT-040"
+    "miaoon-international-180-v1": "MIA-INT-041"
   },
   "researchCache": {}
 }
